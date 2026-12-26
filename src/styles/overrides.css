@@ -1,0 +1,86 @@
+/* Layering above AmbientBackdrop & mobile-first WeChat refinements */
+html,
+body {
+  overflow-x: clip;
+}
+
+.wj-shell {
+  position: relative;
+  z-index: 1;
+}
+
+.topbar {
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.nav-item,
+.button,
+.lesson-button,
+.option,
+.mol3d-mol-btn,
+.mol3d-ctrl-btn {
+  transition:
+    background-color 150ms ease,
+    border-color 150ms ease,
+    color 150ms ease,
+    transform 150ms ease,
+    box-shadow 180ms ease;
+}
+
+.button:active:not(:disabled),
+.option:active:not(:disabled),
+.mol3d-mol-btn:active {
+  transform: translateY(1px);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .button.primary:hover,
+  .mol3d-mol-btn:hover {
+    transform: translateY(-1px);
+  }
+}
+
+.wj-footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+}
+
+@media (max-width: 900px) {
+  .chapter-nav {
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .chapter-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-item {
+    min-height: 40px;
+  }
+}
+
+@media (max-width: 620px) {
+  .lesson-list {
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .lesson-list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .lesson-button,
+  .button,
+  .option {
+    min-height: 42px;
+  }
+
+  .date-chip {
+    white-space: normal;
+    line-height: 1.4;
+  }
+}
