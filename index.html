@@ -31,7 +31,120 @@
     <main class="main">
       <header class="topbar"><div><span class="top-label">INORGANIC CHEMISTRY</span><span class="top-divider">/</span><span>期末复习</span></div><button class="text-button" id="backup-button" type="button">备份学习记录 <span>↗</span></button></header>
       <section class="workspace">
-        <div id="app" aria-live="polite"></div>
+        
+<!-- ===== 3D 分子实验室 (Three.js) ===== -->
+<section id="mol3d-lab" aria-label="3D 分子实验室" style="max-width:1320px;margin:18px auto;padding:0 16px;box-sizing:border-box">
+ <details open style="background:#ffffff;border:1px solid #dce8e4;border-radius:14px;overflow:hidden;box-shadow:0 4px 18px rgba(0,0,0,.06)">
+  <summary style="cursor:pointer;padding:14px 18px;font-weight:800;font-size:17px;color:#1d665d;list-style:none">🧪 3D 分子实验室 · VSEPR 几何 <span style="font-weight:400;font-size:13px;color:#183b3a;opacity:.65">（拖动旋转 · 滚轮/双指缩放 · 点标题可折叠）</span></summary>
+  <div style="padding:0 18px 18px">
+   <div id="mol3d-btns" style="display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px"></div>
+   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px;align-items:stretch">
+    <div id="mol3d-stage" style="position:relative;height:min(56vw,420px);min-height:300px;border-radius:12px;overflow:hidden;background:radial-gradient(circle at 50% 35%,#ffffff,#f4f8f6);border:1px solid #dce8e4;touch-action:none">
+      <div id="mol3d-fallback" style="position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:20px;color:#183b3a;font-size:14px">正在加载 3D 分子模型…<br>若长时间无画面，可能是网络无法访问 CDN，请检查网络后刷新。</div>
+    </div>
+    <div style="border:1px solid #dce8e4;border-radius:12px;padding:16px;background:#f4f8f6;color:#183b3a">
+      <div id="mol3d-name" style="font-size:24px;font-weight:800;color:#1d665d">H₂O 水</div>
+      <div id="mol3d-geo" style="margin:6px 0;font-weight:700;color:#b65336"></div>
+      <div id="mol3d-info" style="font-size:14px;line-height:1.8"></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px">
+        <button type="button" id="mol3d-spin" style="padding:9px 16px;border-radius:999px;border:1px solid #1d665d;background:#1d665d;color:#fff;cursor:pointer;font:inherit">⏸ 暂停旋转</button>
+        <button type="button" id="mol3d-reset" style="padding:9px 16px;border-radius:999px;border:1px solid #1d665d;background:transparent;color:#1d665d;cursor:pointer;font:inherit">↺ 重置视角</button>
+      </div>
+      <p style="font-size:12.5px;opacity:.65;margin:12px 0 0">球棍模型：原子颜色按 CPK 惯例（H 白、C 灰黑、O 红、N 蓝、F 浅绿、Cl 绿、S 黄、P 橙、B 粉）。键长为示意比例，重点看键角与空间构型。</p>
+    </div>
+   </div>
+  </div>
+ </details>
+</section>
+<script>
+setTimeout(function(){var s=document.getElementById('mol3d-stage');if(s&&!s.dataset.ready){var f=document.getElementById('mol3d-fallback');if(f)f.innerHTML='⚠️ 3D 模型加载失败（CDN 无法访问）。<br>下方文字说明仍可复习；联网后刷新页面即可恢复 3D。';}},9000);
+</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+const CPK={H:0xffffff,C:0x333333,O:0xe03131,N:0x3050f8,F:0x90e050,Cl:0x1ff01f,S:0xffff30,P:0xff8000,B:0xffb5b5};
+const RAD={H:.32,C:.55,O:.55,N:.55,F:.5,Cl:.72,S:.75,P:.78,B:.62};
+const V=(x,y,z)=>new THREE.Vector3(x,y,z);
+const pol=(deg,len=1.55)=>{const r=deg*Math.PI/180;return V(Math.sin(r)*len,Math.cos(r)*len,0);};
+const MOLS=[
+ {id:'H2O',name:'H₂O 水',geo:'角形（V 形）· 键角 104.5°',info:'中心 O：2 对成键电子 + 2 对孤对电子，电子对几何为四面体，分子几何为角形。杂化 sp³。孤对电子排斥更强，把键角从 109.5° 压到 104.5°。极性分子。',atoms:[['O',V(0,.25,0)],['H',pol(52.25,1.45).add(V(0,.25,0))],['H',pol(-52.25,1.45).add(V(0,.25,0))]],bonds:[[0,1],[0,2]]},
+ {id:'CO2',name:'CO₂ 二氧化碳',geo:'直线形 · 键角 180°',info:'中心 C：2 个双键域、无孤对电子，VSEPR 为 AX₂ 直线形。杂化 sp。两个 C=O 键偶极大小相等方向相反，分子整体非极性。',atoms:[['C',V(0,0,0)],['O',V(-1.65,0,0)],['O',V(1.65,0,0)]],bonds:[[0,1,2],[0,2,2]]},
+ {id:'CH4',name:'CH₄ 甲烷',geo:'正四面体 · 键角 109.5°',info:'中心 C：4 对成键电子、无孤对电子，AX₄ 正四面体，四个 H 位于四面体顶点。杂化 sp³。非极性分子。',atoms:[['C',V(0,0,0)],...[[1,1,1],[1,-1,-1],[-1,1,-1],[-1,-1,1]].map(d=>['H',V(...d).normalize().multiplyScalar(1.55)])],bonds:[[0,1],[0,2],[0,3],[0,4]]},
+ {id:'NH3',name:'NH₃ 氨',geo:'三角锥形 · 键角 107°',info:'中心 N：3 对成键电子 + 1 对孤对电子，电子对几何为四面体，分子几何为三角锥。杂化 sp³。孤对电子把键角从 109.5° 压到约 107°。极性分子，能形成氢键。',atoms:[['N',V(0,.55,0)],...[0,120,240].map(a=>{const r=a*Math.PI/180;return['H',V(Math.cos(r)*1.35,-.45,Math.sin(r)*1.35)];})],bonds:[[0,1],[0,2],[0,3]]},
+ {id:'BF3',name:'BF₃ 三氟化硼',geo:'平面三角形 · 键角 120°',info:'中心 B：3 对成键电子、无孤对电子，AX₃ 平面三角形，四个原子共平面。杂化 sp²，剩余空 p 轨道使 BF₃ 成为路易斯酸。非极性分子。',atoms:[['B',V(0,0,0)],...[90,210,330].map(a=>{const r=a*Math.PI/180;return['F',V(Math.cos(r)*1.6,Math.sin(r)*1.6,0)];})],bonds:[[0,1],[0,2],[0,3]]},
+ {id:'PCl5',name:'PCl₅ 五氯化磷',geo:'三角双锥 · 键角 120° / 90°',info:'中心 P：5 对成键电子、无孤对电子，AX₅ 三角双锥。赤道面 3 个 Cl 互成 120°，轴向 2 个 Cl 与赤道面成 90°。杂化 sp³d。轴向键略长、较活泼。',atoms:[['P',V(0,0,0)],['Cl',V(0,1.85,0)],['Cl',V(0,-1.85,0)],...[0,120,240].map(a=>{const r=a*Math.PI/180;return['Cl',V(Math.cos(r)*1.65,0,Math.sin(r)*1.65)];})],bonds:[[0,1],[0,2],[0,3],[0,4],[0,5]]},
+ {id:'SF6',name:'SF₆ 六氟化硫',geo:'正八面体 · 键角 90° / 180°',info:'中心 S：6 对成键电子、无孤对电子，AX₆ 正八面体，6 个 F 位于 ±x、±y、±z 方向。杂化 sp³d²。高度对称、化学性质极稳定，是优良绝缘气体。',atoms:[['S',V(0,0,0)],...[[1.75,0,0],[-1.75,0,0],[0,1.75,0],[0,-1.75,0],[0,0,1.75],[0,0,-1.75]].map(d=>['F',V(...d)])],bonds:[[0,1],[0,2],[0,3],[0,4],[0,5],[0,6]]},
+];
+const stage=document.getElementById('mol3d-stage');
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+stage.appendChild(renderer.domElement);
+renderer.domElement.style.cssText='position:absolute;inset:0;width:100%;height:100%;display:block';
+const scene=new THREE.Scene();
+const camera=new THREE.PerspectiveCamera(45,1,.1,100);camera.position.set(3.4,2.2,5.2);
+const controls=new OrbitControls(camera,renderer.domElement);
+controls.enableDamping=true;controls.autoRotate=true;controls.autoRotateSpeed=1.6;
+controls.minDistance=3;controls.maxDistance=11;
+scene.add(new THREE.AmbientLight(0xffffff,.75));
+const key=new THREE.DirectionalLight(0xffffff,1.6);key.position.set(4,6,5);scene.add(key);
+const fill=new THREE.DirectionalLight(0xdfeaff,.7);fill.position.set(-5,-2,-4);scene.add(fill);
+function label(text){
+ const c=document.createElement('canvas');c.width=c.height=128;const g=c.getContext('2d');
+ g.font='bold 62px sans-serif';g.textAlign='center';g.textBaseline='middle';
+ g.lineWidth=10;g.strokeStyle='rgba(255,255,255,.9)';g.strokeText(text,64,66);g.fillStyle='#223';g.fillText(text,64,66);
+ const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:new THREE.CanvasTexture(c),transparent:true,depthTest:false}));
+ sp.scale.set(.62,.62,1);return sp;
+}
+let group=null;
+function build(mol){
+ if(group){scene.remove(group);group.traverse(o=>{o.geometry?.dispose();o.material?.map?.dispose();o.material?.dispose();});}
+ group=new THREE.Group();
+ mol.bonds.forEach(([i,j,order=1])=>{
+  const a=mol.atoms[i][1],b=mol.atoms[j][1],dir=b.clone().sub(a),len=dir.length();
+  const offsets=order===2?[-.13,.13]:[0];
+  offsets.forEach(off=>{
+   const cyl=new THREE.Mesh(new THREE.CylinderGeometry(.11,.11,len,20),new THREE.MeshStandardMaterial({color:0x9aa3ad,roughness:.45}));
+   const perp=Math.abs(dir.clone().normalize().y)>.9?V(1,0,0):V(0,1,0);
+   const side=new THREE.Vector3().crossVectors(dir,perp).normalize().multiplyScalar(off);
+   cyl.position.copy(a).add(b).multiplyScalar(.5).add(side);
+   cyl.quaternion.setFromUnitVectors(V(0,1,0),dir.clone().normalize());
+   group.add(cyl);
+  });
+ });
+ mol.atoms.forEach(([el,pos])=>{
+  const s=new THREE.Mesh(new THREE.SphereGeometry(RAD[el],40,28),new THREE.MeshStandardMaterial({color:CPK[el],roughness:.32,metalness:.05}));
+  s.position.copy(pos);group.add(s);
+  const lb=label(el);lb.position.copy(pos).add(V(0,RAD[el]+.34,0));group.add(lb);
+ });
+ scene.add(group);
+ document.getElementById('mol3d-name').textContent=mol.name;
+ document.getElementById('mol3d-geo').textContent=mol.geo;
+ document.getElementById('mol3d-info').textContent=mol.info;
+ document.querySelectorAll('#mol3d-btns button').forEach(b=>{
+  const on=b.dataset.id===mol.id;
+  b.style.background=on?'#1d665d':'transparent';b.style.color=on?'#fff':'#1d665d';
+ });
+}
+const btnBox=document.getElementById('mol3d-btns');
+MOLS.forEach(m=>{
+ const b=document.createElement('button');b.type='button';b.dataset.id=m.id;b.textContent=m.name.split(' ')[0];
+ b.style.cssText='padding:8px 15px;border-radius:999px;border:1px solid #1d665d;cursor:pointer;font:inherit;font-weight:700;background:transparent;color:#1d665d';
+ b.onclick=()=>build(m);btnBox.appendChild(b);
+});
+const spinBtn=document.getElementById('mol3d-spin');
+spinBtn.onclick=()=>{controls.autoRotate=!controls.autoRotate;spinBtn.textContent=controls.autoRotate?'⏸ 暂停旋转':'▶ 自动旋转';};
+document.getElementById('mol3d-reset').onclick=()=>{camera.position.set(3.4,2.2,5.2);controls.target.set(0,0,0);};
+function resize(){const w=stage.clientWidth,h=stage.clientHeight;if(!w||!h)return;renderer.setSize(w,h);camera.aspect=w/h;camera.updateProjectionMatrix();}
+new ResizeObserver(resize).observe(stage);resize();
+build(MOLS[0]);
+stage.dataset.ready='1';
+document.getElementById('mol3d-fallback')?.remove();
+let visible=true;new IntersectionObserver(e=>visible=e[0].isIntersecting).observe(stage);
+renderer.setAnimationLoop(()=>{if(!visible)return;controls.update();renderer.render(scene,camera);});
+</script>
+<!-- ===== /3D 分子实验室 ===== -->
+<div id="app" aria-live="polite"></div>
         <footer><span>复习实验室 · 按自己的节奏，向前一点</span><span><a href="https://www.aft.org/sites/default/files/dunlosky_0.pdf" target="_blank" rel="noopener noreferrer">学习方法参考 ↗</a></span></footer>
       </section>
     </main>
