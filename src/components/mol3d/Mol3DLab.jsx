@@ -1,15 +1,18 @@
 import { useEffect, useRef, useState } from 'react';
+import { Atom, ChevronDown, Pause, RotateCcw, RotateCw } from 'lucide-react';
 import { ATOM_RADII, CPK_COLORS, MOLECULES } from './molecules';
 import SpotlightCard from '../reactbits/SpotlightCard';
+import Magnet from '../reactbits/Magnet';
+import { ChemText } from '../../utils/katex';
 
-export default function Mol3DLab({ spotlightColor = 'rgba(35, 77, 123, 0.08)' }) {
+export default function Mol3DLab({ spotlightColor = 'rgba(129, 140, 248, 0.16)' }) {
   const [activeId, setActiveId] = useState(MOLECULES[0].id);
   const [isOpen, setIsOpen] = useState(true);
   const [autoRotate, setAutoRotate] = useState(() => {
     if (typeof window === 'undefined' || !window.matchMedia) return true;
     return !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   });
-  const [status, setStatus] = useState('loading'); // 'loading' | 'ready' | 'error'
+  const [status, setStatus] = useState('loading');
   const [errorMsg, setErrorMsg] = useState('');
 
   const stageRef = useRef(null);
@@ -75,28 +78,32 @@ export default function Mol3DLab({ spotlightColor = 'rgba(35, 77, 123, 0.08)' })
       controls.minDistance = 2.8;
       controls.maxDistance = 11;
       controls.autoRotate = autoRotateRef.current;
-      controls.autoRotateSpeed = 1.5;
+      controls.autoRotateSpeed = 1.45;
 
-      scene.add(new THREE.HemisphereLight(0xffffff, 0xd8d2c5, 0.95));
-      const keyLight = new THREE.DirectionalLight(0xffffff, 1.35);
+      // Studio lighting calibrated for dark glass stage
+      scene.add(new THREE.HemisphereLight(0xf1f5ff, 0x1e2942, 1.15));
+      const keyLight = new THREE.DirectionalLight(0xffffff, 1.55);
       keyLight.position.set(4.5, 6.5, 5.5);
       scene.add(keyLight);
-      const rimLight = new THREE.DirectionalLight(0xdce8f8, 0.65);
+      const rimLight = new THREE.DirectionalLight(0xa78bfa, 0.85);
       rimLight.position.set(-5, -2.5, -4);
       scene.add(rimLight);
+      const fillLight = new THREE.DirectionalLight(0x38bdf8, 0.45);
+      fillLight.position.set(-3, 4, 3);
+      scene.add(fillLight);
 
       function makeLabel(text) {
         const c = document.createElement('canvas');
         c.width = 128;
         c.height = 128;
         const g = c.getContext('2d');
-        g.font = '700 60px "PingFang SC","Microsoft YaHei",sans-serif';
+        g.font = '700 58px "PingFang SC","Microsoft YaHei",sans-serif';
         g.textAlign = 'center';
         g.textBaseline = 'middle';
-        g.lineWidth = 12;
-        g.strokeStyle = 'rgba(255,253,249,0.95)';
+        g.lineWidth = 14;
+        g.strokeStyle = 'rgba(7, 11, 26, 0.92)';
         g.strokeText(text, 64, 66);
-        g.fillStyle = '#1F2329';
+        g.fillStyle = '#f8fafc';
         g.fillText(text, 64, 66);
         const tex = new THREE.CanvasTexture(c);
         tex.needsUpdate = true;
@@ -137,7 +144,7 @@ export default function Mol3DLab({ spotlightColor = 'rgba(35, 77, 123, 0.08)' })
           offsets.forEach((off) => {
             const cyl = new THREE.Mesh(
               new THREE.CylinderGeometry(0.1, 0.1, len, 20),
-              new THREE.MeshStandardMaterial({ color: 0x8f98a3, roughness: 0.42, metalness: 0.08 })
+              new THREE.MeshStandardMaterial({ color: 0xb6c2d6, roughness: 0.34, metalness: 0.18 })
             );
             cyl.position.copy(a).add(b).multiplyScalar(0.5).addScaledVector(sideDir, off);
             cyl.quaternion.setFromUnitVectors(V(0, 1, 0), unit);
@@ -150,9 +157,9 @@ export default function Mol3DLab({ spotlightColor = 'rgba(35, 77, 123, 0.08)' })
           const sphere = new THREE.Mesh(
             new THREE.SphereGeometry(r, 36, 24),
             new THREE.MeshStandardMaterial({
-              color: CPK_COLORS[el] ?? 0x888888,
-              roughness: 0.3,
-              metalness: 0.06,
+              color: CPK_COLORS[el] ?? 0x94a3b8,
+              roughness: 0.24,
+              metalness: 0.12,
             })
           );
           sphere.position.copy(pos);
@@ -256,51 +263,38 @@ export default function Mol3DLab({ spotlightColor = 'rgba(35, 77, 123, 0.08)' })
   }, []);
 
   useEffect(() => {
-    if (engineRef.current) {
-      engineRef.current.buildMolecule(activeMol);
-    }
+    if (engineRef.current) engineRef.current.buildMolecule(activeMol);
   }, [activeMol]);
 
   useEffect(() => {
-    if (engineRef.current) {
-      engineRef.current.setAutoRotate(autoRotate);
-    }
+    if (engineRef.current) engineRef.current.setAutoRotate(autoRotate);
   }, [autoRotate]);
 
   useEffect(() => {
-    if (engineRef.current) {
-      engineRef.current.updateLoop();
-    }
+    if (engineRef.current) engineRef.current.updateLoop();
   }, [isOpen]);
 
   return (
     <section id="mol3d-lab" className="mol3d-wrap" aria-label="3D 分子实验室">
       <details
         id="mol3d-details"
-        className="mol3d-details"
+        className="mol3d-details glass-card"
         open={isOpen}
         onToggle={(e) => setIsOpen(e.currentTarget.open)}
       >
         <summary className="mol3d-summary">
           <div className="mol3d-summary-left">
-            <span className="mol3d-title">3D 分子实验室（VSEPR 空间构型）</span>
-            <span className="mol3d-sub">拖动旋转，滚轮或双指缩放，点击标题折叠</span>
+            <span className="mol3d-icon-badge" aria-hidden="true">
+              <Atom size={18} strokeWidth={1.9} />
+            </span>
+            <div>
+              <span className="mol3d-title">3D 分子实验室（VSEPR 空间构型）</span>
+              <span className="mol3d-sub">拖动旋转，滚轮或双指缩放，点击标题可收起</span>
+            </div>
           </div>
           <span className="mol3d-chevron">
             <span>{isOpen ? '收起' : '展开'}</span>
-            <svg
-              aria-hidden="true"
-              width="16"
-              height="16"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="2"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            >
-              <polyline points="6 9 12 15 18 9" />
-            </svg>
+            <ChevronDown size={16} strokeWidth={2} />
           </span>
         </summary>
 
@@ -316,7 +310,7 @@ export default function Mol3DLab({ spotlightColor = 'rgba(35, 77, 123, 0.08)' })
                   aria-pressed={on}
                   onClick={() => setActiveId(m.id)}
                 >
-                  {m.btn}
+                  <ChemText text={m.btn} />
                 </button>
               );
             })}
@@ -342,60 +336,64 @@ export default function Mol3DLab({ spotlightColor = 'rgba(35, 77, 123, 0.08)' })
               <div>
                 <div className="mol3d-name-row">
                   <div id="mol3d-name" className="mol3d-name">
-                    {activeMol.name}
+                    <ChemText text={activeMol.name} />
                   </div>
                   <span id="mol3d-ax" className="mol3d-type-tag">
-                    {activeMol.ax}
+                    <ChemText text={activeMol.ax} />
                   </span>
                 </div>
                 <div className="mol3d-specs">
                   <div className="mol3d-spec">
                     <span className="mol3d-spec-k">空间构型</span>
                     <span id="mol3d-geo" className="mol3d-spec-v">
-                      {activeMol.geo}
+                      <ChemText text={activeMol.geo} />
                     </span>
                   </div>
                   <div className="mol3d-spec">
                     <span className="mol3d-spec-k">键角</span>
                     <span id="mol3d-angle" className="mol3d-spec-v">
-                      {activeMol.angle}
+                      <ChemText text={activeMol.angle} />
                     </span>
                   </div>
                   <div className="mol3d-spec">
                     <span className="mol3d-spec-k">中心原子杂化</span>
                     <span id="mol3d-hyb" className="mol3d-spec-v">
-                      {activeMol.hyb}
+                      <ChemText text={activeMol.hyb} />
                     </span>
                   </div>
                   <div className="mol3d-spec">
                     <span className="mol3d-spec-k">孤对电子</span>
                     <span id="mol3d-lp" className="mol3d-spec-v">
-                      {activeMol.lp}
+                      <ChemText text={activeMol.lp} />
                     </span>
                   </div>
                 </div>
                 <p id="mol3d-info" className="mol3d-desc">
-                  {activeMol.info}
+                  <ChemText text={activeMol.info} />
                 </p>
               </div>
 
               <div>
                 <div className="mol3d-actions">
-                  <button
-                    type="button"
-                    id="mol3d-spin"
-                    className={`mol3d-ctrl-btn ${autoRotate ? 'is-primary' : ''}`}
-                    onClick={() => setAutoRotate((v) => !v)}
-                  >
-                    {autoRotate ? '暂停自动旋转' : '开启自动旋转'}
-                  </button>
+                  <Magnet strength={0.16}>
+                    <button
+                      type="button"
+                      id="mol3d-spin"
+                      className={`mol3d-ctrl-btn ${autoRotate ? 'is-primary' : ''}`}
+                      onClick={() => setAutoRotate((v) => !v)}
+                    >
+                      {autoRotate ? <Pause size={14} strokeWidth={2} /> : <RotateCw size={14} strokeWidth={2} />}
+                      <span>{autoRotate ? '暂停自动旋转' : '开启自动旋转'}</span>
+                    </button>
+                  </Magnet>
                   <button
                     type="button"
                     id="mol3d-reset"
                     className="mol3d-ctrl-btn"
                     onClick={() => engineRef.current?.resetView()}
                   >
-                    重置视角
+                    <RotateCcw size={14} strokeWidth={2} />
+                    <span>重置视角</span>
                   </button>
                 </div>
                 <p className="mol3d-legend">

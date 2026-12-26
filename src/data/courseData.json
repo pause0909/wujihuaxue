@@ -10,7 +10,7 @@
           "id": "1-1",
           "title": "体系、环境和相",
           "explain": "选择研究对象称为体系，体系以外是环境。敞开体系可与环境交换物质和能量；封闭体系不能交换物质但可以交换能量；孤立体系二者都不交换。相是物理和化学性质均匀的部分，彼此之间存在界面。相数与物质种数不一定相同。",
-          "formula": "敞开：物质、能量可交换；封闭：仅能量可交换；孤立：二者均不可交换",
+          "formula": "体系 $+$ 环境 $=$ 宇宙；相数取决于均匀区与物理界面的数目",
           "remember": "先判断能不能过边界，再数性质均一的区域：冰水同一种物质，却有固、液两相。",
           "check": {
             "question": "冰与液态水共存时，体系有几种物质、几个相？",
@@ -20,7 +20,7 @@
               "一种物质、一相"
             ],
             "answer": 0,
-            "feedback": "冰与水都是 H₂O，但分别处于固态和液态，存在界面，因此有两相。"
+            "feedback": "冰与水都是 $\\ce{H2O}$，但分别处于固态和液态，存在界面，因此有两相。"
           },
           "example": {
             "source": "依据教师第一章讲义，自编示例",
@@ -46,7 +46,7 @@
           "id": "2-1",
           "title": "体系、状态函数与热和功",
           "explain": "体系是被选作研究对象的部分；状态函数由当前状态决定，其变化只与始态、终态有关。内能 U、焓 H、熵 S、Gibbs 能 G 都是状态函数；热 Q 和功 W 是过程中能量传递的方式，取决于途径。",
-          "formula": "ΔX = X终 − X始（X 是状态函数）",
+          "formula": "$\\Delta X = X_{\\text{终}} - X_{\\text{始}}$（$X$ 是状态函数）",
           "remember": "状态函数看两端；热和功看过程。",
           "check": {
             "question": "下列哪个量是状态函数？",
@@ -60,12 +60,12 @@
           },
           "example": {
             "source": "依据教师第二章讲义，自编示例",
-            "question": "体系经不同途径从同一始态到同一终态，ΔU 是否相同？Q 和 W 呢？",
+            "question": "体系经不同途径从同一始态到同一终态，$\\Delta U$ 是否相同？Q 和 W 呢？",
             "steps": [
               "内能是状态函数，只由两个端点决定。",
               "热和功各自依赖途径，但满足第一定律。"
             ],
-            "answer": "ΔU 相同，Q 和 W 各自可以不同。"
+            "answer": "$\\Delta U$ 相同，Q 和 W 各自可以不同。"
           },
           "practice": {
             "question": "同一体系在相同始态和终态间经历两种不同途径，以下哪个量一定相同？",
@@ -82,70 +82,70 @@
           "id": "2-2",
           "title": "热力学第一定律与符号",
           "explain": "第一定律体现能量守恒。按讲义约定，体系吸热 Q 为正、放热为负；环境对体系做功 W 为正、体系对外做功为负。功和热相加得到内能变化。",
-          "formula": "ΔU = Q + W；只有体积功时 W = −p外ΔV（恒外压）",
+          "formula": "$\\Delta U = Q + W$；只有体积功时 $W = -p_{\\text{外}}\\Delta V$（恒外压）",
           "remember": "吸热、外界对我做功均记正；体系膨胀对外做功记负。",
           "check": {
-            "question": "体系吸热 100 J，同时对外做功 30 J，ΔU 为多少？",
+            "question": "体系吸热 $100\\ \\mathrm{J}$，同时对外做功 $30\\ \\mathrm{J}$，$\\Delta U$ 为多少？",
             "options": [
-              "70 J",
-              "130 J",
-              "−70 J"
+              "$70\\ \\mathrm{J}$",
+              "$130\\ \\mathrm{J}$",
+              "$-70\\ \\mathrm{J}$"
             ],
             "answer": 0,
-            "feedback": "Q=+100 J、W=−30 J，所以 ΔU=70 J。"
+            "feedback": "Q=$+100\\ \\mathrm{J}$、W=$-30\\ \\mathrm{J}$，所以 $\\Delta U = 70\\ \\mathrm{J}$。"
           },
           "example": {
             "source": "依据教师第二章讲义，自编示例",
-            "question": "封闭体系放热 50 J，外界对体系做功 20 J，求 ΔU。",
+            "question": "封闭体系放热 $50\\ \\mathrm{J}$，外界对体系做功 $20\\ \\mathrm{J}$，求 $\\Delta U$。",
             "steps": [
-              "放热 Q=−50 J。",
-              "外界做功 W=+20 J。",
-              "代入 ΔU=Q+W。"
+              "放热 Q=$-50\\ \\mathrm{J}$。",
+              "外界做功 W=$+20\\ \\mathrm{J}$。",
+              "代入 $\\Delta U$=Q+W。"
             ],
-            "answer": "ΔU=−30 J。"
+            "answer": "$\\Delta U = -30\\ \\mathrm{J}$。"
           },
           "practice": {
-            "question": "体系吸热 80 J，外界对体系做功 10 J，ΔU 是多少？",
+            "question": "体系吸热 $80\\ \\mathrm{J}$，外界对体系做功 $10\\ \\mathrm{J}$，$\\Delta U$ 是多少？",
             "options": [
-              "70 J",
-              "90 J",
-              "−90 J"
+              "$70\\ \\mathrm{J}$",
+              "$90\\ \\mathrm{J}$",
+              "$-90\\ \\mathrm{J}$"
             ],
             "answer": 1,
-            "feedback": "吸热与外界对体系做功均为正，ΔU=80+10=90 J。"
+            "feedback": "吸热与外界对体系做功均为正，$\\Delta U$=80+10=$90\\ \\mathrm{J}$。"
           }
         },
         {
           "id": "2-3",
           "title": "反应进度与热化学方程式",
           "explain": "反应进度把不同物质的量变化换算为同一反应发生的程度。物质的化学计量数 ν 对反应物取负、生成物取正。方程式系数改变，所对应的反应进度与摩尔反应焓也随之改变。热化学方程式需要标明物态。",
-          "formula": "Δξ = Δnᵢ/νᵢ；ΔH = ξΔᵣHₘ（在对应条件下）",
+          "formula": "$\\Delta \\xi = \\dfrac{\\Delta n_i}{\\nu_i}$；$\\Delta H = \\xi \\Delta_{\\mathrm{r}}H_{\\mathrm{m}}$（在对应条件下）",
           "remember": "先对好方程式，反应物系数带负号；方程式乘几，摩尔反应焓乘几。",
           "check": {
-            "question": "N₂+3H₂→2NH₃，消耗 3 mol H₂ 时反应进度变化多少？",
+            "question": "$\\ce{N2 + 3H2 -> 2NH3}$，消耗 $3\\ \\mathrm{mol}$ $\\ce{H2}$ 时反应进度变化多少？",
             "options": [
-              "1 mol",
-              "2 mol",
-              "3 mol"
+              "$1\\ \\mathrm{mol}$",
+              "$2\\ \\mathrm{mol}$",
+              "$3\\ \\mathrm{mol}$"
             ],
             "answer": 0,
-            "feedback": "ν(H₂)=−3，Δξ=Δn(H₂)/ν(H₂)=−3/(−3)=1 mol。"
+            "feedback": "ν($\\ce{H2}$)=−3，$\\Delta \\xi = \\Delta n$($\\ce{H2}$)/ν($\\ce{H2}$)=−3/(−3)=$1\\ \\mathrm{mol}$。"
           },
           "example": {
             "source": "依据教师第二章讲义，自编示例",
-            "question": "N₂+3H₂→2NH₃，若生成 0.40 mol NH₃，求反应进度及消耗 N₂ 的量。",
+            "question": "$\\ce{N2 + 3H2 -> 2NH3}$，若生成 $0.40\\ \\mathrm{mol}$ $\\ce{NH3}$，求反应进度及消耗 $\\ce{N2}$ 的量。",
             "steps": [
-              "NH₃ 的计量数为 +2，Δξ=0.40/2=0.20 mol。",
-              "N₂ 的计量数为 −1，Δn(N₂)=−1×0.20=−0.20 mol。"
+              "$\\ce{NH3}$ 的计量数为 +2，$\\Delta \\xi$=0.40/2=$0.20\\ \\mathrm{mol}$。",
+              "$\\ce{N2}$ 的计量数为 −1，$\\Delta n$($\\ce{N2}$)=−1×0.20=$-0.20\\ \\mathrm{mol}$。"
             ],
-            "answer": "反应进度增加 0.20 mol，消耗 N₂ 0.20 mol。"
+            "answer": "反应进度增加 $0.20\\ \\mathrm{mol}$，消耗 $\\ce{N2}$ $0.20\\ \\mathrm{mol}$。"
           },
           "practice": {
-            "question": "某反应按所写方程式的 ΔᵣHₘ=−100 kJ·mol⁻¹；方程式全部系数乘 2，对应 ΔᵣHₘ 为多少？",
+            "question": "某反应按所写方程式的 $\\Delta_{\\mathrm{r}}H_{\\mathrm{m}} = -100\\ \\mathrm{kJ\\cdot mol^{-1}}$；方程式全部系数乘 2，对应 $\\Delta_{\\mathrm{r}}H_{\\mathrm{m}}$ 为多少？",
             "options": [
-              "−50 kJ·mol⁻¹",
-              "−100 kJ·mol⁻¹",
-              "−200 kJ·mol⁻¹"
+              "$-50\\ \\mathrm{kJ\\cdot mol^{-1}}$",
+              "$-100\\ \\mathrm{kJ\\cdot mol^{-1}}$",
+              "$-200\\ \\mathrm{kJ\\cdot mol^{-1}}$"
             ],
             "answer": 2,
             "feedback": "热化学方程式的系数乘 2，所对应摩尔反应焓也乘 2。"
@@ -154,44 +154,44 @@
         {
           "id": "2-4",
           "title": "恒容热、恒压热与焓",
-          "explain": "焓定义为 H=U+pV。在仅做体积功的条件下，恒容热 Qᵥ=ΔU；恒压热 Qₚ=ΔH。放热过程 ΔH<0，吸热过程 ΔH>0。对理想气体反应，比较前后气体的物质的量。",
-          "formula": "H = U+pV；Qᵥ=ΔU；Qₚ=ΔH；ΔᵣHₘ=ΔᵣUₘ+Δν(g)RT（理想气体）",
+          "explain": "焓定义为 $H = U + pV$。在仅做体积功的条件下，恒容热 $Q_{V} = \\Delta U$；恒压热 $Q_{p} = \\Delta H$。放热过程 $\\Delta H$<0，吸热过程 $\\Delta H$>0。对理想气体反应，比较前后气体的物质的量。",
+          "formula": "$H = U + pV$；$Q_V = \\Delta U$（恒容、仅体积功）；$Q_p = \\Delta H$（恒压、仅体积功）",
           "remember": "恒容看 U，恒压看 H；题目要同时满足只做体积功。",
           "check": {
             "question": "恒压、只有体积功的过程中，体系吸收的热量等于什么？",
             "options": [
-              "ΔH",
-              "ΔU 总是相等",
-              "−ΔH"
+              "$\\Delta H$",
+              "$\\Delta U$ 总是相等",
+              "−$\\Delta H$"
             ],
             "answer": 0,
-            "feedback": "恒压且只有体积功时 Qₚ=ΔH。"
+            "feedback": "恒压且只有体积功时 $Q_{p} = \\Delta H$。"
           },
           "example": {
             "source": "依据教师第二章讲义，自编示例",
-            "question": "某反应在恒压且仅做体积功时放出 12 kJ 热量，求体系焓变。",
+            "question": "某反应在恒压且仅做体积功时放出 $12\\ \\mathrm{kJ}$ 热量，求体系焓变。",
             "steps": [
-              "体系放热，所以 Qₚ=−12 kJ。",
-              "在给定条件下 ΔH=Qₚ。"
+              "体系放热，所以 $Q_{p} = -12\\ \\mathrm{kJ}$。",
+              "在给定条件下 $\\Delta H = Q_{p}$。"
             ],
-            "answer": "ΔH=−12 kJ。"
+            "answer": "$\\Delta H = -12\\ \\mathrm{kJ}$。"
           },
           "practice": {
-            "question": "恒容、仅做体积功，体系吸热 4 kJ，ΔU 是多少？",
+            "question": "恒容、仅做体积功，体系吸热 $4\\ \\mathrm{kJ}$，$\\Delta U$ 是多少？",
             "options": [
-              "−4 kJ",
-              "+4 kJ",
+              "$-4\\ \\mathrm{kJ}$",
+              "$+4\\ \\mathrm{kJ}$",
               "无法判断"
             ],
             "answer": 1,
-            "feedback": "恒容下体积功为零，Qᵥ=ΔU=+4 kJ。"
+            "feedback": "恒容下体积功为零，$Q_{V} = \\Delta U = +4\\ \\mathrm{kJ}$。"
           }
         },
         {
           "id": "2-5",
           "title": "盖斯定律：把反应相加",
           "explain": "焓是状态函数。无论实际反应经过什么路径，只要始态和终态相同，总焓变等于各步骤焓变之和。反应倒写，焓变变号；方程式乘以系数，焓变也乘以相同系数。",
-          "formula": "ΔH总 = ΣΔH各步；倒写反应：ΔH逆=−ΔH正",
+          "formula": "$\\Delta H_{\\text{总}} = \\sum \\Delta H_{\\text{各步}}$；倒写反应：$\\Delta H_{\\text{逆}} = -\\Delta H_{\\text{正}}$",
           "remember": "方程式怎么加减乘除，焓变就同步怎么加减乘除。",
           "check": {
             "question": "如果某热化学反应倒写，对应焓变怎样变化？",
@@ -205,30 +205,30 @@
           },
           "example": {
             "source": "《普通化学》第七版，纸质第15页例1.3（PDF第37页）",
-            "question": "已知 2H₂+O₂→2H₂O(g)，ΔH₁=−483.64 kJ·mol⁻¹；2Ni+O₂→2NiO，ΔH₂=−479.4 kJ·mol⁻¹。求 NiO+H₂→Ni+H₂O(g) 的摩尔等压热。",
+            "question": "已知 $\\ce{2H2 + O2 -> 2H2O(g)}$，$\\Delta H_{1} = -483.64\\ \\mathrm{kJ\\cdot mol^{-1}}$；$\\ce{2Ni + O2 -> 2NiO}$，$\\Delta H_{2} = -479.4\\ \\mathrm{kJ\\cdot mol^{-1}}$。求 $\\ce{NiO + H2 -> Ni + H2O(g)}$ 的摩尔等压热。",
             "steps": [
-              "将第一式减去第二式：2H₂+2NiO→2H₂O(g)+2Ni。",
+              "将第一式减去第二式：$\\ce{2H2 + 2NiO -> 2H2O(g) + 2Ni}$。",
               "得到的方程式再除以 2，恰好对应目标反应。",
-              "所以 ΔᵣHₘ=(ΔH₁−ΔH₂)/2=(−483.64+479.4)/2。"
+              "所以 $\\Delta_{\\mathrm{r}}H_{\\mathrm{m}}$=($\\Delta H_{1} - \\Delta H_{2}$)/2=(−483.64+479.4)/2。"
             ],
-            "answer": "ΔᵣHₘ=−2.12 kJ·mol⁻¹，为放热反应。"
+            "answer": "$\\Delta_{\\mathrm{r}}H_{\\mathrm{m}} = -2.12\\ \\mathrm{kJ\\cdot mol^{-1}}$，为放热反应。"
           },
           "practice": {
-            "question": "A→B 的 ΔH=−50 kJ·mol⁻¹，B→C 的 ΔH=+20 kJ·mol⁻¹。A→C 的 ΔH 为多少？",
+            "question": "A→B 的 $\\Delta H = -50\\ \\mathrm{kJ\\cdot mol^{-1}}$，B→C 的 $\\Delta H = +20\\ \\mathrm{kJ\\cdot mol^{-1}}$。A→C 的 $\\Delta H$ 为多少？",
             "options": [
-              "−70 kJ·mol⁻¹",
-              "−30 kJ·mol⁻¹",
-              "+30 kJ·mol⁻¹"
+              "$-70\\ \\mathrm{kJ\\cdot mol^{-1}}$",
+              "$-30\\ \\mathrm{kJ\\cdot mol^{-1}}$",
+              "$+30\\ \\mathrm{kJ\\cdot mol^{-1}}$"
             ],
             "answer": 1,
-            "feedback": "两步相加：−50+20=−30 kJ·mol⁻¹。"
+            "feedback": "两步相加：−50+20=$-30\\ \\mathrm{kJ\\cdot mol^{-1}}$。"
           }
         },
         {
           "id": "2-6",
           "title": "标准生成焓计算反应焓",
-          "explain": "标准摩尔生成焓指在指定温度的标准态下，由各元素的指定标准态形成 1 mol 该物质的焓变。反应焓等于生成物生成焓的计量数加权和减去反应物对应加权和；注意物态、系数与温度。",
-          "formula": "ΔᵣHₘ° = Σν产物ΔfHₘ°(产物) − Σν反应物ΔfHₘ°(反应物)",
+          "explain": "标准摩尔生成焓指在指定温度的标准态下，由各元素的指定标准态形成 $1\\ \\mathrm{mol}$ 该物质的焓变。反应焓等于生成物生成焓的计量数加权和减去反应物对应加权和；注意物态、系数与温度。",
+          "formula": "$\\Delta_{\\mathrm{r}}H_{\\mathrm{m}}^{\\circ} = \\sum \\nu_i \\Delta_{\\mathrm{f}}H_{\\mathrm{m}}^{\\circ}(\\text{产物}) - \\sum \\nu_j \\Delta_{\\mathrm{f}}H_{\\mathrm{m}}^{\\circ}(\\text{反应物})$",
           "remember": "生成物减反应物，先乘系数；标准态元素单质的标准生成焓为零。",
           "check": {
             "question": "计算标准反应焓时，生成物一侧的生成焓应如何处理？",
@@ -242,29 +242,29 @@
           },
           "example": {
             "source": "依据教师第二章讲义，自编示例",
-            "question": "反应 A→2B，设 ΔfHₘ°(A)=−100、ΔfHₘ°(B)=−80 kJ·mol⁻¹，求 ΔᵣHₘ°。",
+            "question": "反应 $\\ce{A -> 2B}$，设 $\\Delta fH_{\\mathrm{m}}$°(A)=−100、$\\Delta fH_{\\mathrm{m}}$°(B)=$-80\\ \\mathrm{kJ\\cdot mol^{-1}}$，求 $\\Delta_{\\mathrm{r}}H_{\\mathrm{m}}^{\\circ}$。",
             "steps": [
-              "生成物加权和为 2×(−80)=−160 kJ·mol⁻¹。",
+              "生成物加权和为 2×(−80)=$-160\\ \\mathrm{kJ\\cdot mol^{-1}}$。",
               "减去反应物的生成焓：−160−(−100)。"
             ],
-            "answer": "ΔᵣHₘ°=−60 kJ·mol⁻¹。"
+            "answer": "$\\Delta_{\\mathrm{r}}H_{\\mathrm{m}}^{\\circ} = -60\\ \\mathrm{kJ\\cdot mol^{-1}}$。"
           },
           "practice": {
-            "question": "A→B，ΔfHₘ°(A)=−40、ΔfHₘ°(B)=−10 kJ·mol⁻¹。ΔᵣHₘ° 为多少？",
+            "question": "A→B，$\\Delta fH_{\\mathrm{m}}$°(A)=−40、$\\Delta fH_{\\mathrm{m}}$°(B)=$-10\\ \\mathrm{kJ\\cdot mol^{-1}}$。$\\Delta_{\\mathrm{r}}H_{\\mathrm{m}}^{\\circ}$ 为多少？",
             "options": [
               "−50",
               "−30",
               "+30"
             ],
             "answer": 2,
-            "feedback": "生成物减反应物：(−10)−(−40)=+30 kJ·mol⁻¹。"
+            "feedback": "生成物减反应物：(−10)−(−40)=$+30\\ \\mathrm{kJ\\cdot mol^{-1}}$。"
           }
         },
         {
           "id": "book1-energy",
           "title": "能源利用与反应热",
           "explain": "教材在热化学后讨论能源的合理利用。燃料释放的热量可以用反应焓估算，但实际可利用的能量受设备效率、散热及过程条件影响。比较燃料时应按同一基准，如每摩尔或每千克。",
-          "formula": "恒压且仅做体积功：Qₚ=ΔH；理想计算释放的热量≈反应进度×|ΔᵣHₘ|",
+          "formula": "能量守恒与多步耦合思路：热值、效率、环保排放需同时考量",
           "remember": "先统一比较基准，再乘反应进度；理论放热不等于实际有用能量。",
           "check": {
             "question": "比较两种燃料的放热能力时，先要统一什么？",
@@ -278,22 +278,22 @@
           },
           "example": {
             "source": "依据教材第1.3节“能源的合理利用”（纸质第19页起），自编示例",
-            "question": "某燃烧反应的 ΔᵣHₘ=−500 kJ·mol⁻¹，按所写反应式发生 2.0 mol 的反应进度，求理论放热。",
+            "question": "某燃烧反应的 $\\Delta_{\\mathrm{r}}H_{\\mathrm{m}} = -500\\ \\mathrm{kJ\\cdot mol^{-1}}$，按所写反应式发生 $2.0\\ \\mathrm{mol}$ 的反应进度，求理论放热。",
             "steps": [
-              "ΔH=ξΔᵣHₘ=2.0×(−500) kJ。",
+              "$\\Delta H$=ξ$\\Delta_{\\mathrm{r}}H_{\\mathrm{m}}$=2.0×(−500) kJ。",
               "负号表示体系放热；报告放出的热量大小时取正值。"
             ],
-            "answer": "ΔH=−1000 kJ，理论放热为 1000 kJ。"
+            "answer": "$\\Delta H = -1000\\ \\mathrm{kJ}$，理论放热为 $1000\\ \\mathrm{kJ}$。"
           },
           "practice": {
-            "question": "按反应式发生 0.5 mol 反应进度，ΔᵣHₘ=−200 kJ·mol⁻¹，理论放热多少？",
+            "question": "按反应式发生 $0.5\\ \\mathrm{mol}$ 反应进度，$\\Delta_{\\mathrm{r}}H_{\\mathrm{m}} = -200\\ \\mathrm{kJ\\cdot mol^{-1}}$，理论放热多少？",
             "options": [
-              "100 kJ",
-              "200 kJ",
-              "400 kJ"
+              "$100\\ \\mathrm{kJ}$",
+              "$200\\ \\mathrm{kJ}$",
+              "$400\\ \\mathrm{kJ}$"
             ],
             "answer": 0,
-            "feedback": "放热大小为 0.5×200=100 kJ。"
+            "feedback": "放热大小为 0.5×200=$100\\ \\mathrm{kJ}$。"
           },
           "section": "1.3"
         }
@@ -309,8 +309,8 @@
           "id": "2-7",
           "title": "熵、Gibbs 能与自发方向",
           "explain": "熵是状态函数，与可访问微观状态有关。恒温恒压且只做体积功时，体系向 Gibbs 能降低的方向自发变化；达到平衡时对反应进度的 Gibbs 能变化为零。自发只说明热力学趋势，不说明速率。",
-          "formula": "ΔG=ΔH−TΔS；恒温恒压：ΔᵣG<0 正向自发，=0 平衡，>0 逆向自发",
-          "remember": "先统一单位，再算 H−TS；实际方向看实际 ΔᵣG，不等同于标准值。",
+          "formula": "$\\Delta_{\\mathrm{r}}G = \\Delta_{\\mathrm{r}}H - T\\Delta_{\\mathrm{r}}S$（等温等压、无非体积功）；$\\Delta_{\\mathrm{r}}G < 0$ 正向自发，$\\Delta_{\\mathrm{r}}G = 0$ 平衡，$\\Delta_{\\mathrm{r}}G > 0$ 逆向自发",
+          "remember": "先统一单位，再算 H−TS；实际方向看实际 $\\Delta_{\\mathrm{r}}G$，不等同于标准值。",
           "check": {
             "question": "某反应在给定条件下热力学上可自发进行，能否断定它很快？",
             "options": [
@@ -323,87 +323,87 @@
           },
           "example": {
             "source": "依据教师第二章讲义，自编示例",
-            "question": "298 K 时 ΔH=−40.0 kJ·mol⁻¹，ΔS=−50.0 J·mol⁻¹·K⁻¹，估算 ΔG。",
+            "question": "$298\\ \\mathrm{K}$ 时 $\\Delta H = -40.0\\ \\mathrm{kJ\\cdot mol^{-1}}$，$\\Delta S = -50.0\\ \\mathrm{J\\cdot mol^{-1}\\cdot K^{-1}}$，估算 $\\Delta G$。",
             "steps": [
-              "把熵变换算成 −0.0500 kJ·mol⁻¹·K⁻¹。",
-              "代入 ΔG=ΔH−TΔS=−40.0−298×(−0.0500)。"
+              "把熵变换算成 $-0.0500\\ \\mathrm{kJ\\cdot mol^{-1}\\cdot K^{-1}}$。",
+              "代入 $\\Delta G = \\Delta H$−T$\\Delta S$=−40.0−298×(−0.0500)。"
             ],
-            "answer": "ΔG≈−25.1 kJ·mol⁻¹，按给定条件正向有自发趋势。"
+            "answer": "$\\Delta G \\approx -25.1\\ \\mathrm{kJ\\cdot mol^{-1}}$，按给定条件正向有自发趋势。"
           },
           "practice": {
-            "question": "恒温恒压且满足相应条件时，ΔᵣG>0 表示什么？",
+            "question": "恒温恒压且满足相应条件时，$\\Delta_{\\mathrm{r}}G$>0 表示什么？",
             "options": [
               "正向自发",
               "达到平衡",
               "逆向有自发趋势"
             ],
             "answer": 2,
-            "feedback": "对于所写反应方向，ΔᵣG>0 表示正向不自发，逆向有自发趋势。"
+            "feedback": "对于所写反应方向，$\\Delta_{\\mathrm{r}}G$>0 表示正向不自发，逆向有自发趋势。"
           }
         },
         {
           "id": "2-8",
           "title": "反应商与标准平衡常数",
-          "explain": "标准 Gibbs 能变 ΔᵣG° 只对应标准态；实际反应方向由 ΔᵣG 决定，它随反应商 Q 改变。标准平衡常数 K° 是指定温度下平衡时的 Q。",
-          "formula": "ΔᵣG = ΔᵣG°+RT ln Q；ΔᵣG°=−RT ln K°",
-          "remember": "实际看 Q，标准连 K；平衡时实际 ΔᵣG=0。",
+          "explain": "标准 Gibbs 能变 $\\Delta_{\\mathrm{r}}G^{\\circ}$ 只对应标准态；实际反应方向由 $\\Delta_{\\mathrm{r}}G$ 决定，它随反应商 Q 改变。标准平衡常数 $K^{\\circ}$ 是指定温度下平衡时的 Q。",
+          "formula": "$\\Delta_{\\mathrm{r}}G = \\Delta_{\\mathrm{r}}G^{\\circ} + RT\\ln Q$；$\\Delta_{\\mathrm{r}}G^{\\circ} = -RT\\ln K^{\\circ}$",
+          "remember": "实际看 Q，标准连 K；平衡时实际 $\\Delta_{\\mathrm{r}}G$=0。",
           "check": {
             "question": "达到化学平衡时，下列哪个量必为零？",
             "options": [
-              "实际 ΔᵣG",
-              "标准 ΔᵣG°",
-              "平衡常数 K°"
+              "实际 $\\Delta_{\\mathrm{r}}G$",
+              "标准 $\\Delta_{\\mathrm{r}}G^{\\circ}$",
+              "平衡常数 $K^{\\circ}$"
             ],
             "answer": 0,
-            "feedback": "平衡时实际 ΔᵣG=0；标准值和 K° 不必为零。"
+            "feedback": "平衡时实际 $\\Delta_{\\mathrm{r}}G$=0；标准值和 $K^{\\circ}$ 不必为零。"
           },
           "example": {
             "source": "依据教师第二章讲义，自编示例",
-            "question": "某温度下反应的 Q=0.1、K°=10，判断净反应方向。",
+            "question": "某温度下反应的 Q=0.1、$K^{\\circ}$=10，判断净反应方向。",
             "steps": [
-              "由 ΔᵣG=RT ln(Q/K°)，比较 Q 与 K°。",
-              "Q/K°=0.01<1，故 ln(Q/K°)<0。"
+              "由 $\\Delta_{\\mathrm{r}}G$=RT ln(Q/$K^{\\circ}$)，比较 Q 与 $K^{\\circ}$。",
+              "Q/$K^{\\circ}$=0.01<1，故 ln(Q/$K^{\\circ}$)<0。"
             ],
-            "answer": "ΔᵣG<0，净反应正向进行。"
+            "answer": "$\\Delta_{\\mathrm{r}}G$<0，净反应正向进行。"
           },
           "practice": {
-            "question": "某温度下 Q>K°，所写反应净方向为？",
+            "question": "某温度下 Q>$K^{\\circ}$，所写反应净方向为？",
             "options": [
               "正向",
               "逆向",
               "已平衡"
             ],
             "answer": 1,
-            "feedback": "Q/K°>1，所以 ΔᵣG>0，净反应逆向进行。"
+            "feedback": "Q/$K^{\\circ}$>1，所以 $\\Delta_{\\mathrm{r}}G$>0，净反应逆向进行。"
           }
         },
         {
           "id": "3-3",
           "title": "平衡常数与反应方向",
           "explain": "动态平衡时正、逆速率相等，浓度保持不变，不是反应停止。反应商 Q 与 K 的表达式形式相同，但 Q 可用任意时刻的活度计算。比较 Q 和 K 可判断自发净反应方向。",
-          "formula": "ΔᵣG = ΔᵣG° + RT ln Q；ΔᵣG° = −RT ln K；Q<K 正向，Q>K 逆向",
+          "formula": "$\\Delta_{\\mathrm{r}}G = \\Delta_{\\mathrm{r}}G^{\\circ} + RT\\ln Q$；$\\Delta_{\\mathrm{r}}G^{\\circ} = -RT\\ln K$；$Q < K$ 正向，$Q > K$ 逆向",
           "remember": "Q 与 K 比大小：缺生成物就向右，生成物过多就向左。纯固体和纯液体活度按 1 处理。",
           "check": {
-            "question": "某反应在给定温度下 Q>K，净反应向哪个方向进行？",
+            "question": "某反应在给定温度下 $Q > K$，净反应向哪个方向进行？",
             "options": [
               "正向",
               "逆向",
               "已经平衡"
             ],
             "answer": 1,
-            "feedback": "Q>K 表明相对平衡而言生成物偏多，净反应向逆向进行。"
+            "feedback": "$Q > K$ 表明相对平衡而言生成物偏多，净反应向逆向进行。"
           },
           "example": {
             "source": "依据教师第三章讲义，自编示例",
-            "question": "A(g) ⇌ B(g)，某温度下 K=4；当前 Q=1，判断方向。",
+            "question": "$\\ce{A(g) <=> B(g)}$，某温度下 K=4；当前 Q=1，判断方向。",
             "steps": [
               "写下 Q 与 K：当前 Q=1，平衡时 K=4。",
-              "比较得 Q<K，体系需要提高生成物与反应物的活度之比。"
+              "比较得 $Q < K$，体系需要提高生成物与反应物的活度之比。"
             ],
             "answer": "净反应向正方向进行，直至达到平衡。"
           },
           "practice": {
-            "question": "反应 A ⇌ B 的 K=5，逆反应 B ⇌ A 的平衡常数是多少？",
+            "question": "反应 $\\ce{A <=> B}$ 的 K=5，逆反应 $\\ce{B <=> A}$ 的平衡常数是多少？",
             "options": [
               "5",
               "0.2",
@@ -417,7 +417,7 @@
           "id": "3-4",
           "title": "平衡组成与平衡移动",
           "explain": "计算先列起始、变化、平衡三行，再将平衡值代入 K。恒温下改变浓度或压缩体积影响 Q；改变温度通常也会改变 K。对于理想气体平衡体系，恒温压缩使气体分压同比增大，只有反应前后气体计量数之和不同，平衡才会移动。",
-          "formula": "A ⇌ B：K = a(B)/a(A)；理想气体体系恒温压缩 → 趋向气体计量数较少一侧",
+          "formula": "$\\ce{A <=> B}$：$K = \\dfrac{a(\\mathrm{B})}{a(\\mathrm{A})}$；理想气体体系恒温压缩 $\\to$ 趋向气体计量数较少一侧",
           "remember": "先分清温度是否改变，再比较新 Q 与 K；催化剂不改变平衡位置。",
           "check": {
             "question": "恒温恒容向平衡气体体系加入不参与反应的惰性气体，平衡如何变化？",
@@ -431,15 +431,15 @@
           },
           "example": {
             "source": "依据教师第三章讲义，自编示例",
-            "question": "A ⇌ B，初始 [A]=1.0 mol/L、[B]=0，平衡常数 K≈[B]/[A]=3，求平衡浓度。",
+            "question": "$\\ce{A <=> B}$，初始 [A]=$1.0\\ \\mathrm{mol\\cdot L^{-1}}$、[B]=0，平衡常数 K≈[B]/[A]=3，求平衡浓度。",
             "steps": [
-              "设转化 x mol/L，则平衡时 [A]=1−x，[B]=x。",
+              "设转化 x $\\mathrm{mol\\cdot L^{-1}}$，则平衡时 [A]=1−x，[B]=x。",
               "代入 x/(1−x)=3，解得 x=0.75。"
             ],
-            "answer": "[A]=0.25 mol/L，[B]=0.75 mol/L。"
+            "answer": "[A]=$0.25\\ \\mathrm{mol\\cdot L^{-1}}$，[B]=$0.75\\ \\mathrm{mol\\cdot L^{-1}}$。"
           },
           "practice": {
-            "question": "N₂(g)+3H₂(g) ⇌ 2NH₃(g)，恒温压缩，平衡向哪边移动？",
+            "question": "$\\ce{N2(g) + 3H2(g) <=> 2NH3(g)}$，恒温压缩，平衡向哪边移动？",
             "options": [
               "右侧",
               "左侧",
@@ -452,9 +452,9 @@
         {
           "id": "3-5",
           "title": "温度对平衡常数的影响",
-          "explain": "恒温下改变浓度、压力通常先改变反应商 Q；改变温度则通常改变标准平衡常数 K°。在所考察的温度范围内把反应标准焓变近似视为常数，可以用范特霍夫方程估算新温度下的 K°。放热反应升温时，K° 减小；吸热反应则相反。",
-          "formula": "ln(K°₂/K°₁)=−ΔᵣH°/R × (1/T₂−1/T₁)；R=8.314 J·mol⁻¹·K⁻¹",
-          "remember": "温度用开尔文；焓的单位与 R 一致。放热升温 K° 变小，用这一方向检验计算。",
+          "explain": "恒温下改变浓度、压力通常先改变反应商 Q；改变温度则通常改变标准平衡常数 $K^{\\circ}$。在所考察的温度范围内把反应标准焓变近似视为常数，可以用范特霍夫方程估算新温度下的 $K^{\\circ}$。放热反应升温时，$K^{\\circ}$ 减小；吸热反应则相反。",
+          "formula": "$\\ln\\dfrac{K_2^{\\circ}}{K_1^{\\circ}} = -\\dfrac{\\Delta_{\\mathrm{r}}H^{\\circ}}{R}\\left(\\dfrac{1}{T_2} - \\dfrac{1}{T_1}\\right)$；$R = 8.314\\ \\mathrm{J\\cdot mol^{-1}\\cdot K^{-1}}$",
+          "remember": "温度用开尔文；焓的单位与 R 一致。放热升温 $K^{\\circ}$ 变小，用这一方向检验计算。",
           "check": {
             "question": "某放热反应升高温度时，标准平衡常数通常如何变化？",
             "options": [
@@ -463,37 +463,37 @@
               "恒定不变"
             ],
             "answer": 1,
-            "feedback": "对于放热反应，升温使 K° 减小；与改变浓度或使用催化剂不同。"
+            "feedback": "对于放热反应，升温使 $K^{\\circ}$ 减小；与改变浓度或使用催化剂不同。"
           },
           "example": {
             "source": "《普通化学》第七版，纸质第50页例2.7（PDF第72页）",
-            "question": "N₂(g)+3H₂(g)⇌2NH₃(g)，298.15 K 时 ΔᵣH°=−92.22 kJ·mol⁻¹，K°₁=6.0×10⁵；计算 700 K 时的 K°₂。",
+            "question": "$\\ce{N2(g) + 3H2(g) <=> 2NH3(g)}$，$298.15\\ \\mathrm{K}$ 时 $\\Delta_{\\mathrm{r}}H^{\\circ} = -92.22\\ \\mathrm{kJ\\cdot mol^{-1}}$，$K_{1}^{\\circ} = 6.0 \\times 10^{5}$；计算 $700\\ \\mathrm{K}$ 时的 $K_{2}^{\\circ}$。",
             "steps": [
-              "取 ΔᵣH° 在该温度范围内近似不变；先换单位：−92.22 kJ·mol⁻¹=−92220 J·mol⁻¹。",
-              "代入 ln(K°₂/K°₁)=−(−92220)/8.314 × (1/700−1/298.15)≈−21.4。",
-              "取指数得 K°₂/K°₁≈5.1×10⁻¹⁰，再乘 K°₁=6.0×10⁵。"
+              "取 $\\Delta_{\\mathrm{r}}H^{\\circ}$ 在该温度范围内近似不变；先换单位：$-92.22\\ \\mathrm{kJ\\cdot mol^{-1}} = -92220\\ \\mathrm{J\\cdot mol^{-1}}$。",
+              "代入 ln($K_{2}^{\\circ} / K_{1}^{\\circ}$)=−(−92220)/8.314 × (1/700−1/298.15)≈−21.4。",
+              "取指数得 $K_{2}^{\\circ} / K_{1}^{\\circ} \\approx 5.1 \\times 10^{-10}$，再乘 $K_{1}^{\\circ} = 6.0 \\times 10^{5}$。"
             ],
-            "answer": "K°₂≈3.1×10⁻⁴；该反应放热，升温后 K° 降低，与定性判断一致。"
+            "answer": "$K_{2}^{\\circ} \\approx 3.1 \\times 10^{-4}$；该反应放热，升温后 $K^{\\circ}$ 降低，与定性判断一致。"
           },
           "practice": {
-            "question": "一吸热反应 ΔᵣH°>0，在其他条件相同且近似适用时升高温度，K° 如何变化？",
+            "question": "一吸热反应 $\\Delta_{\\mathrm{r}}H^{\\circ}$>0，在其他条件相同且近似适用时升高温度，$K^{\\circ}$ 如何变化？",
             "options": [
               "增大",
               "减小",
               "一定不变"
             ],
             "answer": 0,
-            "feedback": "吸热反应 ΔᵣH° 为正，升温时范特霍夫方程给出 K° 增大。"
+            "feedback": "吸热反应 $\\Delta_{\\mathrm{r}}H^{\\circ}$ 为正，升温时范特霍夫方程给出 $K^{\\circ}$ 增大。"
           }
         },
         {
           "id": "3-1",
           "title": "反应速率与速率方程",
-          "explain": "速率描述浓度变化有多快。对 2A→B，A 消耗的速率是 B 生成速率的 2 倍。速率方程的指数一般由实验确定，只有基元反应才能直接从该步化学计量系数写指数。",
-          "formula": "v = −(1/2)Δ[A]/Δt = Δ[B]/Δt；v = k[A]ᵐ[B]ⁿ",
+          "explain": "速率描述浓度变化有多快。对 $\\ce{2A -> B}$，A 消耗的速率是 B 生成速率的 2 倍。速率方程的指数一般由实验确定，只有基元反应才能直接从该步化学计量系数写指数。",
+          "formula": "$v = -\\dfrac{1}{2}\\dfrac{\\Delta [\\mathrm{A}]}{\\Delta t} = \\dfrac{\\Delta [\\mathrm{B}]}{\\Delta t}$；$v = k[\\mathrm{A}]^{m}[\\mathrm{B}]^{n}$",
           "remember": "先问：是物质的浓度变化速率，还是除以化学计量系数后的反应速率？再问：是否确认是基元反应？",
           "check": {
-            "question": "总反应 2A+B→产物的速率方程，能否只凭总反应式断定为 k[A]²[B]？",
+            "question": "总反应 $2\\ \\mathrm{A}$+B→产物的速率方程，能否只凭总反应式断定为 k$[A]^{2}$[B]？",
             "options": [
               "不能，还要知道机理或实验结果",
               "能，总反应式一定决定指数",
@@ -504,15 +504,15 @@
           },
           "example": {
             "source": "依据教师第三章讲义，自编示例",
-            "question": "2A→B 中，10 s 内 [A] 从 0.80 降到 0.60 mol/L，求该时间段反应速率。",
+            "question": "$\\ce{2A -> B}$ 中，$10\\ \\mathrm{s}$ 内 [A] 从 0.80 降到 $0.60\\ \\mathrm{mol\\cdot L^{-1}}$，求该时间段反应速率。",
             "steps": [
-              "先算 A 的平均消耗速率：(0.80−0.60)/10 = 0.020 mol·L⁻¹·s⁻¹。",
+              "先算 A 的平均消耗速率：(0.80−0.60)/10 = $0.020\\ \\mathrm{mol\\cdot L^{-1}\\cdot s^{-1}}$。",
               "反应速率须除以 A 的化学计量数 2。"
             ],
-            "answer": "v = 0.010 mol·L⁻¹·s⁻¹。"
+            "answer": "v = $0.010\\ \\mathrm{mol\\cdot L^{-1}\\cdot s^{-1}}$。"
           },
           "practice": {
-            "question": "2A→B，B 的生成速率为 0.03 mol·L⁻¹·s⁻¹，A 的消耗速率是多少？",
+            "question": "$\\ce{2A -> B}$，B 的生成速率为 $0.03\\ \\mathrm{mol\\cdot L^{-1}\\cdot s^{-1}}$，A 的消耗速率是多少？",
             "options": [
               "0.015",
               "0.030",
@@ -526,7 +526,7 @@
           "id": "3-2",
           "title": "活化能、温度和催化剂",
           "explain": "有效碰撞要求足够能量和合适取向。升温通常提高速率常数；催化剂提供另一条反应路径，改变正、逆反应速率，使平衡更快建立，但不改变同温下的平衡常数。",
-          "formula": "k = A e^(−Ea/RT)；ln(k₂/k₁)= Ea/R × (1/T₁−1/T₂)",
+          "formula": "$k = A e^{-E_{\\mathrm{a}}/(RT)}$；$\\ln\\dfrac{k_2}{k_1} = \\dfrac{E_{\\mathrm{a}}}{R}\\left(\\dfrac{1}{T_1} - \\dfrac{1}{T_2}\\right)$",
           "remember": "温度变化可能改变 k 和 K；催化剂改路径、改速率，不改 K。温度必须用 K。",
           "check": {
             "question": "催化剂加入已达平衡的体系，在温度不变时会怎样？",
@@ -540,12 +540,12 @@
           },
           "example": {
             "source": "依据教师第三章讲义，自编示例",
-            "question": "25 ℃ 变为 35 ℃，计算 Arrhenius 方程时 T₁、T₂ 应取多少？",
+            "question": "$25\\ ^\\circ\\mathrm{C}$ 变为 $35\\ ^\\circ\\mathrm{C}$，计算 Arrhenius 方程时 $T_{1}$、$T_{2}$ 应取多少？",
             "steps": [
-              "先将摄氏温度转为热力学温度：T/K = t/℃ + 273.15。",
-              "分别得到 298.15 K 与 308.15 K。"
+              "先将摄氏温度转为热力学温度：T/K = t/$^\\circ\\mathrm{C}$ + 273.15。",
+              "分别得到 $298.15\\ \\mathrm{K}$ 与 $308.15\\ \\mathrm{K}$。"
             ],
-            "answer": "T₁=298.15 K，T₂=308.15 K。"
+            "answer": "$T_{1} = 298.15\\ \\mathrm{K}$，$T_{2} = 308.15\\ \\mathrm{K}$。"
           },
           "practice": {
             "question": "其他条件相同时，加入正催化剂最直接的作用是？",
@@ -563,7 +563,7 @@
           "section": "2.3.4",
           "title": "链反应与光化反应",
           "explain": "链反应中活性中间体通过链引发、链增长与链终止等步骤参与反应。光化反应需要物质吸收适当能量的光；吸光后可能触发反应，但吸收光不意味着每个光子都会产生一个最终产物。",
-          "formula": "链反应：引发 → 增长 → 终止；光子能量 E=hν",
+          "formula": "链反应：引发 $\\to$ 增长 $\\to$ 终止；光子能量 $E = h\\nu$",
           "remember": "链看活性中间体能否延续；光看吸收的光子能量与后续过程。",
           "check": {
             "question": "链终止步骤通常有什么结果？",
@@ -592,33 +592,33 @@
               "不变"
             ],
             "answer": 0,
-            "feedback": "E=hν，普朗克常数 h 为正，故频率越高单光子能量越大。"
+            "feedback": "$E = h\\nu$，普朗克常数 h 为正，故频率越高单光子能量越大。"
           }
         },
         {
           "id": "book2-environment",
           "title": "大气化学与污染防治",
-          "explain": "大气污染物可经历化学反应和传输。SO₂、NOₓ 等可参与形成酸性降水；汽车尾气中的 NOₓ 和挥发性有机物在光照下可能参与光化学烟雾形成。控制排放需要结合来源、反应和治理条件。",
-          "formula": "酸雨成因涉及 SO₂、NOₓ 的转化与酸性物质形成；反应方向与速率需分别判断",
+          "explain": "大气污染物可经历化学反应和传输。$\\ce{SO2}$、$\\ce{NO_{x}}$ 等可参与形成酸性降水；汽车尾气中的 $\\ce{NO_{x}}$ 和挥发性有机物在光照下可能参与光化学烟雾形成。控制排放需要结合来源、反应和治理条件。",
+          "formula": "酸雨成因涉及 $\\ce{SO2}$、$\\ce{NO_{x}}$ 的转化与酸性物质形成；反应方向与速率需分别判断",
           "remember": "先识别污染物与来源，再想转化途径和治理，不把热力学趋势直接当成反应快慢。",
           "check": {
             "question": "下列哪类气体与酸性降水的形成有关？",
             "options": [
-              "SO₂ 和 NOₓ",
+              "$\\ce{SO2}$ 和 $\\ce{NO_{x}}$",
               "氮气和氩气",
               "氦气和氖气"
             ],
             "answer": 0,
-            "feedback": "SO₂、NOₓ 参与大气反应生成酸性物质，是重要前体物。"
+            "feedback": "$\\ce{SO2}$、$\\ce{NO_{x}}$ 参与大气反应生成酸性物质，是重要前体物。"
           },
           "example": {
             "source": "依据教材第2.4节“环境化学和绿色化学”（纸质第64页起），自编示例",
-            "question": "某燃煤设备排放 SO₂，请从源头和末端各提出一种减排思路。",
+            "question": "某燃煤设备排放 $\\ce{SO2}$，请从源头和末端各提出一种减排思路。",
             "steps": [
               "源头：选用低硫燃料或进行燃料脱硫。",
               "末端：采用适合工况的烟气脱硫工艺。"
             ],
-            "answer": "减少入炉硫或处理含 SO₂ 烟气，都可降低 SO₂ 排放。"
+            "answer": "减少入炉硫或处理含 $\\ce{SO2}$ 烟气，都可降低 $\\ce{SO2}$ 排放。"
           },
           "practice": {
             "question": "关于化学反应自发性与速率，下列哪项正确？",
@@ -644,7 +644,7 @@
           "id": "book3-colligative",
           "title": "稀溶液的依数性与蒸气压",
           "explain": "稀溶液的若干性质主要取决于溶液中溶质粒子数，称为依数性。难挥发非电解质理想稀溶液中，溶剂的蒸气压低于同温纯溶剂；电解质需考虑电离产生的粒子数，实际浓溶液会有偏差。",
-          "formula": "理想溶液中 p(溶剂)=x(溶剂)p*(溶剂)；Δp=x(溶质)p*",
+          "formula": "理想溶液中 $p(\\text{溶剂}) = x(\\text{溶剂}) p^{*}(\\text{溶剂})$；$\\Delta p = x(\\text{溶质}) p^{*}$",
           "remember": "依数性看溶质粒子数；公式先看是否难挥发、稀、近似理想。",
           "check": {
             "question": "同温下，难挥发非电解质理想稀溶液的溶剂蒸气压与纯溶剂相比如何？",
@@ -658,22 +658,22 @@
           },
           "example": {
             "source": "依据教材第3.1节“溶液的通性”（纸质第81页起），自编示例",
-            "question": "某理想溶液中溶剂摩尔分数为 0.98，同温纯溶剂蒸气压为 100 kPa，求溶剂蒸气压。",
+            "question": "某理想溶液中溶剂摩尔分数为 0.98，同温纯溶剂蒸气压为 $100\\ \\mathrm{kPa}$，求溶剂蒸气压。",
             "steps": [
               "确认溶质难挥发，使用 p=x溶剂p*。",
-              "代入 p=0.98×100 kPa。"
+              "代入 p=0.98×$100\\ \\mathrm{kPa}$。"
             ],
-            "answer": "溶剂蒸气压为 98 kPa。"
+            "answer": "溶剂蒸气压为 $98\\ \\mathrm{kPa}$。"
           },
           "practice": {
-            "question": "溶剂摩尔分数 0.95，纯溶剂蒸气压 80 kPa，理想溶液的溶剂蒸气压是多少？",
+            "question": "溶剂摩尔分数 0.95，纯溶剂蒸气压 $80\\ \\mathrm{kPa}$，理想溶液的溶剂蒸气压是多少？",
             "options": [
-              "76 kPa",
-              "80 kPa",
-              "84 kPa"
+              "$76\\ \\mathrm{kPa}$",
+              "$80\\ \\mathrm{kPa}$",
+              "$84\\ \\mathrm{kPa}$"
             ],
             "answer": 0,
-            "feedback": "p=0.95×80=76 kPa。"
+            "feedback": "p=0.95×80=$76\\ \\mathrm{kPa}$。"
           },
           "section": "3.1"
         },
@@ -681,7 +681,7 @@
           "id": "book3-freeze-boil",
           "title": "凝固点降低与沸点升高",
           "explain": "难挥发非电解质稀溶液的凝固点通常低于、沸点通常高于同压下纯溶剂。稀溶液近似式中的质量摩尔浓度 b 以溶剂质量为分母；电解质可近似用有效粒子数修正，需注意活度和非理想性。",
-          "formula": "ΔTᶠ=Kᶠb；ΔTᵇ=Kᵇb（难挥发非电解质稀溶液）",
+          "formula": "$\\Delta T_{\\mathrm{f}} = K_{\\mathrm{f}} b$；$\\Delta T_{\\mathrm{b}} = K_{\\mathrm{b}} b$（难挥发非电解质稀溶液）",
           "remember": "凝固点降、沸点升；b 是溶质摩尔数除以溶剂质量 kg。",
           "check": {
             "question": "向纯水中加入少量难挥发非电解质后，在相同外压下凝固点一般怎样变化？",
@@ -691,16 +691,16 @@
               "一定不变"
             ],
             "answer": 0,
-            "feedback": "稀溶液的凝固点降低，数值可由 Kᶠb 估算。"
+            "feedback": "稀溶液的凝固点降低，数值可由 $K^{f}$b 估算。"
           },
           "example": {
             "source": "依据教材第3.1节（纸质第81页起），自编示例",
-            "question": "0.100 mol·kg⁻¹ 葡萄糖水溶液，水的 Kᶠ=1.86 K·kg·mol⁻¹，估算凝固点。",
+            "question": "$0.100\\ \\mathrm{mol\\cdot kg^{-1}}$ 葡萄糖水溶液，水的 $K^{f} = 1.86\\ \\mathrm{K\\cdot kg\\cdot mol^{-1}}$，估算凝固点。",
             "steps": [
-              "葡萄糖为非电解质，稀溶液 ΔTᶠ=Kᶠb=1.86×0.100=0.186 K。",
-              "从同压下纯水凝固点 0 ℃ 减去 0.186 ℃。"
+              "葡萄糖为非电解质，稀溶液 $\\Delta T^{f} = K^{f}$b=1.86×0.100=$0.186\\ \\mathrm{K}$。",
+              "从同压下纯水凝固点 $0\\ ^\\circ\\mathrm{C}$ 减去 $0.186\\ ^\\circ\\mathrm{C}$。"
             ],
-            "answer": "凝固点约为 −0.186 ℃。"
+            "answer": "凝固点约为 $-0.186\\ ^\\circ\\mathrm{C}$。"
           },
           "practice": {
             "question": "水中难挥发非电解质的质量摩尔浓度加倍，稀溶液近似下凝固点降低值怎样变化？",
@@ -710,7 +710,7 @@
               "不变"
             ],
             "answer": 0,
-            "feedback": "ΔTᶠ=Kᶠb，Kᶠ 不变时与 b 成正比。"
+            "feedback": "$\\Delta T^{f} = K^{f}$b，$K^{f}$ 不变时与 b 成正比。"
           },
           "section": "3.1"
         },
@@ -718,26 +718,26 @@
           "id": "book3-osmosis",
           "title": "渗透压",
           "explain": "半透膜允许溶剂通过而限制某些溶质通过。阻止净渗透所需的压差称渗透压。稀的非电解质溶液可用理想近似，电解质需计算有效粒子浓度。",
-          "formula": "π≈cRT（稀非电解质溶液；c 以 mol·m⁻³ 计时，π 的单位为 Pa）",
-          "remember": "算渗透压用溶液中粒子浓度；若 R 用 SI 单位，先把 mol/L 乘 1000 转 mol/m³。",
+          "formula": "$\\pi \\approx cRT$（稀非电解质溶液；$c$ 以 $\\mathrm{mol\\cdot m^{-3}}$ 计时，$\\pi$ 的单位为 $\\mathrm{Pa}$）",
+          "remember": "算渗透压用溶液中粒子浓度；若 R 用 SI 单位，先把 $\\mathrm{mol\\cdot L^{-1}}$ 乘 1000 转 $\\mathrm{mol/m^{3}}$。",
           "check": {
-            "question": "用 π=cRT 和 R=8.314 J·mol⁻¹·K⁻¹ 时，c 用什么单位可直接得到 Pa？",
+            "question": "用 π=cRT 和 R=$8.314\\ \\mathrm{J\\cdot mol^{-1}\\cdot K^{-1}}$ 时，c 用什么单位可直接得到 Pa？",
             "options": [
-              "mol·m⁻³",
-              "mol·L⁻¹ 且无需换算",
-              "g·L⁻¹"
+              "$\\mathrm{mol\\cdot m^{-3}}$",
+              "$\\mathrm{mol\\cdot L^{-1}}$ 且无需换算",
+              "$\\mathrm{g\\cdot L^{-1}}$"
             ],
             "answer": 0,
-            "feedback": "SI 单位下 1 J/m³=1 Pa，因此 c 用 mol/m³。"
+            "feedback": "SI 单位下 $1\\ \\mathrm{J/m^{3}} = 1\\ \\mathrm{Pa}$，因此 c 用 $\\mathrm{mol/m^{3}}$。"
           },
           "example": {
             "source": "依据教材第3.1节（纸质第81页起），自编示例",
-            "question": "300 K、0.0100 mol·L⁻¹ 葡萄糖稀溶液，估算渗透压。",
+            "question": "$300\\ \\mathrm{K}$、$0.0100\\ \\mathrm{mol\\cdot L^{-1}}$ 葡萄糖稀溶液，估算渗透压。",
             "steps": [
-              "浓度转换：0.0100 mol/L=10.0 mol/m³。",
-              "π≈cRT=10.0×8.314×300 Pa。"
+              "浓度转换：$0.0100\\ \\mathrm{mol\\cdot L^{-1}} = 10.0\\ \\mathrm{mol/m^{3}}$。",
+              "$\\pi \\approx cRT$=10.0×8.314×$300\\ \\mathrm{Pa}$。"
             ],
-            "answer": "π≈2.49×10⁴ Pa，即 24.9 kPa。"
+            "answer": "π≈$2.49 \\times 10^{4}\\ \\mathrm{Pa}$，即 $24.9\\ \\mathrm{kPa}$。"
           },
           "practice": {
             "question": "温度不变、非电解质溶液足够稀时，浓度加倍，渗透压近似如何变化？",
@@ -747,7 +747,7 @@
               "不变"
             ],
             "answer": 0,
-            "feedback": "π≈cRT，在相同温度下与 c 成正比。"
+            "feedback": "$\\pi \\approx cRT$，在相同温度下与 c 成正比。"
           },
           "section": "3.1"
         },
@@ -770,12 +770,12 @@
           },
           "example": {
             "source": "依据教材第3.1.2节（纸质第86页起），自编示例",
-            "question": "某物质完全电离后每个化学式单位产生两个离子，在足够稀且忽略离子相互作用时，0.010 mol/L 该物质近似产生多少粒子浓度？",
+            "question": "某物质完全电离后每个化学式单位产生两个离子，在足够稀且忽略离子相互作用时，$0.010\\ \\mathrm{mol\\cdot L^{-1}}$ 该物质近似产生多少粒子浓度？",
             "steps": [
               "1 个化学式单位形成 2 个离子。",
-              "粒子浓度近似为 2×0.010 mol/L。"
+              "粒子浓度近似为 2×$0.010\\ \\mathrm{mol\\cdot L^{-1}}$。"
             ],
-            "answer": "约 0.020 mol/L；实际溶液可能因离子相互作用偏离。"
+            "answer": "约 $0.020\\ \\mathrm{mol\\cdot L^{-1}}$；实际溶液可能因离子相互作用偏离。"
           },
           "practice": {
             "question": "关于“强电解质”和“浓溶液”，正确的是？",
@@ -827,45 +827,45 @@
         },
         {
           "id": "4-1",
-          "title": "共轭酸碱与 pH",
-          "explain": "质子酸能给出 H⁺，质子碱能接受 H⁺；共轭酸碱对只相差一个 H⁺。25 ℃ 时水的离子积为 1.0×10⁻¹⁴。pH 值表示氢离子活度的负对数，稀溶液计算常用浓度近似。",
-          "formula": "pH≈−lg([H⁺]/c°)；pH+pOH=pKw=14.00（25 ℃）；Ka·Kb=Kw（同一共轭对）",
-          "remember": "酸给、碱接；共轭只差一个 H⁺；14 只对应 25 ℃。",
+          "title": "共轭酸碱与 $\\mathrm{pH}$",
+          "explain": "质子酸能给出 $\\ce{H^+}$，质子碱能接受 $\\ce{H^+}$；共轭酸碱对只相差一个 $\\ce{H^+}$。$25\\ ^\\circ\\mathrm{C}$ 时水的离子积为 $1.0 \\times 10^{-14}$。$\\mathrm{pH}$ 值表示氢离子活度的负对数，稀溶液计算常用浓度近似。",
+          "formula": "$\\mathrm{pH} \\approx -\\lg\\dfrac{[\\ce{H+}]}{c^{\\circ}}$；$\\mathrm{pH} + \\mathrm{pOH} = \\mathrm{p}K_{\\mathrm{w}} = 14.00$（$25\\ ^\\circ\\mathrm{C}$）；$K_{\\mathrm{a}} \\cdot K_{\\mathrm{b}} = K_{\\mathrm{w}}$（同一共轭对）",
+          "remember": "酸给、碱接；共轭只差一个 $\\ce{H^+}$；14 只对应 $25\\ ^\\circ\\mathrm{C}$。",
           "check": {
-            "question": "H₂PO₄⁻ 的共轭碱是什么？",
+            "question": "$\\ce{H2PO4^-}$ 的共轭碱是什么？",
             "options": [
-              "H₃PO₄",
-              "HPO₄²⁻",
-              "PO₄³⁻"
+              "$\\ce{H3PO4}$",
+              "$\\ce{HPO4^2-}$",
+              "$\\ce{PO4^3-}$"
             ],
             "answer": 1,
-            "feedback": "失去一个 H⁺ 得到 HPO₄²⁻；PO₄³⁻ 相差两个质子。"
+            "feedback": "失去一个 $\\ce{H^+}$ 得到 $\\ce{HPO4^2-}$；$\\ce{PO4^3-}$ 相差两个质子。"
           },
           "example": {
             "source": "多元酸碱解离平衡教学包：课堂导入题",
-            "question": "25 ℃，0.010 mol/L HCl 稀溶液，近似求 pH。",
+            "question": "$25\\ ^\\circ\\mathrm{C}$，$0.010\\ \\mathrm{mol\\cdot L^{-1}}$ $\\ce{HCl}$ 稀溶液，近似求 $\\mathrm{pH}$。",
             "steps": [
-              "HCl 是强酸，按完全电离近似 [H⁺]=0.010 mol/L。",
-              "pH=−lg(0.010)=2.00。"
+              "$\\ce{HCl}$ 是强酸，按完全电离近似 [$\\ce{H^+}$]=$0.010\\ \\mathrm{mol\\cdot L^{-1}}$。",
+              "$\\mathrm{pH}$=−lg(0.010)=2.00。"
             ],
-            "answer": "pH≈2.00。"
+            "answer": "$\\mathrm{pH}$≈2.00。"
           },
           "practice": {
-            "question": "25 ℃，pOH=3.00 的溶液，其 pH 为多少？",
+            "question": "$25\\ ^\\circ\\mathrm{C}$，$\\mathrm{pOH}$=3.00 的溶液，其 $\\mathrm{pH}$ 为多少？",
             "options": [
               "3.00",
               "11.00",
               "14.00"
             ],
             "answer": 1,
-            "feedback": "25 ℃ 时 pH+pOH=14.00，因此 pH=11.00。"
+            "feedback": "$25\\ ^\\circ\\mathrm{C}$ 时 $\\mathrm{pH} + \\mathrm{pOH}$=14.00，因此 $\\mathrm{pH}$=11.00。"
           }
         },
         {
           "id": "4-2",
           "title": "弱酸近似及适用条件",
-          "explain": "一元弱酸 HA 初浓度为 c，若忽略水的电离，平衡浓度 x=[H⁺] 满足 Ka=x²/(c−x)。解离很小时可把 c−x 近似为 c。教学包同时要求判断水的贡献；若不满足近似条件，应保留有关项或求精确平衡。",
-          "formula": "Ka=x²/(c−x)；满足近似时 [H⁺]≈√(Ka c)；常用检查 c/Ka≥500 且 cKa≥20Kw",
+          "explain": "一元弱酸 $\\ce{HA}$ 初浓度为 c，若忽略水的电离，平衡浓度 x=[$\\ce{H^+}$] 满足 $K_{\\mathrm{a}} = x^{2}$/(c−x)。解离很小时可把 c−x 近似为 c。教学包同时要求判断水的贡献；若不满足近似条件，应保留有关项或求精确平衡。",
+          "formula": "$K_{\\mathrm{a}} = \\dfrac{x^2}{c - x}$；满足近似时 $[\\ce{H+}] \\approx \\sqrt{K_{\\mathrm{a}} c}$；常用检查 $\\dfrac{c}{K_{\\mathrm{a}}} \\ge 500$ 且 $cK_{\\mathrm{a}} \\ge 20K_{\\mathrm{w}}$",
           "remember": "根号公式之前先检查两件事：水可忽略吗？酸本身消耗可忽略吗？",
           "check": {
             "question": "弱酸很稀、酸电离贡献与水的电离相近时，能直接忽略水吗？",
@@ -879,141 +879,141 @@
           },
           "example": {
             "source": "《普通化学》第七版，纸质第96页例3.1（PDF第118页）",
-            "question": "0.100 mol·L⁻¹ 醋酸 HAc，Ka=1.76×10⁻⁵，求 [H⁺] 和 pH。",
+            "question": "$0.100\\ \\mathrm{mol\\cdot L^{-1}}$ 醋酸 $\\ce{HAc}$，$K_{\\mathrm{a}} = 1.76 \\times 10^{-5}$，求 [$\\ce{H^+}$] 和 $\\mathrm{pH}$。",
             "steps": [
-              "先检查近似：c/Ka≈5682，cKa=1.76×10⁻⁶，弱酸解离相对较小且可忽略水的贡献。",
-              "[H⁺]≈√(Ka c)=√(1.76×10⁻⁵×0.100)=1.33×10⁻³ mol·L⁻¹。",
-              "pH=−lg(1.33×10⁻³)≈2.88。"
+              "先检查近似：c/$K_{\\mathrm{a}}$≈5682，cKa=$1.76 \\times 10^{-6}$，弱酸解离相对较小且可忽略水的贡献。",
+              "[$\\ce{H^+}$]≈√($K_{\\mathrm{a}}$ c)=√($1.76 \\times 10^{-5}$×0.100)=$1.33 \\times 10^{-3}\\ \\mathrm{mol\\cdot L^{-1}}$。",
+              "$\\mathrm{pH}$=−lg($1.33 \\times 10^{-3}$)≈2.88。"
             ],
-            "answer": "[H⁺]≈1.33×10⁻³ mol·L⁻¹，pH≈2.88。"
+            "answer": "[$\\ce{H^+}$]≈$1.33 \\times 10^{-3}\\ \\mathrm{mol\\cdot L^{-1}}$，$\\mathrm{pH}$≈2.88。"
           },
           "practice": {
-            "question": "Ka 不变，弱酸适当稀释后，通常解离度如何变化？",
+            "question": "$K_{\\mathrm{a}}$ 不变，弱酸适当稀释后，通常解离度如何变化？",
             "options": [
               "增大",
               "减小",
               "不变"
             ],
             "answer": 0,
-            "feedback": "稀释促进弱酸解离；温度不变时 Ka 不变。"
+            "feedback": "稀释促进弱酸解离；温度不变时 $K_{\\mathrm{a}}$ 不变。"
           }
         },
         {
           "id": "4-3",
-          "title": "缓冲溶液：直接求 pH",
-          "explain": "由弱酸 HA 和其共轭碱 A⁻ 组成的缓冲溶液，可分别消耗少量加入的强碱或强酸，从而减缓 pH 的变化。先识别共轭对，再确认酸和碱的浓度或同体积下的物质的量之比。",
-          "formula": "pH≈pKa+lg([A⁻]/[HA])；同一溶液中 pH≈pKa+lg(n(A⁻)/n(HA))",
-          "remember": "碱在上，酸在下；两者相等，pH=pKa。缓冲容量有限。",
+          "title": "缓冲溶液：直接求 $\\mathrm{pH}$",
+          "explain": "由弱酸 $\\ce{HA}$ 和其共轭碱 $\\ce{A^-}$ 组成的缓冲溶液，可分别消耗少量加入的强碱或强酸，从而减缓 $\\mathrm{pH}$ 的变化。先识别共轭对，再确认酸和碱的浓度或同体积下的物质的量之比。",
+          "formula": "$\\mathrm{pH} \\approx \\mathrm{p}K_{\\mathrm{a}} + \\lg\\dfrac{[\\ce{A-}]}{[\\ce{HA}]}$；同一溶液中 $\\mathrm{pH} \\approx \\mathrm{p}K_{\\mathrm{a}} + \\lg\\dfrac{n(\\ce{A-})}{n(\\ce{HA})}$",
+          "remember": "碱在上，酸在下；两者相等，$\\mathrm{pH} = \\mathrm{p}K_{\\mathrm{a}}$。缓冲容量有限。",
           "check": {
-            "question": "弱酸和共轭碱的物质的量相等时，近似 pH 等于多少？",
+            "question": "弱酸和共轭碱的物质的量相等时，近似 $\\mathrm{pH}$ 等于多少？",
             "options": [
-              "pKa",
-              "−pKa",
-              "14−pKa"
+              "$\\mathrm{p}K_{\\mathrm{a}}$",
+              "−$\\mathrm{p}K_{\\mathrm{a}}$",
+              "14−$\\mathrm{p}K_{\\mathrm{a}}$"
             ],
             "answer": 0,
-            "feedback": "碱酸比为 1，lg 1=0，因此 pH≈pKa。"
+            "feedback": "碱酸比为 1，lg 1=0，因此 $\\mathrm{pH} \\approx \\mathrm{p}K_{\\mathrm{a}}$。"
           },
           "example": {
             "source": "《普通化学》第七版，纸质第100—101页例3.3（PDF第122—123页）",
-            "question": "缓冲液中 HAc 和 NaAc 的浓度均为 0.100 mol·L⁻¹；Ka(HAc)=1.76×10⁻⁵。求 [H⁺]、pH 和醋酸解离度。",
+            "question": "缓冲液中 $\\ce{HAc}$ 和 $\\ce{NaAc}$ 的浓度均为 $0.100\\ \\mathrm{mol\\cdot L^{-1}}$；$K_{\\mathrm{a}}$($\\ce{HAc}$)=$1.76 \\times 10^{-5}$。求 [$\\ce{H^+}$]、$\\mathrm{pH}$ 和醋酸解离度。",
             "steps": [
-              "HAc 与 Ac⁻ 的浓度相等，pH≈pKa=−lg(1.76×10⁻⁵)≈4.75。",
-              "[H⁺]≈Ka × [HAc]/[Ac⁻]=1.76×10⁻⁵ mol·L⁻¹。",
-              "醋酸的解离度近似为 [H⁺]/c(HAc)=1.76×10⁻⁵/0.100=1.76×10⁻⁴。"
+              "$\\ce{HAc}$ 与 $\\ce{Ac^-}$ 的浓度相等，$\\mathrm{pH} \\approx \\mathrm{p}K_{\\mathrm{a}}$=−lg($1.76 \\times 10^{-5}$)≈4.75。",
+              "[$\\ce{H^+}$]≈$K_{\\mathrm{a}} \\times \\ce{[HAc]/[Ac^-]} = 1.76 \\times 10^{-5}\\ \\mathrm{mol\\cdot L^{-1}}$。",
+              "醋酸的解离度近似为 [$\\ce{H^+}$]/c($\\ce{HAc}$)=$1.76 \\times 10^{-5}$/0.100=$1.76 \\times 10^{-4}$。"
             ],
-            "answer": "[H⁺]≈1.76×10⁻⁵ mol·L⁻¹；pH≈4.75；解离度≈0.0176%。"
+            "answer": "[$\\ce{H^+}$]≈$1.76 \\times 10^{-5}\\ \\mathrm{mol\\cdot L^{-1}}$；$\\mathrm{pH}$≈4.75；解离度≈0.0176%。"
           },
           "practice": {
-            "question": "pKa=4.76，n(A⁻)/n(HA)=0.10，近似 pH 为多少？",
+            "question": "$\\mathrm{p}K_{\\mathrm{a}}$=4.76，n($\\ce{A^-}$)/n($\\ce{HA}$)=0.10，近似 $\\mathrm{pH}$ 为多少？",
             "options": [
               "3.76",
               "4.76",
               "5.76"
             ],
             "answer": 0,
-            "feedback": "lg(0.10)=−1，故 pH≈4.76−1=3.76。"
+            "feedback": "lg(0.10)=−1，故 $\\mathrm{pH}$≈4.76−1=3.76。"
           }
         },
         {
           "id": "4-4",
           "title": "缓冲液加入强酸或强碱",
-          "explain": "这一类题的顺序不能颠倒：先用化学计量反应算掉加入的强酸或强碱，再用反应后剩余的共轭酸碱量计算 pH。若缓冲组分被耗尽，不能继续套缓冲公式。",
-          "formula": "加 H⁺：A⁻+H⁺→HA；加 OH⁻：HA+OH⁻→A⁻+H₂O；pH≈pKa+lg(n碱/n酸)",
+          "explain": "这一类题的顺序不能颠倒：先用化学计量反应算掉加入的强酸或强碱，再用反应后剩余的共轭酸碱量计算 $\\mathrm{pH}$。若缓冲组分被耗尽，不能继续套缓冲公式。",
+          "formula": "加 $\\ce{H+}$：$\\ce{A- + H+ -> HA}$；加 $\\ce{OH-}$：$\\ce{HA + OH- -> A- + H2O}$；$\\mathrm{pH} \\approx \\mathrm{p}K_{\\mathrm{a}} + \\lg\\dfrac{n_{\\text{碱}}}{n_{\\text{酸}}}$",
           "remember": "先反应、再平衡；先减被消耗的，再加生成的；最后才取对数。",
           "check": {
-            "question": "向 HA/A⁻ 缓冲液加入少量强酸后，哪个组分减少？",
+            "question": "向 $\\ce{HA} / \\ce{A^-}$ 缓冲液加入少量强酸后，哪个组分减少？",
             "options": [
-              "HA",
-              "A⁻",
+              "$\\ce{HA}$",
+              "$\\ce{A^-}$",
               "两者都不变"
             ],
             "answer": 1,
-            "feedback": "强酸与 A⁻ 反应生成 HA，因此 A⁻ 减少、HA 增加。"
+            "feedback": "强酸与 $\\ce{A^-}$ 反应生成 $\\ce{HA}$，因此 $\\ce{A^-}$ 减少、$\\ce{HA}$ 增加。"
           },
           "example": {
             "source": "依据教师第四章缓冲液讲义，自编示例",
-            "question": "HA 与 A⁻ 各 0.10 mol，pKa=4.76；加入 0.02 mol HCl 后，估算 pH。",
+            "question": "$\\ce{HA}$ 与 $\\ce{A^-}$ 各 $0.10\\ \\mathrm{mol}$，$\\mathrm{p}K_{\\mathrm{a}}$=4.76；加入 $0.02\\ \\mathrm{mol}$ $\\ce{HCl}$ 后，估算 $\\mathrm{pH}$。",
             "steps": [
-              "先反应：A⁻ 消耗 0.02 mol，HA 增加 0.02 mol。",
-              "反应后 A⁻ 为 0.08 mol，HA 为 0.12 mol；两者均剩余。",
-              "pH≈4.76+lg(0.08/0.12)。"
+              "先反应：$\\ce{A^-}$ 消耗 $0.02\\ \\mathrm{mol}$，$\\ce{HA}$ 增加 $0.02\\ \\mathrm{mol}$。",
+              "反应后 $\\ce{A^-}$ 为 $0.08\\ \\mathrm{mol}$，$\\ce{HA}$ 为 $0.12\\ \\mathrm{mol}$；两者均剩余。",
+              "$\\mathrm{pH}$≈4.76+lg(0.08/0.12)。"
             ],
-            "answer": "pH≈4.58。"
+            "answer": "$\\mathrm{pH}$≈4.58。"
           },
           "practice": {
-            "question": "上述原缓冲液改为加入 0.02 mol NaOH，反应后 n(A⁻)/n(HA) 等于多少？",
+            "question": "上述原缓冲液改为加入 $0.02\\ \\mathrm{mol}$ $\\ce{NaOH}$，反应后 n($\\ce{A^-}$)/n($\\ce{HA}$) 等于多少？",
             "options": [
               "0.08/0.12",
               "0.12/0.08",
               "0.10/0.10"
             ],
             "answer": 1,
-            "feedback": "OH⁻ 消耗 HA 并生成 A⁻；两者分别变为 0.08 和 0.12 mol。"
+            "feedback": "$\\ce{OH^-}$ 消耗 $\\ce{HA}$ 并生成 $\\ce{A^-}$；两者分别变为 0.08 和 $0.12\\ \\mathrm{mol}$。"
           }
         },
         {
           "id": "4-5",
           "title": "多元酸与两性酸式盐",
-          "explain": "多元酸分步释放质子，每一步有独立的 Ka。在一级解离远强于后续解离、且其他近似条件成立时，可先按一级解离估算 [H⁺]；酸式根既可能给出也可能接受质子，需要比较对应常数。",
-          "formula": "H₂A ⇌ H⁺+HA⁻（Ka₁）；HA⁻ ⇌ H⁺+A²⁻（Ka₂）；HA⁻ 接受质子的 Kb=Kw/Ka₁",
-          "remember": "共轭配对只跨一步；算 HA⁻ 的 Kb，配对它的共轭酸 H₂A，使用 Ka₁。",
+          "explain": "多元酸分步释放质子，每一步有独立的 $K_{\\mathrm{a}}$。在一级解离远强于后续解离、且其他近似条件成立时，可先按一级解离估算 [$\\ce{H^+}$]；酸式根既可能给出也可能接受质子，需要比较对应常数。",
+          "formula": "$\\ce{H2A <=> H+ + HA-}$（$K_{\\mathrm{a1}}$）；$\\ce{HA- <=> H+ + A^2-}$（$K_{\\mathrm{a2}}$）；$\\ce{HA-}$ 接受质子的 $K_{\\mathrm{b}} = \\dfrac{K_{\\mathrm{w}}}{K_{\\mathrm{a1}}}$",
+          "remember": "共轭配对只跨一步；算 $\\ce{HA^-}$ 的 $K_{\\mathrm{b}}$，配对它的共轭酸 $\\ce{H2A}$，使用 $K_{\\mathrm{a1}}$。",
           "check": {
-            "question": "对 H₂A/HA⁻/A²⁻ 体系，HA⁻ 的 Kb 应与哪个 Ka 相乘得到 Kw？",
+            "question": "对 $\\ce{H2A} / \\ce{HA^-} / \\ce{A^2-}$ 体系，$\\ce{HA^-}$ 的 $K_{\\mathrm{b}}$ 应与哪个 $K_{\\mathrm{a}}$ 相乘得到 $K_{\\mathrm{w}}$？",
             "options": [
-              "Ka₁",
-              "Ka₂",
-              "Ka₁+Ka₂"
+              "$K_{\\mathrm{a1}}$",
+              "$K_{\\mathrm{a2}}$",
+              "$K_{\\mathrm{a1}} + K_{\\mathrm{a2}}$"
             ],
             "answer": 0,
-            "feedback": "HA⁻ 的共轭酸是 H₂A，故 Kb(HA⁻)=Kw/Ka₁。"
+            "feedback": "$\\ce{HA^-}$ 的共轭酸是 $\\ce{H2A}$，故 $K_{\\mathrm{b}}$($\\ce{HA^-}$)=$K_{\\mathrm{w}} / K_{\\mathrm{a1}}$。"
           },
           "example": {
             "source": "依据多元酸碱解离平衡教学包，自编示例",
-            "question": "25 ℃ 时某二元弱酸 Ka₁=10⁻⁶，求 HA⁻ 接受 H⁺ 的 Kb。",
+            "question": "$25\\ ^\\circ\\mathrm{C}$ 时某二元弱酸 $K_{\\mathrm{a1}} = 10^{-6}$，求 $\\ce{HA^-}$ 接受 $\\ce{H^+}$ 的 $K_{\\mathrm{b}}$。",
             "steps": [
-              "先确认共轭对是 H₂A/HA⁻，对应 Ka₁。",
-              "Kb=Kw/Ka₁=10⁻¹⁴/10⁻⁶。"
+              "先确认共轭对是 $\\ce{H2A} / \\ce{HA^-}$，对应 $K_{\\mathrm{a1}}$。",
+              "$K_{\\mathrm{b}} = K_{\\mathrm{w}} / K_{\\mathrm{a1}} = 10^{-14} / 10^{-6}$。"
             ],
-            "answer": "Kb=10⁻⁸。"
+            "answer": "$K_{\\mathrm{b}} = 10^{-8}$。"
           },
           "practice": {
-            "question": "HCO₃⁻ 的共轭酸是哪一种？",
+            "question": "$\\ce{HCO3^-}$ 的共轭酸是哪一种？",
             "options": [
-              "H₂CO₃",
-              "CO₃²⁻",
-              "H₂O"
+              "$\\ce{H2CO3}$",
+              "$\\ce{CO3^2-}$",
+              "$\\ce{H2O}$"
             ],
             "answer": 0,
-            "feedback": "HCO₃⁻ 接受一个 H⁺ 形成 H₂CO₃。"
+            "feedback": "$\\ce{HCO3^-}$ 接受一个 $\\ce{H^+}$ 形成 $\\ce{H2CO3}$。"
           }
         },
         {
           "id": "4-6",
           "title": "盐的水解",
-          "explain": "弱酸根可与水反应产生 OH⁻，使稀溶液通常显碱性；弱碱的共轭酸可与水反应产生 H⁺，通常显酸性。判断时从真正参与反应的离子出发，而非只看盐的名称。",
-          "formula": "A⁻+H₂O ⇌ HA+OH⁻；Kb(A⁻)=Kw/Ka(HA)",
-          "remember": "弱酸根抓 H⁺，余 OH⁻；弱碱的共轭酸给 H⁺。",
+          "explain": "弱酸根可与水反应产生 $\\ce{OH^-}$，使稀溶液通常显碱性；弱碱的共轭酸可与水反应产生 $\\ce{H^+}$，通常显酸性。判断时从真正参与反应的离子出发，而非只看盐的名称。",
+          "formula": "$\\ce{A- + H2O <=> HA + OH-}$；$K_{\\mathrm{b}}(\\ce{A-}) = \\dfrac{K_{\\mathrm{w}}}{K_{\\mathrm{a}}(\\ce{HA})}$",
+          "remember": "弱酸根抓 $\\ce{H^+}$，余 $\\ce{OH^-}$；弱碱的共轭酸给 $\\ce{H^+}$。",
           "check": {
             "question": "醋酸钠在水中的酸碱性通常为？",
             "options": [
@@ -1022,71 +1022,71 @@
               "严格中性"
             ],
             "answer": 1,
-            "feedback": "醋酸根从水中接受质子，产生 OH⁻。"
+            "feedback": "醋酸根从水中接受质子，产生 $\\ce{OH^-}$。"
           },
           "example": {
             "source": "依据教师第四章盐水解讲义，自编示例",
-            "question": "写出 NH₄Cl 溶液呈酸性的主要平衡。",
+            "question": "写出 $\\ce{NH4Cl}$ 溶液呈酸性的主要平衡。",
             "steps": [
-              "Cl⁻ 是强酸 HCl 的共轭碱，可忽略其水解。",
-              "NH₄⁺ 可向水给出质子，生成 NH₃ 和 H₃O⁺。"
+              "$\\ce{Cl^-}$ 是强酸 $\\ce{HCl}$ 的共轭碱，可忽略其水解。",
+              "$\\ce{NH4^+}$ 可向水给出质子，生成 $\\ce{NH3}$ 和 $\\ce{H3O^+}$。"
             ],
-            "answer": "NH₄⁺+H₂O ⇌ NH₃+H₃O⁺，溶液呈酸性。"
+            "answer": "$\\ce{NH4^+ + H2O <=> NH3 + H3O^+}$，溶液呈酸性。"
           },
           "practice": {
             "question": "下列哪种离子在水中主要表现为弱酸的共轭碱？",
             "options": [
-              "CH₃COO⁻",
-              "Na⁺",
-              "Cl⁻"
+              "$\\ce{CH3COO^-}$",
+              "$\\ce{Na^+}$",
+              "$\\ce{Cl^-}$"
             ],
             "answer": 0,
-            "feedback": "CH₃COO⁻ 是弱酸 CH₃COOH 的共轭碱，可水解产生 OH⁻。"
+            "feedback": "$\\ce{CH3COO^-}$ 是弱酸 $\\ce{CH3COOH}$ 的共轭碱，可水解产生 $\\ce{OH^-}$。"
           }
         },
         {
           "id": "book3-ksp",
           "title": "溶度积与溶解度",
           "explain": "难溶盐与其饱和溶液建立动态平衡。溶度积由平衡离子的活度按化学计量数作幂相乘；稀溶液习题常用相对标准浓度的浓度近似活度。溶度积与溶解度不是同一量，也不能脱离化学式直接比较溶解度。",
-          "formula": "AgCl(s) ⇌ Ag⁺+Cl⁻；Ksp≈([Ag⁺]/c°)([Cl⁻]/c°)；在纯水中 AgCl 的数值浓度 s 近似满足 Ksp≈(s/c°)²",
+          "formula": "$\\ce{AgCl(s) <=> Ag+ + Cl-}$；$K_{\\mathrm{sp}} \\approx \\dfrac{[\\ce{Ag+}]}{c^{\\circ}}\\cdot\\dfrac{[\\ce{Cl-}]}{c^{\\circ}}$；纯水中 $\\ce{AgCl}$ 溶解度 $s$ 满足 $K_{\\mathrm{sp}} \\approx \\left(\\dfrac{s}{c^{\\circ}}\\right)^2$",
           "remember": "先写电离式，再写乘积与指数；比较溶解度先看化学式。",
           "check": {
-            "question": "CaF₂ 在纯水中若摩尔溶解度为 s，忽略其他平衡时 [F⁻] 等于多少？",
+            "question": "$\\ce{CaF2}$ 在纯水中若摩尔溶解度为 s，忽略其他平衡时 [$\\ce{F^-}$] 等于多少？",
             "options": [
               "s",
               "2s",
               "s/2"
             ],
             "answer": 1,
-            "feedback": "CaF₂ 每溶解 1 mol 产生 2 mol F⁻，故 [F⁻]=2s。"
+            "feedback": "$\\ce{CaF2}$ 每溶解 $1\\ \\mathrm{mol}$ 产生 $2\\ \\mathrm{mol}$ $\\ce{F^-}$，故 [$\\ce{F^-}$]=2s。"
           },
           "example": {
             "source": "依据教材第3.3节“难溶电解质的多相离子平衡”（纸质第102页起），自编示例",
-            "question": "某温度下 AgCl 的 Ksp=1.0×10⁻¹⁰，忽略其他平衡及活度系数，求其在纯水中的摩尔溶解度。",
+            "question": "某温度下 $\\ce{AgCl}$ 的 $K_{\\mathrm{sp}} = 1.0 \\times 10^{-10}$，忽略其他平衡及活度系数，求其在纯水中的摩尔溶解度。",
             "steps": [
-              "AgCl 电离后 [Ag⁺]=[Cl⁻]=s。",
-              "以 c°=1 mol/L 计，(s/c°)²=1.0×10⁻¹⁰。"
+              "$\\ce{AgCl}$ 电离后 [$\\ce{Ag^+}$]=[$\\ce{Cl^-}$]=s。",
+              "以 $c^{\\circ} = 1\\ \\mathrm{mol\\cdot L^{-1}}$ 计，$(s/c^{\\circ})^{2} = 1.0 \\times 10^{-10}$。"
             ],
-            "answer": "s≈1.0×10⁻⁵ mol·L⁻¹。"
+            "answer": "s≈$1.0 \\times 10^{-5}\\ \\mathrm{mol\\cdot L^{-1}}$。"
           },
           "practice": {
-            "question": "难溶盐 M₂X 在纯水中溶解度为 s，则 [M⁺] 为多少？",
+            "question": "难溶盐 $M_{2}$X 在纯水中溶解度为 s，则 [$M^{+}$] 为多少？",
             "options": [
               "s",
               "2s",
               "3s"
             ],
             "answer": 1,
-            "feedback": "每 1 mol M₂X 电离出 2 mol M⁺，所以 [M⁺]=2s。"
+            "feedback": "每 $1\\ \\mathrm{mol}$ $M_{2}$X 电离出 $2\\ \\mathrm{mol}$ $M^{+}$，所以 [$M^{+}$]=2s。"
           },
           "section": "3.3"
         },
         {
           "id": "book3-precipitation",
           "title": "沉淀生成与同离子效应",
-          "explain": "判断沉淀先用混合后离子浓度计算离子积 Qsp，再与同温 Ksp 比较。Qsp>Ksp 时溶液相对该固体过饱和，通常有形成沉淀的趋势；Qsp<Ksp 时未饱和。加入共同离子通常使难溶盐溶解度下降，实际还可能受络合、酸碱平衡等影响。",
-          "formula": "Qsp>Ksp：有沉淀趋势；Qsp=Ksp：饱和；Qsp<Ksp：未饱和",
-          "remember": "先混合、算稀释后的浓度，再算 Qsp；别拿混合前浓度直接比较。",
+          "explain": "判断沉淀先用混合后离子浓度计算离子积 $Q_{\\mathrm{sp}}$，再与同温 $K_{\\mathrm{sp}}$ 比较。$Q_{\\mathrm{sp}} > K_{\\mathrm{sp}}$ 时溶液相对该固体过饱和，通常有形成沉淀的趋势；$Q_{\\mathrm{sp}} < K_{\\mathrm{sp}}$ 时未饱和。加入共同离子通常使难溶盐溶解度下降，实际还可能受络合、酸碱平衡等影响。",
+          "formula": "$Q_{\\mathrm{sp}} > K_{\\mathrm{sp}}$：有沉淀趋势；$Q_{\\mathrm{sp}} = K_{\\mathrm{sp}}$：饱和；$Q_{\\mathrm{sp}} < K_{\\mathrm{sp}}$：未饱和",
+          "remember": "先混合、算稀释后的浓度，再算 $Q_{\\mathrm{sp}}$；别拿混合前浓度直接比较。",
           "check": {
             "question": "离子积大于同温溶度积时，对应难溶盐有何趋势？",
             "options": [
@@ -1095,27 +1095,27 @@
               "溶液一定未饱和"
             ],
             "answer": 0,
-            "feedback": "Qsp>Ksp 表示相对于该固体过饱和。"
+            "feedback": "$Q_{\\mathrm{sp}} > K_{\\mathrm{sp}}$ 表示相对于该固体过饱和。"
           },
           "example": {
             "source": "依据教材第3.3节（纸质第102页起），自编示例",
-            "question": "等体积混合 0.010 mol/L AgNO₃ 和 0.010 mol/L NaCl，Ksp(AgCl)=1.8×10⁻¹⁰；忽略活度系数，判断有无沉淀趋势。",
+            "question": "等体积混合 $0.010\\ \\mathrm{mol\\cdot L^{-1}}$ $\\ce{AgNO3}$ 和 $0.010\\ \\mathrm{mol\\cdot L^{-1}}$ $\\ce{NaCl}$，$K_{\\mathrm{sp}}$($\\ce{AgCl}$)=$1.8 \\times 10^{-10}$；忽略活度系数，判断有无沉淀趋势。",
             "steps": [
-              "等体积混合后、反应前两种离子浓度均稀释为 0.0050 mol/L。",
-              "Qsp≈(0.0050/1)²=2.5×10⁻⁵。",
-              "比较 Qsp>Ksp，溶液对 AgCl 过饱和。"
+              "等体积混合后、反应前两种离子浓度均稀释为 $0.0050\\ \\mathrm{mol\\cdot L^{-1}}$。",
+              "$Q_{\\mathrm{sp}} \\approx (0.0050/1)^{2} = 2.5 \\times 10^{-5}$。",
+              "比较 $Q_{\\mathrm{sp}} > K_{\\mathrm{sp}}$，溶液对 $\\ce{AgCl}$ 过饱和。"
             ],
-            "answer": "有生成 AgCl 沉淀的趋势。"
+            "answer": "有生成 $\\ce{AgCl}$ 沉淀的趋势。"
           },
           "practice": {
-            "question": "固体 AgCl 与水平衡后加入少量 NaCl，在不考虑其他平衡的条件下 AgCl 的溶解度通常如何变化？",
+            "question": "固体 $\\ce{AgCl}$ 与水平衡后加入少量 $\\ce{NaCl}$，在不考虑其他平衡的条件下 $\\ce{AgCl}$ 的溶解度通常如何变化？",
             "options": [
               "降低",
               "升高",
               "始终不变"
             ],
             "answer": 0,
-            "feedback": "Cl⁻ 为共同离子，促使溶解平衡向固体方向移动。"
+            "feedback": "$\\ce{Cl^-}$ 为共同离子，促使溶解平衡向固体方向移动。"
           },
           "section": "3.3"
         },
@@ -1124,7 +1124,7 @@
           "section": "3.4",
           "title": "水的净化与废水处理",
           "explain": "水处理依据杂质类型选择组合工艺。沉淀和混凝有助于去除悬浮物或某些离子，过滤用于截留颗粒，吸附可去除部分溶解性杂质，消毒针对致病微生物；具体效果取决于工艺和水质。",
-          "formula": "处理思路：识别污染物 → 选择处理方法 → 检测处理效果",
+          "formula": "处理思路：识别污染物 $\\to$ 选择处理方法 $\\to$ 检测处理效果",
           "remember": "先分清悬浮物、溶解性污染物和微生物，再选对应方法；一种方法未必解决所有问题。",
           "check": {
             "question": "去除水中较大悬浮颗粒时，可采用什么操作？",
@@ -1168,31 +1168,31 @@
           "id": "5-1",
           "title": "氧化数与氧化还原",
           "explain": "氧化数是按规则假想分配键合电子所得的数值，不一定等于原子的真实电荷。氧化数升高表示失电子、发生氧化；氧化数降低表示得电子、发生还原。氧化剂自身被还原，还原剂自身被氧化。",
-          "formula": "氧化数代数和 = 粒子电荷；失电子总数 = 得电子总数",
+          "formula": "氧化数代数和 $=$ 粒子电荷；失电子总数 $=$ 得电子总数",
           "remember": "升失氧，还原剂；降得还，氧化剂。先确定元素前后氧化数，再判断角色。",
           "check": {
-            "question": "在 Zn + Cu²⁺ → Zn²⁺ + Cu 中，谁是氧化剂？",
+            "question": "在 $\\ce{Zn + Cu^2+ -> Zn^2+ + Cu}$ 中，谁是氧化剂？",
             "options": [
               "Zn",
-              "Cu²⁺",
-              "Zn²⁺",
+              "$\\ce{Cu^2+}$",
+              "$\\ce{Zn^2+}$",
               "Cu"
             ],
             "answer": 1,
-            "feedback": "Cu²⁺ 得到电子，氧化数从 +2 降为 0，因此是氧化剂。"
+            "feedback": "$\\ce{Cu^2+}$ 得到电子，氧化数从 +2 降为 0，因此是氧化剂。"
           },
           "example": {
             "source": "教师资料《第五章氧化还原平衡》§5-1",
-            "question": "对于 Zn + Cu²⁺ → Zn²⁺ + Cu，判断氧化剂、还原剂和电子转移。",
+            "question": "对于 $\\ce{Zn + Cu^2+ -> Zn^2+ + Cu}$，判断氧化剂、还原剂和电子转移。",
             "steps": [
-              "Zn：0 → +2，失去 2e⁻，被氧化。",
-              "Cu：+2 → 0，得到 2e⁻，被还原。",
-              "得失电子数相等，Zn 是还原剂，Cu²⁺ 是氧化剂。"
+              "Zn：0 → +2，失去 $\\ce{2e^-}$，被氧化。",
+              "Cu：+2 → 0，得到 $\\ce{2e^-}$，被还原。",
+              "得失电子数相等，Zn 是还原剂，$\\ce{Cu^2+}$ 是氧化剂。"
             ],
-            "answer": "Zn 是还原剂；Cu²⁺ 是氧化剂；每发生一次所写反应转移 2e⁻。"
+            "answer": "Zn 是还原剂；$\\ce{Cu^2+}$ 是氧化剂；每发生一次所写反应转移 $\\ce{2e^-}$。"
           },
           "practice": {
-            "question": "Fe²⁺ → Fe³⁺ 的变化属于？",
+            "question": "$\\ce{Fe^2+ -> Fe^3+}$ 的变化属于？",
             "options": [
               "得到电子，被还原",
               "失去电子，被氧化",
@@ -1206,32 +1206,32 @@
         {
           "id": "5-2",
           "title": "半反应法配平",
-          "explain": "先将反应分成氧化、还原两个半反应；在酸性溶液用 H₂O、H⁺ 配平氧和氢，再用 e⁻ 配平电荷；等电子数后相加。碱性条件可在两边加入 OH⁻ 中和 H⁺，最后约去多余水。",
-          "formula": "原子守恒 + 电荷守恒 + 得失电子守恒",
+          "explain": "先将反应分成氧化、还原两个半反应；在酸性溶液用 $\\ce{H2O}$、$\\ce{H^+}$ 配平氧和氢，再用 $\\ce{e^-}$ 配平电荷；等电子数后相加。碱性条件可在两边加入 $\\ce{OH^-}$ 中和 $\\ce{H^+}$，最后约去多余水。",
+          "formula": "原子守恒 $+$ 电荷守恒 $+$ 得失电子守恒",
           "remember": "拆半反应，先配原子再配电荷；电子相消，最后双查。",
           "check": {
             "question": "酸性溶液中配平半反应时，用什么平衡电荷？",
             "options": [
-              "e⁻",
-              "只用 H₂O",
+              "$\\ce{e^-}$",
+              "只用 $\\ce{H2O}$",
               "只用催化剂",
               "只调整温度"
             ],
             "answer": 0,
-            "feedback": "先用 H₂O、H⁺ 配平 O、H，再加入电子配平电荷。"
+            "feedback": "先用 $\\ce{H2O}$、$\\ce{H^+}$ 配平 O、H，再加入电子配平电荷。"
           },
           "example": {
             "source": "自编练习，依据教师资料 §5-1 的离子电子法",
-            "question": "酸性溶液中配平 MnO₄⁻ + Fe²⁺ → Mn²⁺ + Fe³⁺。",
+            "question": "酸性溶液中配平 $\\ce{MnO4^- + Fe^2+ -> Mn^2+ + Fe^3+}$。",
             "steps": [
-              "还原半反应：MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O。",
-              "氧化半反应：Fe²⁺ → Fe³⁺ + e⁻；乘以 5。",
+              "还原半反应：$\\ce{MnO4^- + 8H^+ + 5e^- -> Mn^2+ + 4H2O}$。",
+              "氧化半反应：$\\ce{Fe^2+ -> Fe^3+ + e^-}$；乘以 5。",
               "两式相加并检查：左右原子数相同、电荷均为 +17。"
             ],
-            "answer": "MnO₄⁻ + 8H⁺ + 5Fe²⁺ → Mn²⁺ + 4H₂O + 5Fe³⁺。"
+            "answer": "$\\ce{MnO4^- + 8H^+ + 5Fe^2+ -> Mn^2+ + 4H2O + 5Fe^3+}$。"
           },
           "practice": {
-            "question": "上述反应中，1 mol MnO₄⁻ 完全还原成 Mn²⁺ 需要多少 mol 电子？",
+            "question": "上述反应中，$1\\ \\mathrm{mol}$ $\\ce{MnO4^-}$ 完全还原成 $\\ce{Mn^2+}$ 需要多少 mol 电子？",
             "options": [
               "1",
               "2",
@@ -1239,14 +1239,14 @@
               "7"
             ],
             "answer": 2,
-            "feedback": "Mn 从 +7 降到 +2，接受 5 mol 电子。"
+            "feedback": "Mn 从 +7 降到 +2，接受 $5\\ \\mathrm{mol}$ 电子。"
           }
         },
         {
           "id": "5-3",
           "title": "原电池与电子流向",
           "explain": "原电池把自发氧化还原反应的化学能转化为电能。负极发生氧化，正极发生还原；电子经外电路由负极流向正极。盐桥中的离子迁移有助于维持电中性。",
-          "formula": "E电池 = φ正 − φ负",
+          "formula": "$E_{\\text{电池}} = \\varphi_{\\text{正}} - \\varphi_{\\text{负}}$",
           "remember": "原电池：负氧正还，电子由负流正。电解池的正负极对应关系相反；阳极氧化、阴极还原则适用于两种电池。",
           "check": {
             "question": "锌铜原电池正常工作时，锌电极是？",
@@ -1257,14 +1257,14 @@
               "正极，发生氧化"
             ],
             "answer": 1,
-            "feedback": "Zn → Zn²⁺ + 2e⁻，锌失电子，是原电池负极。"
+            "feedback": "$\\ce{Zn -> Zn^2+ + 2e^-}$，锌失电子，是原电池负极。"
           },
           "example": {
             "source": "教师资料《第五章氧化还原平衡》§5-2",
             "question": "写出锌铜原电池的两个半反应，并指出电子流向。",
             "steps": [
-              "负极氧化：Zn → Zn²⁺ + 2e⁻。",
-              "正极还原：Cu²⁺ + 2e⁻ → Cu。",
+              "负极氧化：$\\ce{Zn -> Zn^2+ + 2e^-}$。",
+              "正极还原：$\\ce{Cu^2+ + 2e^- -> Cu}$。",
               "电子经导线从锌极流到铜极；盐桥允许离子迁移，维持电中性。"
             ],
             "answer": "锌为负极，铜为正极，电子从锌流向铜。"
@@ -1285,28 +1285,28 @@
           "id": "5-4",
           "title": "标准电极电势与电动势",
           "explain": "常用电极电势表列的是还原电势，标准氢电极作为参比。比较两个电对时，电势较大的氧化态较易得到电子；标准原电池电动势用正极标准还原电势减负极标准还原电势。",
-          "formula": "E° = φ°正 − φ°负；ΔᵣG° = −nFE°",
+          "formula": "$E^{\\circ} = \\varphi^{\\circ}_{\\text{正}} - \\varphi^{\\circ}_{\\text{负}}$；$\\Delta_{\\mathrm{r}}G^{\\circ} = -nFE^{\\circ}$",
           "remember": "表里都是还原式；大者作正极，电池电势正减负。电极电势不能随方程式系数直接相乘。",
           "check": {
-            "question": "两半电池标准还原电势分别是 +0.34 V 和 −0.76 V，标准电动势是多少？",
+            "question": "两半电池标准还原电势分别是 $+0.34\\ \\mathrm{V}$ 和 $-0.76\\ \\mathrm{V}$，标准电动势是多少？",
             "options": [
-              "−0.42 V",
-              "0.42 V",
-              "1.10 V",
-              "−1.10 V"
+              "$-0.42\\ \\mathrm{V}$",
+              "$0.42\\ \\mathrm{V}$",
+              "$1.10\\ \\mathrm{V}$",
+              "$-1.10\\ \\mathrm{V}$"
             ],
             "answer": 2,
-            "feedback": "较大者为正极，E° = 0.34 − (−0.76) = 1.10 V。"
+            "feedback": "较大者为正极，$E^{\\circ}$ = 0.34 − (−0.76) = $1.10\\ \\mathrm{V}$。"
           },
           "example": {
             "source": "自编计算，依据教师资料 §5-3",
-            "question": "已知 φ°(Cu²⁺/Cu)=+0.34 V、φ°(Zn²⁺/Zn)=−0.76 V，求标准锌铜电池电动势。",
+            "question": "已知 $\\varphi^{\\circ}(\\ce{Cu^2+/Cu}) = +0.34\\ \\mathrm{V}$、$\\varphi^{\\circ}(\\ce{Zn^2+/Zn}) = -0.76\\ \\mathrm{V}$，求标准锌铜电池电动势。",
             "steps": [
-              "比较还原电势，Cu²⁺/Cu 较大，为正极。",
-              "Zn²⁺/Zn 为负极，使用同一套还原电势。",
-              "E° = 0.34 − (−0.76) = 1.10 V。"
+              "比较还原电势，$\\ce{Cu^2+/Cu}$ 较大，为正极。",
+              "$\\ce{Zn^2+/Zn}$ 为负极，使用同一套还原电势。",
+              "$E^{\\circ}$ = 0.34 − (−0.76) = $1.10\\ \\mathrm{V}$。"
             ],
-            "answer": "E° = 1.10 V。"
+            "answer": "$E^{\\circ} = 1.10\\ \\mathrm{V}$。"
           },
           "practice": {
             "question": "标准电极反应的化学计量系数全部乘以 2，标准电极电势如何变化？",
@@ -1323,8 +1323,8 @@
         {
           "id": "5-5",
           "title": "能斯特方程与浓度影响",
-          "explain": "非标准状态应根据反应商 Q 计算实际电势。纯固体和纯液体的活度取 1；溶液组分和气体按反应式进入 Q。0.05916 的常用形式只适用于 298.15 K、以 10 为底的对数。",
-          "formula": "E = E° − (RT/nF)ln Q；298.15 K 时 E = E° − (0.05916/n)lg Q",
+          "explain": "非标准状态应根据反应商 Q 计算实际电势。纯固体和纯液体的活度取 1；溶液组分和气体按反应式进入 Q。0.05916 的常用形式只适用于 $298.15\\ \\mathrm{K}$、以 10 为底的对数。",
+          "formula": "$E = E^{\\circ} - \\dfrac{RT}{nF}\\ln Q$；$298.15\\ \\mathrm{K}$ 时 $E = E^{\\circ} - \\dfrac{0.05916}{n}\\lg Q$",
           "remember": "先写总反应，再写 Q；生成物在上、反应物在下，指数等于计量数；固体和纯液体略去。",
           "check": {
             "question": "在温度和其他活度不变时，反应商 Q 增大，电池电动势如何变化？",
@@ -1335,38 +1335,38 @@
               "无法由方程判断"
             ],
             "answer": 1,
-            "feedback": "E = E° − (RT/nF)ln Q；Q 增大，ln Q 增大，因此 E 减小。"
+            "feedback": "E = $E^{\\circ}$ − (RT/nF)ln Q；Q 增大，ln Q 增大，因此 E 减小。"
           },
           "example": {
             "source": "《普通化学》第七版，第132页例4.1，PDF第154页",
-            "question": "计算 298.15 K 时，c(Zn²⁺)=0.00100 mol·dm⁻³ 的锌电极电势。已知 φ°(Zn²⁺/Zn)=−0.7618 V。",
+            "question": "计算 $298.15\\ \\mathrm{K}$ 时，c($\\ce{Zn^2+}$)=$0.00100\\ \\mathrm{mol\\cdot dm^{-3}}$ 的锌电极电势。已知 $\\varphi^{\\circ}(\\ce{Zn^2+/Zn}) = -0.7618\\ \\mathrm{V}$。",
             "steps": [
-              "写还原半反应：Zn²⁺ + 2e⁻ → Zn(s)，n=2。",
+              "写还原半反应：$\\ce{Zn^2+ + 2e^- -> Zn(s)}$，n=2。",
               "纯固体 Zn 的活度取 1，以浓度近似活度。",
-              "代入 φ = φ° + (0.05917/2)lg[c(Zn²⁺)/c°]，即 φ = −0.7618 + (0.05917/2)lg(0.00100)。"
+              "代入 φ = $\\varphi^{\\circ}$ + (0.05917/2)lg[c($\\ce{Zn^2+}$)/$c^{\\circ}$]，即 φ = −0.7618 + (0.05917/2)lg(0.00100)。"
             ],
-            "answer": "φ(Zn²⁺/Zn) = −0.8506 V。"
+            "answer": "$\\varphi(\\ce{Zn^2+/Zn}) = -0.8506\\ \\mathrm{V}$。"
           },
           "practice": {
-            "question": "298.15 K 时，某电池 n=2，Q 从 1 增大到 100，E 相对 E° 变化多少？",
+            "question": "$298.15\\ \\mathrm{K}$ 时，某电池 n=2，Q 从 1 增大到 100，E 相对 $E^{\\circ}$ 变化多少？",
             "options": [
-              "增大 0.05916 V",
-              "减小 0.05916 V",
-              "减小 0.11832 V",
+              "增大 $0.05916\\ \\mathrm{V}$",
+              "减小 $0.05916\\ \\mathrm{V}$",
+              "减小 $0.11832\\ \\mathrm{V}$",
               "不变"
             ],
             "answer": 1,
-            "feedback": "lg 100 = 2，所以 ΔE = −(0.05916/2)×2 = −0.05916 V。"
+            "feedback": "lg 100 = 2，所以 $\\Delta E$ = −(0.05916/2)×2 = $-0.05916\\ \\mathrm{V}$。"
           }
         },
         {
           "id": "5-6",
           "title": "反应方向、平衡与电势图",
           "explain": "实际状态下 E > 0 表示按所写方向的电池反应在恒温恒压下有自发趋势；平衡时 E = 0。标准电势反映标准状态，不能脱离浓度直接判断所有实际条件。电势告诉我们方向和限度，不告诉反应速率。",
-          "formula": "ΔᵣG = −nFE；ΔᵣG° = −RT ln K°；ln K° = nFE°/(RT)",
-          "remember": "实际方向看实际 E；标准平衡常数看 E°；E > 0，ΔG < 0。",
+          "formula": "$\\Delta_{\\mathrm{r}}G = -nFE$；$\\Delta_{\\mathrm{r}}G^{\\circ} = -RT\\ln K^{\\circ}$；$\\ln K^{\\circ} = \\dfrac{nFE^{\\circ}}{RT}$",
+          "remember": "实际方向看实际 E；标准平衡常数看 $E^{\\circ}$；E > 0，$\\Delta G$ < 0。",
           "check": {
-            "question": "一个反应的标准电池电动势 E° 为正，能够直接说明什么？",
+            "question": "一个反应的标准电池电动势 $E^{\\circ}$ 为正，能够直接说明什么？",
             "options": [
               "任何浓度下反应都自发",
               "标准状态下正向有自发趋势",
@@ -1374,38 +1374,38 @@
               "平衡时 E 仍大于零"
             ],
             "answer": 1,
-            "feedback": "E° > 0 对应 ΔG° < 0，只判断标准状态；实际方向还受 Q 影响。"
+            "feedback": "$E^{\\circ}$ > 0 对应 $\\Delta G^{\\circ}$ < 0，只判断标准状态；实际方向还受 Q 影响。"
           },
           "example": {
             "source": "《普通化学》第七版，第160页复习思考题13(1)(a)，PDF第182页",
-            "question": "对于 Zn|ZnSO₄ ‖ CuSO₄|Cu 原电池，温度和其他条件不变，增大 ZnSO₄ 浓度，对电动势有什么影响？",
+            "question": "对于 Zn|$\\ce{ZnSO4}$ ‖ $\\ce{CuSO4}$|Cu 原电池，温度和其他条件不变，增大 $\\ce{ZnSO4}$ 浓度，对电动势有什么影响？",
             "steps": [
-              "总反应：Zn(s) + Cu²⁺(aq) → Zn²⁺(aq) + Cu(s)。",
-              "反应商 Q = a(Zn²⁺)/a(Cu²⁺)，纯固体活度取 1。",
-              "以浓度近似活度时，Zn²⁺ 浓度增大使 Q 增大；由 E=E°−(RT/2F)ln Q，电动势降低。"
+              "总反应：$\\ce{Zn(s) + Cu^2+(aq) -> Zn^2+(aq) + Cu(s)}$。",
+              "反应商 Q = a($\\ce{Zn^2+}$)/a($\\ce{Cu^2+}$)，纯固体活度取 1。",
+              "以浓度近似活度时，$\\ce{Zn^2+}$ 浓度增大使 Q 增大；由 E=$E^{\\circ}$−(RT/2F)ln Q，电动势降低。"
             ],
             "answer": "电池电动势降低；此处将溶液浓度近似作为活度。"
           },
           "practice": {
             "question": "某电池反应达到平衡时，实际电动势 E 是多少？",
             "options": [
-              "一定等于 E°",
+              "一定等于 $E^{\\circ}$",
               "0",
               "一定为正",
               "一定为负"
             ],
             "answer": 1,
-            "feedback": "平衡时 ΔG=0，因此 E=0；E° 不一定为 0。"
+            "feedback": "平衡时 $\\Delta G$=0，因此 E=0；$E^{\\circ}$ 不一定为 0。"
           }
         },
         {
           "id": "5-7",
           "title": "元素电势图与歧化",
           "explain": "元素标准电势图通常按氧化数从高到低排列，相邻箭头标注对应的标准还原电势。中间物种可能既被氧化也被还原；比较其左右两个相邻电对，可以判断标准状态下的歧化趋势。",
-          "formula": "A —E°左→ B —E°右→ C；若 E°右 > E°左，B 标准状态下有歧化趋势",
+          "formula": "$\\mathrm{A} \\xrightarrow{E^{\\circ}_{\\text{左}}} \\mathrm{B} \\xrightarrow{E^{\\circ}_{\\text{右}}} \\mathrm{C}$；若 $E^{\\circ}_{\\text{右}} > E^{\\circ}_{\\text{左}}$，$\\mathrm{B}$ 标准状态下有歧化趋势",
           "remember": "右大左小，中间易歧化；非标准条件还要考虑浓度和酸碱度。",
           "check": {
-            "question": "电势图 A —0.20 V→ B —0.80 V→ C，中间物种 B 的标准歧化趋势如何？",
+            "question": "电势图 A —0.$\\ce{20 V -> B}$ —0.$\\ce{80 V -> C}$，中间物种 B 的标准歧化趋势如何？",
             "options": [
               "有歧化趋势",
               "必定稳定",
@@ -1413,17 +1413,17 @@
               "必须先知道反应速率"
             ],
             "answer": 0,
-            "feedback": "右侧电势 0.80 V 大于左侧 0.20 V，标准歧化反应电动势为正。"
+            "feedback": "右侧电势 $0.80\\ \\mathrm{V}$ 大于左侧 $0.20\\ \\mathrm{V}$，标准歧化反应电动势为正。"
           },
           "example": {
             "source": "自编练习，依据教师资料 §5-4",
-            "question": "电势图 A —0.40 V→ B —0.90 V→ C，判断 B 的标准歧化趋势。",
+            "question": "电势图 A —0.$\\ce{40 V -> B}$ —0.$\\ce{90 V -> C}$，判断 B 的标准歧化趋势。",
             "steps": [
               "B 在右侧作为氧化态被还原，在左侧对应的逆过程被氧化。",
-              "E°歧化 = E°右 − E°左 = 0.90 − 0.40 = 0.50 V。",
-              "E°歧化 > 0，标准状态下该歧化有自发趋势。"
+              "$E^{\\circ}$歧化 = $E^{\\circ}_{\\text{右}} - E^{\\circ}_{\\text{左}}$ = 0.90 − 0.40 = $0.50\\ \\mathrm{V}$。",
+              "$E^{\\circ}$歧化 > 0，标准状态下该歧化有自发趋势。"
             ],
-            "answer": "有标准歧化趋势，E° = 0.50 V。"
+            "answer": "有标准歧化趋势，$E^{\\circ} = 0.50\\ \\mathrm{V}$。"
           },
           "practice": {
             "question": "用元素电势图判断歧化时，还需要特别注意什么？",
@@ -1478,7 +1478,7 @@
           "id": "book4-electrolysis",
           "title": "电解池与法拉第定律",
           "explain": "电解借助外部电源驱动非自发氧化还原反应。电解池阴极得电子、发生还原，阳极失电子、发生氧化；电解池通常阴极为负、阳极为正。实际电极产物受浓度、电极材料和过电势等影响。",
-          "formula": "Q=It；n(e⁻)=Q/F；电极产物量由半反应电子数确定，理想计算取电流效率 100%",
+          "formula": "$Q = It$；$n(\\ce{e-}) = \\dfrac{Q}{F}$；电极产物量由半反应电子数确定，理想计算取电流效率 $100\\%$",
           "remember": "无论原电池还是电解池都记“阳氧阴还”；先算电量，再算电子，最后按半反应换算。",
           "check": {
             "question": "电解池阴极发生什么反应？",
@@ -1492,12 +1492,12 @@
           },
           "example": {
             "source": "依据教材第4.5节“电解”（纸质第144页起），自编示例",
-            "question": "电解含 Cu²⁺ 的溶液，若阴极全部电量用于 Cu²⁺+2e⁻→Cu，共通过 0.20 mol 电子，求析出 Cu 的物质的量。",
+            "question": "电解含 $\\ce{Cu^2+}$ 的溶液，若阴极全部电量用于 $\\ce{Cu^2+ + 2e^- -> Cu}$，共通过 $0.20\\ \\mathrm{mol}$ 电子，求析出 Cu 的物质的量。",
             "steps": [
-              "半反应表明 2 mol 电子生成 1 mol Cu。",
-              "n(Cu)=n(e⁻)/2=0.20/2 mol。"
+              "半反应表明 $2\\ \\mathrm{mol}$ 电子生成 $1\\ \\mathrm{mol}$ Cu。",
+              "n(Cu)=n($\\ce{e^-}$)/2=0.20/$2\\ \\mathrm{mol}$。"
             ],
-            "answer": "析出 Cu 为 0.10 mol。"
+            "answer": "析出 Cu 为 $0.10\\ \\mathrm{mol}$。"
           },
           "practice": {
             "question": "电解池阳极的特征是什么？",
@@ -1559,8 +1559,8 @@
         {
           "id": "book-5-1",
           "title": "微观粒子与波函数",
-          "explain": "电子具有波粒二象性。波函数 ψ 用于描述电子的量子状态；|ψ|² 是空间某位置的概率密度，电子云是用疏密表示概率密度的图像，不是电子绕核运动的固定轨迹。",
-          "formula": "概率密度 = |ψ|²；光子能量 E=hν=hc/λ",
+          "explain": "电子具有波粒二象性。波函数 ψ 用于描述电子的量子状态；$|\\psi|^2$ 是空间某位置的概率密度，电子云是用疏密表示概率密度的图像，不是电子绕核运动的固定轨迹。",
+          "formula": "概率密度 $= |\\psi|^2$；光子能量 $E = h\\nu = \\dfrac{hc}{\\lambda}$",
           "remember": "波函数是状态描述，平方模是概率密度；电子云越密，对应概率密度越大。",
           "check": {
             "question": "电子云中较密的区域表示什么？",
@@ -1574,9 +1574,9 @@
           },
           "example": {
             "source": "依据教材第205页本章小结，自编示例",
-            "question": "两个位置的 |ψ|² 分别为 0.02 和 0.08，哪个位置的电子概率密度大？",
+            "question": "两个位置的 $|\\psi|^2$ 分别为 0.02 和 0.08，哪个位置的电子概率密度大？",
             "steps": [
-              "明确比较量：|ψ|² 是概率密度。",
+              "明确比较量：$|\\psi|^2$ 是概率密度。",
               "0.08 大于 0.02。"
             ],
             "answer": "第二个位置的概率密度较大；这里比较的是位置处的概率密度。"
@@ -1584,7 +1584,7 @@
           "practice": {
             "question": "波函数 ψ 与概率密度的关系是？",
             "options": [
-              "概率密度等于 |ψ|²",
+              "概率密度等于 $|\\psi|^2$",
               "概率密度等于 ψ 的符号",
               "二者无关"
             ],
@@ -1595,9 +1595,9 @@
         {
           "id": "book-5-2",
           "title": "四个量子数",
-          "explain": "主量子数 n 决定电子层；角量子数 l 决定亚层类型；磁量子数 mₗ 区分同一亚层的轨道；自旋量子数 mₛ 描述两个自旋状态。四个量子数必须同时满足各自的取值约束。",
-          "formula": "n=1,2,…；l=0,…,n−1；mₗ=−l,…,+l；mₛ=±1/2",
-          "remember": "n 管层，l 管亚层，mₗ 管轨道，mₛ 管自旋；先定 n，再依次检查范围。",
+          "explain": "主量子数 n 决定电子层；角量子数 l 决定亚层类型；磁量子数 $m_{l}$ 区分同一亚层的轨道；自旋量子数 $m_{s}$ 描述两个自旋状态。四个量子数必须同时满足各自的取值约束。",
+          "formula": "$n = 1, 2, \\dots$；$l = 0, \\dots, n - 1$；$m_l = -l, \\dots, +l$；$m_s = \\pm\\dfrac{1}{2}$",
+          "remember": "n 管层，l 管亚层，$m_{l}$ 管轨道，$m_{s}$ 管自旋；先定 n，再依次检查范围。",
           "check": {
             "question": "当 n=2 时，l 可以取哪些值？",
             "options": [
@@ -1610,12 +1610,12 @@
           },
           "example": {
             "source": "教材第208页复习思考题第2题，结合问题作具体化讲解",
-            "question": "n=3、l=2 时，mₗ 有哪些可能取值？",
+            "question": "n=3、l=2 时，$m_{l}$ 有哪些可能取值？",
             "steps": [
               "n=3 时 l 可以取 0、1、2，故 l=2 合法。",
-              "mₗ 从 −l 到 +l 逐一取整数。"
+              "$m_{l}$ 从 −l 到 +l 逐一取整数。"
             ],
-            "answer": "mₗ 可取 −2、−1、0、+1、+2，共 5 个值。"
+            "answer": "$m_{l}$ 可取 −2、−1、0、+1、+2，共 5 个值。"
           },
           "practice": {
             "question": "下列哪组 n、l 不允许？",
@@ -1632,7 +1632,7 @@
           "id": "book-5-3",
           "title": "原子轨道与容纳电子数",
           "explain": "s、p、d、f 分别对应 l=0、1、2、3；一个亚层有 2l+1 个轨道，每个轨道最多容纳两个自旋相反的电子。s 轨道的角分布为球形，p 轨道通常为双叶形。",
-          "formula": "轨道数=2l+1；亚层最大电子数=2(2l+1)；第 n 层最多 2n² 个电子",
+          "formula": "轨道数 $= 2l + 1$；亚层最大电子数 $= 2(2l + 1)$；第 $n$ 层最多 $2n^2$ 个电子",
           "remember": "s、p、d、f 轨道数依次为 1、3、5、7；每格最多两电子。",
           "check": {
             "question": "一个 p 亚层最多容纳多少个电子？",
@@ -1661,14 +1661,14 @@
               "32"
             ],
             "answer": 1,
-            "feedback": "第 n 层最大容量为 2n²；n=3 时为 18。"
+            "feedback": "第 n 层最大容量为 $2n^{2}$；n=3 时为 18。"
           }
         },
         {
           "id": "book-5-4",
           "title": "核外电子排布",
           "explain": "基态电子排布综合使用能量最低原理、泡利不相容原理和洪特规则：同一轨道最多容纳自旋相反的两个电子；等能轨道优先单占且自旋平行，再配对。实际过渡元素存在稳定构型例外。",
-          "formula": "常见填充次序：1s < 2s < 2p < 3s < 3p < 4s < 3d（需注意例外）",
+          "formula": "常见填充次序：$1\\mathrm{s} < 2\\mathrm{s} < 2\\mathrm{p} < 3\\mathrm{s} < 3\\mathrm{p} < 4\\mathrm{s} < 3\\mathrm{d}$（需注意例外）",
           "remember": "先看能量顺序；同格最多两人且自旋相反；等能先单占再配对。",
           "check": {
             "question": "在基态原子中，两个电子能否占据同一轨道并具有相同自旋？",
@@ -1687,10 +1687,10 @@
               "总电子数为 8；先填满 1s 和 2s，各容纳 2 个。",
               "余下 4 个放入 2p，先三个轨道各单占，再有一个配对。"
             ],
-            "answer": "1s² 2s² 2p⁴；2p 中有两个未成对电子。"
+            "answer": "$1\\mathrm{s}^{2} 2\\mathrm{s}^{2} 2\\mathrm{p}^{4}$；2p 中有两个未成对电子。"
           },
           "practice": {
-            "question": "氮原子 1s² 2s² 2p³ 的基态 2p 轨道有几个未成对电子？",
+            "question": "氮原子 $1\\mathrm{s}^{2} 2\\mathrm{s}^{2} 2\\mathrm{p}^{3}$的基态 2p 轨道有几个未成对电子？",
             "options": [
               "1",
               "2",
@@ -1704,7 +1704,7 @@
           "id": "book-5-5",
           "title": "周期表与元素性质",
           "explain": "元素的性质与核外电子排布相关。同一周期主族元素从左到右通常原子半径减小、电负性和第一电离能增大；同一主族从上到下趋势通常相反。电子结构和亚层稳定性会造成局部例外。",
-          "formula": "一般趋势：同周期向右，r 减小、第一电离能和电负性增大；同主族向下通常相反",
+          "formula": "一般趋势：同周期向右，$r$ 减小、第一电离能和电负性增大；同主族向下通常相反",
           "remember": "同周期右边原子通常更小，更难失电子；趋势是总规律，注意局部例外。",
           "check": {
             "question": "同一周期主族元素从左到右，原子半径通常如何变化？",
@@ -1740,7 +1740,7 @@
           "id": "book-5-6",
           "title": "电子跃迁与光谱",
           "explain": "电子在允许能级之间跃迁时吸收或发射能量等于能级差的光子。高能级跃迁到低能级会发射光子，反向跃迁则需要吸收能量。",
-          "formula": "|ΔE| = hν = hc/λ",
+          "formula": "$|\\Delta E| = h\\nu = \\dfrac{hc}{\\lambda}$",
           "remember": "上去要吸能，下来放光；能级差越大，光子的频率越高、波长越短。",
           "check": {
             "question": "电子从高能级跃迁到低能级时通常会怎样？",
@@ -1756,7 +1756,7 @@
             "source": "依据教材第180—182页电子跃迁，自编示例",
             "question": "两次跃迁放出的光子能量分别为 2E 和 E，哪个光子频率更高？",
             "steps": [
-              "光子能量与频率满足 E=hν。",
+              "光子能量与频率满足 $E = h\\nu$。",
               "h 相同，能量越大，频率越高。"
             ],
             "answer": "能量为 2E 的光子频率更高，其频率为另一光子的两倍。"
@@ -1779,70 +1779,70 @@
           "formula": "分子偶极矩是各键偶极等贡献的矢量和",
           "remember": "先画结构，再看对称性；键极性不等于分子整体极性。",
           "check": {
-            "question": "CO₂ 的 C=O 键有极性，但 CO₂ 分子整体如何？",
+            "question": "$\\ce{CO2}$ 的 C=O 键有极性，但 $\\ce{CO2}$ 分子整体如何？",
             "options": [
               "非极性，键偶极相互抵消",
               "一定强极性",
               "无法由结构判断"
             ],
             "answer": 0,
-            "feedback": "CO₂ 为直线形，两个相同的 C=O 键偶极方向相反并抵消。"
+            "feedback": "$\\ce{CO2}$ 为直线形，两个相同的 C=O 键偶极方向相反并抵消。"
           },
           "example": {
-            "source": "教材第208页复习思考题第11题，依据 BF₃ 与 NF₃ 比较改写",
-            "question": "比较 BF₃ 和 NF₃ 的分子形状与极性。",
+            "source": "教材第208页复习思考题第11题，依据 $\\ce{BF3}$ 与 $\\ce{NF3}$ 比较改写",
+            "question": "比较 $\\ce{BF3}$ 和 $\\ce{NF3}$ 的分子形状与极性。",
             "steps": [
-              "BF₃ 中心原子周围三个成键区域，理想结构为平面三角形。",
-              "NF₃ 中心 N 有一个孤电子对，分子为三角锥形。",
+              "$\\ce{BF3}$ 中心原子周围三个成键区域，理想结构为平面三角形。",
+              "$\\ce{NF3}$ 中心 N 有一个孤电子对，分子为三角锥形。",
               "前者对称抵消键偶极，后者不能完全抵消。"
             ],
-            "answer": "BF₃ 为平面三角形、非极性分子；NF₃ 为三角锥形、极性分子。"
+            "answer": "$\\ce{BF3}$ 为平面三角形、非极性分子；$\\ce{NF3}$ 为三角锥形、极性分子。"
           },
           "practice": {
             "question": "下列分子中，通常为非极性分子的是？",
             "options": [
-              "H₂O",
-              "CO₂",
-              "NH₃"
+              "$\\ce{H2O}$",
+              "$\\ce{CO2}$",
+              "$\\ce{NH3}$"
             ],
             "answer": 1,
-            "feedback": "CO₂ 直线对称，键偶极互相抵消；H₂O 和 NH₃ 的分子形状使其为极性分子。"
+            "feedback": "$\\ce{CO2}$ 直线对称，键偶极互相抵消；$\\ce{H2O}$ 和 $\\ce{NH3}$ 的分子形状使其为极性分子。"
           }
         },
         {
           "id": "book-5-8",
           "title": "共价键与杂化轨道",
-          "explain": "价键理论用原子轨道重叠和电子配对解释共价键的形成。杂化轨道模型有助于理解分子几何结构：理想 sp、sp²、sp³ 杂化分别对应两个、三个、四个杂化轨道。孤电子对会影响实际键角。",
-          "formula": "sp：直线形约180°；sp²：平面三角约120°；sp³：正四面体理想角约109.5°",
-          "remember": "2、3、4 个电子域依次联想 sp、sp²、sp³；孤对电子使真实分子形状可能不同。",
+          "explain": "价键理论用原子轨道重叠和电子配对解释共价键的形成。杂化轨道模型有助于理解分子几何结构：理想 sp、$\\mathrm{sp^2}$、$\\mathrm{sp^3}$ 杂化分别对应两个、三个、四个杂化轨道。孤电子对会影响实际键角。",
+          "formula": "$\\mathrm{sp}$：直线形约 $180^\\circ$；$\\mathrm{sp^2}$：平面三角约 $120^\\circ$；$\\mathrm{sp^3}$：正四面体理想角约 $109.5^\\circ$",
+          "remember": "2、3、4 个电子域依次联想 sp、$\\mathrm{sp^2}$、$\\mathrm{sp^3}$；孤对电子使真实分子形状可能不同。",
           "check": {
-            "question": "BF₃ 中心 B 的常用杂化模型是什么？",
+            "question": "$\\ce{BF3}$ 中心 B 的常用杂化模型是什么？",
             "options": [
               "sp",
-              "sp²",
-              "sp³"
+              "$\\mathrm{sp^2}$",
+              "$\\mathrm{sp^3}$"
             ],
             "answer": 1,
-            "feedback": "BF₃ 有三个成键电子域，对应 sp² 杂化和平面三角结构。"
+            "feedback": "$\\ce{BF3}$ 有三个成键电子域，对应 $\\mathrm{sp^2}$ 杂化和平面三角结构。"
           },
           "example": {
             "source": "依据教材第188—191页杂化轨道理论，自编示例",
-            "question": "分析 CH₄ 中心碳的杂化及理想空间构型。",
+            "question": "分析 $\\ce{CH4}$ 中心碳的杂化及理想空间构型。",
             "steps": [
               "碳与四个氢形成四个等价的 σ 键。",
-              "四个成键方向对应 sp³ 杂化的四个轨道。"
+              "四个成键方向对应 $\\mathrm{sp^3}$ 杂化的四个轨道。"
             ],
-            "answer": "中心碳为 sp³ 杂化，CH₄ 为正四面体，理想键角约 109.5°。"
+            "answer": "中心碳为 $\\mathrm{sp^3}$ 杂化，$\\ce{CH4}$ 为正四面体，理想键角约 $109.5^\\circ$。"
           },
           "practice": {
-            "question": "CO₂ 中心碳常用的杂化模型是？",
+            "question": "$\\ce{CO2}$ 中心碳常用的杂化模型是？",
             "options": [
               "sp",
-              "sp²",
-              "sp³"
+              "$\\mathrm{sp^2}$",
+              "$\\mathrm{sp^3}$"
             ],
             "answer": 0,
-            "feedback": "中心碳有两个成键电子域，CO₂ 为直线形，通常用 sp 杂化模型解释。"
+            "feedback": "中心碳有两个成键电子域，$\\ce{CO2}$ 为直线形，通常用 sp 杂化模型解释。"
           }
         },
         {
@@ -1885,7 +1885,7 @@
           "id": "book-5-9",
           "title": "晶体、晶胞与 X 射线衍射",
           "explain": "晶体内部粒子具有长程有序排列；晶胞是能够通过空间平移重复构成晶体的基本结构单元。X 射线衍射提供晶体结构信息，可进一步计算原子间距、分子键长等。",
-          "formula": "布拉格条件：nλ=2d sinθ；θ 为入射角（布拉格角）",
+          "formula": "布拉格条件：$n\\lambda = 2d\\sin\\theta$；$\\theta$ 为入射角（布拉格角）",
           "remember": "晶胞是重复单元；X 射线衍射帮助反推结构；公式使用角度时先辨认 θ。",
           "check": {
             "question": "晶胞最恰当的理解是什么？",
@@ -1921,33 +1921,33 @@
           "id": "book-5-10",
           "title": "分子间作用与氢键",
           "explain": "分子间存在色散、取向和诱导等相互作用。氢键通常涉及与电负性较强原子相连的氢和另一电负性较强原子之间的特殊相互作用。分子间作用影响熔沸点，不应与分子内部共价键混为一谈。",
-          "formula": "分子间氢键示意：X—H···Y；X、Y 常为 N、O、F",
+          "formula": "分子间氢键示意：$\\mathrm{X{-}H\\cdots Y}$；$\\mathrm{X}$、$\\mathrm{Y}$ 常为 $\\ce{N}$、$\\ce{O}$、$\\ce{F}$",
           "remember": "比较沸点先看氢键，再比较分子大小、极化性等；不能只看是否含氢。",
           "check": {
-            "question": "为什么 HF 的沸点比 HCl 高？",
+            "question": "为什么 $\\ce{HF}$ 的沸点比 $\\ce{HCl}$ 高？",
             "options": [
-              "HF 分子间存在较强氢键",
-              "HF 的相对分子质量一定更大",
-              "HCl 不能形成共价键"
+              "$\\ce{HF}$ 分子间存在较强氢键",
+              "$\\ce{HF}$ 的相对分子质量一定更大",
+              "$\\ce{HCl}$ 不能形成共价键"
             ],
             "answer": 0,
-            "feedback": "HF 分子间可形成显著氢键，影响其沸点。"
+            "feedback": "$\\ce{HF}$ 分子间可形成显著氢键，影响其沸点。"
           },
           "example": {
             "source": "教材第208页复习思考题第14(1)题",
-            "question": "比较 HF 和 HCl 的沸点，并说明原因。",
+            "question": "比较 $\\ce{HF}$ 和 $\\ce{HCl}$ 的沸点，并说明原因。",
             "steps": [
-              "两者均为氢化物，但 HF 中 H 与电负性很强的 F 相连。",
-              "HF 分子之间可形成氢键，提高分子分离所需能量。"
+              "两者均为氢化物，但 $\\ce{HF}$ 中 H 与电负性很强的 F 相连。",
+              "$\\ce{HF}$ 分子之间可形成氢键，提高分子分离所需能量。"
             ],
-            "answer": "HF 沸点更高，主要由于分子间氢键。"
+            "answer": "$\\ce{HF}$ 沸点更高，主要由于分子间氢键。"
           },
           "practice": {
             "question": "下列分子之间更容易形成氢键的是？",
             "options": [
-              "H₂O 与 H₂O",
-              "CH₄ 与 CH₄",
-              "H₂ 与 H₂"
+              "$\\ce{H2O}$ 与 $\\ce{H2O}$",
+              "$\\ce{CH4}$ 与 $\\ce{CH4}$",
+              "$\\ce{H2}$ 与 $\\ce{H2}$"
             ],
             "answer": 0,
             "feedback": "水分子中 O—H 键及氧的孤电子对使分子间容易形成氢键。"
@@ -1957,7 +1957,7 @@
           "id": "book-5-11",
           "title": "离子作用、离子液体与超分子",
           "explain": "阴阳离子之间存在静电相互作用；离子晶体中离子间作用遍及晶格。离子液体主要由离子构成且在相对较低温度下呈液态。超分子体系由多个组分通过非共价作用组织起来。",
-          "formula": "静电作用势能趋势：U ∝ q₁q₂/r（具体介质与结构会影响实际值）",
+          "formula": "静电作用势能趋势：$U \\propto \\dfrac{q_1 q_2}{r}$（具体介质与结构会影响实际值）",
           "remember": "离子间作用关注电荷与距离；超分子关注多个组分间的非共价协同。",
           "check": {
             "question": "超分子体系的多个组分通常主要靠什么组织起来？",
@@ -1971,12 +1971,12 @@
           },
           "example": {
             "source": "依据教材第196—201页离子作用和超分子结构，自编示例",
-            "question": "水合过程中，Na⁺ 与水分子的取向有什么特点？",
+            "question": "水合过程中，$\\ce{Na^+}$ 与水分子的取向有什么特点？",
             "steps": [
               "水分子是极性分子，氧端部分带负电，氢端部分带正电。",
               "阳离子与带部分负电的氧端相互吸引。"
             ],
-            "answer": "水分子的氧端通常朝向 Na⁺。"
+            "answer": "水分子的氧端通常朝向 $\\ce{Na^+}$。"
           },
           "practice": {
             "question": "离子与极性水分子之间的吸引通常称为什么？",
@@ -1993,7 +1993,7 @@
           "id": "book-5-12",
           "title": "晶体缺陷与非整比化合物",
           "explain": "实际晶体并不总是理想的周期排列，可出现点缺陷、线缺陷、面缺陷等。非整比化合物中元素比例略偏离简单整数比，其形成与混合价态、晶体缺陷等有关。",
-          "formula": "非整比组成示意：AₓBᵧ₊δ，δ 表示偏离整比的量",
+          "formula": "非整比组成示意：$\\mathrm{A}_{x}\\mathrm{B}_{y+\\delta}$，$\\delta$ 表示偏离整比的量",
           "remember": "理想晶格是模型，实际晶体可有缺陷；非整比不是原子数出现分数。",
           "check": {
             "question": "实际晶体中缺失一个本应存在的原子或离子，属于哪类缺陷？",

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import { Download, Upload, X } from 'lucide-react';
 import { migrateRecords, todayString } from '../utils/review';
 
 export default function BackupModal({ open, progress, chapters, onClose, onImport }) {
@@ -74,7 +75,7 @@ export default function BackupModal({ open, progress, chapters, onClose, onImpor
           aria-label="关闭"
           onClick={onClose}
         >
-          ×
+          <X size={18} strokeWidth={2} />
         </button>
       </div>
       <p>
@@ -82,10 +83,12 @@ export default function BackupModal({ open, progress, chapters, onClose, onImpor
       </p>
       <div className="dialog-actions">
         <button className="button primary" id="export-button" type="button" onClick={handleExport}>
-          导出备份
+          <Download size={15} strokeWidth={2} />
+          <span>导出备份</span>
         </button>
         <label className="button secondary file-label">
-          导入备份
+          <Upload size={15} strokeWidth={2} />
+          <span>导入备份</span>
           <input
             id="import-file"
             type="file"

@@ -1,3 +1,6 @@
+import { CheckCircle2, ChevronDown } from 'lucide-react';
+import { ChemText } from '../utils/katex';
+
 export default function ExampleBlock({ example, visibleCount, onReveal }) {
   if (!example) {
     return <p className="notice">例题尚未加载。</p>;
@@ -9,12 +12,16 @@ export default function ExampleBlock({ example, visibleCount, onReveal }) {
 
   return (
     <div className="example-box">
-      <p className="question">{example.question}</p>
-      <p className="source">出处：{example.source}</p>
+      <p className="question">
+        <ChemText text={example.question} />
+      </p>
+      <p className="source">
+        出处：<ChemText text={example.source} />
+      </p>
       <ol className="example-steps">
         {visibleSteps.map((step, index) => (
           <li key={index} data-step={index + 1}>
-            {step}
+            <ChemText text={step} />
           </li>
         ))}
       </ol>
@@ -22,15 +29,22 @@ export default function ExampleBlock({ example, visibleCount, onReveal }) {
         <div className="feedback">
           <strong>结果</strong>
           <br />
-          {example.answer}
+          <ChemText text={example.answer} />
         </div>
       )}
       {visibleCount <= steps.length ? (
         <button className="button secondary" type="button" onClick={onReveal}>
-          {visibleCount < steps.length ? '揭晓下一步' : '查看最终答案'} ↓
+          <span>{visibleCount < steps.length ? '揭晓下一步' : '查看最终答案'}</span>
+          <ChevronDown size={15} strokeWidth={2} />
         </button>
       ) : (
-        <span className="notice">跟做完成，现在试试下面的题。</span>
+        <span
+          className="notice"
+          style={{ display: 'inline-flex', alignItems: 'center', gap: 6, color: 'var(--ok-text)' }}
+        >
+          <CheckCircle2 size={15} strokeWidth={2} />
+          <span>跟做完成，现在试试下面的题。</span>
+        </span>
       )}
     </div>
   );
