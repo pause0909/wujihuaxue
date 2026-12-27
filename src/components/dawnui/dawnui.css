@@ -1,0 +1,1751 @@
+/**
+ * DawnUI Components Stylesheet — Adapted to Deep Dark Chemistry Theme
+ * Sources: DawnUI lib/base.css, set-04.css, set-05.css, set-07/kit.css, set-08.css, set-10, set-17
+ * https://dawnui.csuyincs.dpdns.org/
+ * Required Notice: Copyright 2026 清晨方白晓 (Fang Baixiao in the morning)
+ * License: PolyForm Noncommercial License 1.0.0
+ * https://polyformproject.org/licenses/noncommercial/1.0.0
+ */
+
+:root {
+  /* DawnUI official motion curves (preserved verbatim) */
+  --dawn-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dawn-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --dawn-io: cubic-bezier(0.6, 0, 0.2, 1);
+  --dawn-roll: cubic-bezier(0.3, 1.4, 0.5, 1);
+  --dawn-sheet: cubic-bezier(0.3, 1.25, 0.5, 1);
+  --dawn-acc: cubic-bezier(0.34, 1.3, 0.64, 1);
+
+  /* DawnUI dark-glass surfaces mapped to page theme */
+  --dawn-s1: rgba(15, 21, 44, 0.72);
+  --dawn-s2: rgba(23, 32, 62, 0.82);
+  --dawn-s3: rgba(34, 46, 84, 0.88);
+  --dawn-ln: rgba(255, 255, 255, 0.10);
+  --dawn-ln2: rgba(255, 255, 255, 0.18);
+  --dawn-ln3: rgba(255, 255, 255, 0.30);
+  --dawn-hi: #f8fafc;
+  --dawn-tx: #e2e8f0;
+  --dawn-dim: rgba(226, 232, 240, 0.76);
+  --dawn-mu: rgba(203, 213, 225, 0.55);
+
+  /* Theme accent (Indigo-Violet-Magenta default for putonghuaxue) */
+  --dawn-accent: #818cf8;
+  --dawn-accent-2: #c084fc;
+  --dawn-accent-3: #f472b6;
+  --dawn-accent-bg: rgba(129, 140, 248, 0.16);
+  --dawn-accent-border: rgba(129, 140, 248, 0.42);
+  --dawn-accent-grad: linear-gradient(135deg, #6366f1 0%, #8b5cf6 52%, #ec4899 100%);
+  --dawn-accent-wall: #312e81;
+  --dawn-accent-wall-deep: #1e1b4b;
+
+  /* Quiz feedback locked palette (Green correct / Red wrong) */
+  --dawn-ok: #10b981;
+  --dawn-ok-bg: rgba(16, 185, 129, 0.16);
+  --dawn-ok-border: rgba(16, 185, 129, 0.72);
+  --dawn-ok-text: #a7f3d0;
+  --dawn-ok-glow: 0 0 0 3px rgba(16, 185, 129, 0.24), 0 8px 24px rgba(16, 185, 129, 0.26);
+
+  --dawn-err: #f43f5e;
+  --dawn-err-bg: rgba(244, 63, 94, 0.16);
+  --dawn-err-border: rgba(244, 63, 94, 0.72);
+  --dawn-err-text: #fecdd3;
+  --dawn-err-glow: 0 0 0 3px rgba(244, 63, 94, 0.20), 0 8px 22px rgba(244, 63, 94, 0.22);
+}
+
+/* Teal theme override (for wujihuaxue) */
+[data-dawn-theme="teal"] {
+  --dawn-s1: rgba(9, 25, 36, 0.74);
+  --dawn-s2: rgba(14, 37, 52, 0.84);
+  --dawn-s3: rgba(20, 51, 70, 0.90);
+  --dawn-accent: #2dd4bf;
+  --dawn-accent-2: #38bdf8;
+  --dawn-accent-3: #818cf8;
+  --dawn-accent-bg: rgba(45, 212, 191, 0.16);
+  --dawn-accent-border: rgba(45, 212, 191, 0.44);
+  --dawn-accent-grad: linear-gradient(135deg, #0d9488 0%, #06b6d4 52%, #6366f1 100%);
+  --dawn-accent-wall: #115e59;
+  --dawn-accent-wall-deep: #042f2e;
+}
+
+/* ======================== 1. TILT CARD & FLAT SURFACE (Set 10: tilt-card) ======================== */
+.dawn-tilt-wrap {
+  position: relative;
+  display: block;
+}
+
+.dawn-tilt-card {
+  position: relative;
+  width: 100%;
+  border-radius: 18px;
+  background: var(--dawn-s1);
+  backdrop-filter: blur(16px) saturate(140%);
+  -webkit-backdrop-filter: blur(16px) saturate(140%);
+  box-shadow:
+    inset 0 0 0 1px var(--dawn-ln2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.12),
+    0 18px 42px -12px rgba(2, 6, 23, 0.72);
+  overflow: hidden;
+  transition: box-shadow 220ms var(--dawn-out);
+  color: inherit;
+  text-align: left;
+}
+
+/* Rock-steady surface for quiz / reading / exercise containers: zero 3D transform, zero flicker */
+.dawn-tilt-card.dawn-surface {
+  transform: none !important;
+  will-change: auto;
+}
+
+.dawn-tilt-card.is-interactive {
+  cursor: pointer;
+}
+
+.dawn-tilt-card.is-interactive:hover {
+  box-shadow:
+    inset 0 0 0 1px var(--dawn-accent-border),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18),
+    0 24px 48px -12px rgba(2, 6, 23, 0.84),
+    0 0 28px -6px var(--dawn-accent-bg);
+}
+
+.dawn-tilt-card:focus-visible {
+  outline: 2px solid var(--dawn-accent);
+  outline-offset: 3px;
+}
+
+.dawn-tilt-glare {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.dawn-tilt-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+}
+
+/* Preserve flex layout inside TiltCard for hero/entry/chapter/info cards */
+.dawn-tilt-card.entry-card .dawn-tilt-content,
+.dawn-tilt-card.chapter-card .dawn-tilt-content,
+.dawn-tilt-card.mol3d-info-card .dawn-tilt-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dawn-tilt-card.chapter-hero-compact .dawn-tilt-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.dawn-grad-title {
+  background: var(--dawn-accent-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ======================== 2. KEY PRESS BUTTON (Set 10: key-press) ======================== */
+.dawn-key {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 40px;
+  padding: 9px 18px;
+  border-radius: 13px;
+  border: none;
+  font-size: 13.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  will-change: transform, box-shadow;
+  margin-bottom: 4px;
+  color: var(--dawn-hi);
+  background: var(--dawn-s2);
+  box-shadow:
+    0 4px 0 rgba(4, 7, 18, 0.92),
+    0 5px 0 rgba(0, 0, 0, 0.55),
+    0 8px 18px rgba(0, 0, 0, 0.48),
+    inset 0 0 0 1px var(--dawn-ln2),
+    inset 0 1px 0 rgba(255, 255, 255, 0.14);
+}
+
+.dawn-key.is-sm {
+  min-height: 34px;
+  padding: 6px 12px;
+  border-radius: 11px;
+  font-size: 12.5px;
+  gap: 6px;
+}
+
+.dawn-key.is-primary {
+  background: var(--dawn-accent-grad);
+  color: #ffffff;
+  box-shadow:
+    0 4px 0 var(--dawn-accent-wall),
+    0 5px 0 var(--dawn-accent-wall-deep),
+    0 10px 26px rgba(99, 102, 241, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.dawn-key.is-ghost {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--dawn-tx);
+  box-shadow:
+    0 3px 0 rgba(2, 6, 23, 0.65),
+    0 6px 14px rgba(0, 0, 0, 0.32),
+    inset 0 0 0 1px var(--dawn-ln);
+}
+
+.dawn-key.is-danger {
+  background: rgba(244, 63, 94, 0.16);
+  color: var(--dawn-err-text);
+  box-shadow:
+    0 4px 0 rgba(136, 19, 55, 0.72),
+    0 8px 18px rgba(244, 63, 94, 0.22),
+    inset 0 0 0 1px var(--dawn-err-border);
+}
+
+.dawn-key:disabled {
+  opacity: 0.42;
+  cursor: not-allowed;
+}
+
+.dawn-key:focus-visible {
+  outline: 2px solid var(--dawn-accent);
+  outline-offset: 3px;
+}
+
+/* ======================== 3. FOLLOW BUTTON (Set 08: follow-button) ======================== */
+.dawn-follow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  height: 38px;
+  padding: 0 16px 0 13px;
+  border-radius: 19px;
+  border: none;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  background: var(--dawn-s2);
+  color: var(--dawn-hi);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln2), 0 4px 14px rgba(0, 0, 0, 0.3);
+  transition: background 280ms ease, color 280ms ease, box-shadow 280ms ease;
+}
+
+.dawn-follow:hover {
+  box-shadow: inset 0 0 0 1px var(--dawn-accent-border), 0 6px 16px rgba(0, 0, 0, 0.36);
+}
+
+.dawn-follow svg {
+  flex: none;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.dawn-follow path {
+  transition: d 420ms var(--dawn-roll);
+}
+
+.dawn-follow.is-on {
+  background: var(--dawn-ok-bg);
+  color: var(--dawn-ok-text);
+  box-shadow: inset 0 0 0 1.5px var(--dawn-ok-border), 0 6px 18px rgba(16, 185, 129, 0.22);
+}
+
+.dawn-follow:focus-visible {
+  outline: 2px solid var(--dawn-accent);
+  outline-offset: 2px;
+}
+
+/* ======================== 4. HOLD TO CONFIRM (Set 10: hold-to-confirm) ======================== */
+.dawn-hold-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 18px;
+  border-radius: 14px;
+  border: none;
+  overflow: hidden;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+  background: rgba(244, 63, 94, 0.10);
+  color: var(--dawn-err-text);
+  font-size: 13.5px;
+  font-weight: 700;
+  box-shadow: inset 0 0 0 1px var(--dawn-err-border), 0 6px 18px rgba(0, 0, 0, 0.34);
+  will-change: transform;
+}
+
+.dawn-hold-liquid {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, #e11d48, #f43f5e);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.dawn-hold-layer {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+}
+
+.dawn-hold-layer.is-top {
+  position: absolute;
+  inset: 0;
+  justify-content: center;
+  color: #ffffff;
+  z-index: 3;
+}
+
+.dawn-hold-btn:focus-visible {
+  outline: 2px solid var(--dawn-err);
+  outline-offset: 2px;
+}
+
+/* ======================== 5. DOWNLOAD RING (Set 04: download-ring) ======================== */
+.dawn-dl-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  min-width: 180px;
+  padding: 0 20px;
+  border-radius: 22px;
+  border: none;
+  cursor: pointer;
+  overflow: hidden;
+  background: var(--dawn-accent-grad);
+  color: #ffffff;
+  font-size: 13.5px;
+  font-weight: 700;
+  box-shadow: 0 8px 22px rgba(99, 102, 241, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  transition: width 400ms var(--dawn-io), min-width 400ms var(--dawn-io), padding 400ms var(--dawn-io), background 300ms ease;
+}
+
+.dawn-dl-btn.is-load {
+  min-width: 44px;
+  width: 44px;
+  padding: 0;
+}
+
+.dawn-dl-btn.is-done {
+  background: var(--dawn-ok);
+  box-shadow: 0 8px 22px rgba(16, 185, 129, 0.36);
+}
+
+.dawn-dl-txt {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+  transition: opacity 200ms ease, transform 280ms ease;
+}
+
+.dawn-dl-btn.is-load .dawn-dl-txt {
+  opacity: 0;
+  transform: scale(0.8);
+}
+
+.dawn-dl-ring {
+  position: absolute;
+  inset: 0;
+  margin: auto;
+  opacity: 0;
+  transform: rotate(-90deg);
+  transition: opacity 200ms ease;
+}
+
+.dawn-dl-btn.is-load .dawn-dl-ring {
+  opacity: 1;
+  transition-delay: 200ms;
+}
+
+.dawn-dl-btn.is-done .dawn-dl-ring {
+  opacity: 0;
+  transition-delay: 0ms;
+}
+
+.dawn-dl-ring circle {
+  fill: none;
+  stroke-width: 2.6;
+}
+
+.dawn-dl-ring .bg {
+  stroke: rgba(255, 255, 255, 0.25);
+}
+
+.dawn-dl-ring .fg {
+  stroke: #ffffff;
+  stroke-linecap: round;
+}
+
+.dawn-dl-ok {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #ffffff;
+  opacity: 0;
+  transform: scale(0.3);
+  transition: opacity 280ms ease, transform 450ms var(--dawn-spring);
+}
+
+.dawn-dl-btn.is-done .dawn-dl-ok {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ======================== 6. ELASTIC TABS (Set 10: elastic-tabs) ======================== */
+.dawn-etabs {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 14px;
+  background: rgba(4, 8, 22, 0.62);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln);
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.dawn-etabs::-webkit-scrollbar {
+  display: none;
+}
+
+.dawn-etabs-pill {
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  left: 0;
+  border-radius: 10px;
+  background: var(--dawn-accent-grad);
+  box-shadow: 0 4px 14px rgba(99, 102, 241, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.24);
+  pointer-events: none;
+  will-change: transform, width;
+  z-index: 1;
+}
+
+.dawn-etab-btn {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 34px;
+  padding: 6px 14px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--dawn-dim);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: color 220ms ease;
+}
+
+.dawn-etab-btn:hover {
+  color: var(--dawn-hi);
+}
+
+.dawn-etab-btn.is-active {
+  color: #ffffff;
+}
+
+.dawn-etab-btn:focus-visible {
+  outline: 2px solid var(--dawn-accent);
+  outline-offset: -2px;
+}
+
+/* ======================== 7. UNDERLINE TABS (Set 05: underline-tabs) ======================== */
+.dawn-utabs {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding-bottom: 10px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.dawn-utabs::-webkit-scrollbar {
+  display: none;
+}
+
+.dawn-utabs::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 1px;
+  height: 1px;
+  background: var(--dawn-ln);
+}
+
+.dawn-utab-btn {
+  position: relative;
+  border: none;
+  background: transparent;
+  color: var(--dawn-mu);
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 4px 2px;
+  white-space: nowrap;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 260ms ease;
+}
+
+.dawn-utab-btn:hover,
+.dawn-utab-btn.is-active {
+  color: var(--dawn-hi);
+}
+
+.dawn-utabs-line {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--dawn-accent-grad);
+  will-change: transform, width;
+  pointer-events: none;
+}
+
+/* ======================== 8. ELASTIC SWITCH (Set 10: elastic-switch) ======================== */
+.dawn-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  background: transparent;
+  padding: 4px 6px;
+  border-radius: 12px;
+  cursor: pointer;
+  color: var(--dawn-tx);
+  font-size: 13px;
+  font-weight: 600;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.dawn-switch-track {
+  position: relative;
+  width: 48px;
+  height: 28px;
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.85);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln2), inset 0 2px 6px rgba(0, 0, 0, 0.45);
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.dawn-switch-fill {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--dawn-accent-grad);
+  opacity: 0;
+  will-change: opacity;
+}
+
+.dawn-switch-knob {
+  position: absolute;
+  top: 3px;
+  left: 0;
+  height: 22px;
+  border-radius: 11px;
+  background: #f8fafc;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45), inset 0 1px 0 #ffffff;
+  will-change: transform, width;
+}
+
+.dawn-switch-dot {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 6px;
+  height: 6px;
+  margin: -3px 0 0 -3px;
+  border-radius: 50%;
+  background: var(--dawn-accent);
+  will-change: opacity, transform;
+}
+
+.dawn-switch:focus-visible {
+  outline: 2px solid var(--dawn-accent);
+  outline-offset: 2px;
+}
+
+/* ======================== 9. CHIP SELECT (Set 05: chip-select) ======================== */
+.dawn-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 6px 14px;
+  border-radius: 18px;
+  border: none;
+  background: var(--dawn-s2);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln2);
+  color: var(--dawn-dim);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 260ms ease, color 260ms ease, box-shadow 260ms ease, transform 180ms var(--dawn-spring);
+}
+
+.dawn-chip:hover {
+  color: var(--dawn-hi);
+  box-shadow: inset 0 0 0 1px var(--dawn-accent-border);
+}
+
+.dawn-chip:active {
+  transform: scale(0.94);
+}
+
+.dawn-chip-chk {
+  display: inline-grid;
+  place-items: center;
+  width: 0;
+  overflow: hidden;
+  opacity: 0;
+  margin-right: 0;
+  transition: width 350ms var(--dawn-spring), margin-right 350ms var(--dawn-spring), opacity 200ms ease;
+}
+
+.dawn-chip.is-on {
+  background: var(--dawn-accent-bg);
+  color: var(--dawn-hi);
+  box-shadow: inset 0 0 0 1.5px var(--dawn-accent);
+}
+
+.dawn-chip.is-on .dawn-chip-chk {
+  width: 15px;
+  margin-right: 6px;
+  opacity: 1;
+}
+
+/* ======================== 10. SIBLING CRUMBS (Set 07: sibling-crumbs) ======================== */
+.dawn-crumbs {
+  display: flex;
+  align-items: center;
+  flex-wrap: nowrap;
+  gap: 2px;
+  min-width: 0;
+  position: relative;
+}
+
+.dawn-crumb-node {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  min-width: 0;
+}
+
+.dawn-crumb-sep {
+  color: var(--dawn-mu);
+  flex-shrink: 0;
+  margin: 0 2px;
+}
+
+.dawn-crumb-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  max-width: 200px;
+  padding: 5px 10px;
+  border-radius: 9px;
+  border: none;
+  background: transparent;
+  color: var(--dawn-dim);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 180ms var(--dawn-out), color 180ms ease;
+}
+
+.dawn-crumb-btn span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dawn-crumb-btn:hover,
+.dawn-crumb-btn.is-open {
+  background: var(--dawn-s2);
+  color: var(--dawn-hi);
+}
+
+.dawn-crumb-btn.is-current {
+  color: var(--dawn-hi);
+  font-weight: 700;
+}
+
+.dawn-crumb-caret {
+  flex-shrink: 0;
+  opacity: 0.65;
+  transition: transform 280ms var(--dawn-spring);
+}
+
+.dawn-crumb-btn.is-open .dawn-crumb-caret {
+  transform: rotate(180deg);
+  opacity: 1;
+}
+
+.dawn-crumb-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  min-width: 220px;
+  max-width: min(320px, 84vw);
+  max-height: 320px;
+  overflow-y: auto;
+  padding: 6px;
+  border-radius: 14px;
+  background: rgba(10, 15, 34, 0.96);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln2), 0 18px 40px rgba(0, 0, 0, 0.65);
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  animation: dawnDropIn 220ms var(--dawn-spring) both;
+}
+
+.dawn-crumb-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 8px 10px;
+  border: none;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--dawn-tx);
+  font-size: 13px;
+  text-align: left;
+  cursor: pointer;
+  transition: background 150ms ease, color 150ms ease;
+}
+
+.dawn-crumb-item:hover,
+.dawn-crumb-item.is-focus {
+  background: var(--dawn-accent-bg);
+  color: #ffffff;
+}
+
+.dawn-crumb-item.is-active {
+  color: var(--dawn-accent);
+  font-weight: 700;
+}
+
+/* ======================== 11. EXPANDING SEARCH (Set 10 + 11 + 16) ======================== */
+.dawn-search-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  flex: 0 1 320px;
+  min-width: 40px;
+}
+
+.dawn-search-pill {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 38px;
+  border-radius: 19px;
+  background: rgba(5, 8, 22, 0.68);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln2);
+  overflow: hidden;
+  transition: width 380ms var(--dawn-spring), box-shadow 220ms ease, background 220ms ease;
+  width: 210px;
+}
+
+.dawn-search-pill.is-open {
+  width: 100%;
+  min-width: 240px;
+  background: rgba(8, 13, 30, 0.92);
+  box-shadow: inset 0 0 0 1.5px var(--dawn-accent), 0 0 0 3px var(--dawn-accent-bg);
+}
+
+.dawn-search-trigger {
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: transparent;
+  color: var(--dawn-dim);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.dawn-search-input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  background: transparent;
+  color: var(--dawn-hi);
+  font-size: 13px;
+  outline: none;
+  padding-right: 6px;
+}
+
+.dawn-search-input::placeholder {
+  color: var(--dawn-mu);
+}
+
+.dawn-search-kbd {
+  flex-shrink: 0;
+  margin-right: 10px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  background: rgba(255, 255, 255, 0.08);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln);
+  font-size: 11px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: var(--dawn-mu);
+}
+
+.dawn-search-clear {
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--dawn-dim);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+}
+
+.dawn-search-clear:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.dawn-search-drop {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: min(440px, 92vw);
+  max-height: 410px;
+  overflow-y: auto;
+  padding: 8px;
+  border-radius: 16px;
+  background: rgba(9, 14, 32, 0.96);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln2), 0 22px 48px rgba(0, 0, 0, 0.72);
+  z-index: 90;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  animation: dawnDropIn 220ms var(--dawn-spring) both;
+}
+
+.dawn-search-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  padding: 10px 12px;
+  border: none;
+  border-radius: 11px;
+  background: transparent;
+  color: var(--dawn-tx);
+  text-align: left;
+  cursor: pointer;
+  animation: dawnRowFall 260ms var(--dawn-spring) both;
+  transition: background 140ms ease;
+}
+
+.dawn-search-row:hover,
+.dawn-search-row.is-active {
+  background: var(--dawn-accent-bg);
+}
+
+/* ======================== 12. ODOMETER (Set 04: odometer) ======================== */
+.dawn-odometer {
+  display: inline-flex;
+  align-items: baseline;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.15;
+}
+
+.dawn-odo-col {
+  display: inline-block;
+  height: 1.15em;
+  width: 0.64em;
+  overflow: hidden;
+  text-align: center;
+  vertical-align: bottom;
+}
+
+.dawn-odo-strip {
+  display: flex;
+  flex-direction: column;
+  transition: transform 680ms var(--dawn-roll);
+  will-change: transform;
+}
+
+.dawn-odo-strip > span {
+  height: 1.15em;
+  line-height: 1.15em;
+}
+
+/* ======================== 13. CHAPTER BAR (Set 17: chapter-bar) ======================== */
+.dawn-chapbar {
+  position: relative;
+  padding: 14px 0;
+  width: 100%;
+}
+
+.dawn-chapbar-tip {
+  position: absolute;
+  top: -10px;
+  transform: translateX(-50%);
+  padding: 3px 9px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.94);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln2), 0 4px 12px rgba(0, 0, 0, 0.5);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--dawn-hi);
+  white-space: nowrap;
+  pointer-events: none;
+  transition: opacity 180ms ease, left 220ms var(--dawn-out);
+  z-index: 5;
+}
+
+.dawn-chapbar-segs {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 14px;
+  width: 100%;
+}
+
+.dawn-chapbar-seg {
+  position: relative;
+  flex: 1;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  overflow: hidden;
+  cursor: pointer;
+  border: none;
+  padding: 0;
+  transition: transform 260ms var(--dawn-spring), background 200ms ease;
+}
+
+.dawn-chapbar-seg:hover,
+.dawn-chapbar-seg:focus-visible,
+.dawn-chapbar-seg.is-hover {
+  transform: scaleY(1.9);
+  outline: none;
+}
+
+.dawn-chapbar-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  border-radius: inherit;
+  background: var(--dawn-accent-grad);
+  transition: width 460ms var(--dawn-out);
+}
+
+/* ======================== 14. STEP PROGRESS (Set 05: step-progress) ======================== */
+.dawn-steps {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  padding: 6px 2px;
+}
+
+.dawn-steps-line {
+  position: absolute;
+  left: 14px;
+  right: 14px;
+  top: 50%;
+  height: 2px;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.14);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.dawn-steps-line > b {
+  display: block;
+  height: 100%;
+  background: var(--dawn-accent-grad);
+  transition: width 450ms var(--dawn-out);
+}
+
+.dawn-step-dot {
+  position: relative;
+  z-index: 2;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(10, 16, 36, 0.96);
+  box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.24);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--dawn-mu);
+  transition: background 280ms ease, box-shadow 280ms ease, color 280ms ease;
+}
+
+.dawn-step-dot > * {
+  grid-area: 1 / 1;
+}
+
+.dawn-step-dot.is-cur {
+  box-shadow: inset 0 0 0 2px var(--dawn-accent);
+  color: var(--dawn-hi);
+}
+
+.dawn-step-dot.is-cur::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1.5px solid var(--dawn-accent);
+  animation: dawnSpPulse 1.4s ease-out infinite;
+}
+
+.dawn-step-dot.is-done {
+  background: var(--dawn-ok);
+  box-shadow: none;
+  color: #052e16;
+}
+
+.dawn-step-dot.is-wrong {
+  background: var(--dawn-err);
+  box-shadow: none;
+  color: #ffffff;
+}
+
+/* ======================== 15. ACCORDION (Set 05 + Set 10: accordion) ======================== */
+.dawn-acc-item {
+  border-radius: 18px;
+  background: var(--dawn-s1);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln), 0 12px 32px rgba(2, 6, 23, 0.45);
+  overflow: hidden;
+  transition: box-shadow 260ms var(--dawn-out), background 260ms ease;
+}
+
+.dawn-acc-item.is-open {
+  background: var(--dawn-s2);
+  box-shadow: inset 0 0 0 1px var(--dawn-accent-border), 0 18px 42px rgba(2, 6, 23, 0.62);
+}
+
+.dawn-acc-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  padding: 16px 20px;
+  border: none;
+  background: transparent;
+  color: var(--dawn-tx);
+  text-align: left;
+  cursor: pointer;
+}
+
+.dawn-acc-trigger:focus-visible {
+  outline: 2px solid var(--dawn-accent);
+  outline-offset: -3px;
+}
+
+.dawn-acc-chev {
+  flex-shrink: 0;
+  color: var(--dawn-mu);
+  transition: transform 380ms var(--dawn-spring), color 240ms ease;
+}
+
+.dawn-acc-item.is-open .dawn-acc-chev {
+  transform: rotate(180deg);
+  color: var(--dawn-accent);
+}
+
+.dawn-acc-collapse {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 420ms var(--dawn-acc);
+}
+
+.dawn-acc-item.is-open .dawn-acc-collapse {
+  grid-template-rows: 1fr;
+}
+
+.dawn-acc-inner {
+  overflow: hidden;
+}
+
+/* ======================== 16. SHOW MORE (Set 08: show-more) ======================== */
+.dawn-showmore-box {
+  position: relative;
+  border-radius: 14px;
+  background: rgba(8, 13, 30, 0.56);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln);
+  overflow: hidden;
+}
+
+.dawn-showmore-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 14px;
+  border: none;
+  background: transparent;
+  color: var(--dawn-tx);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: left;
+}
+
+.dawn-showmore-circle {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: var(--dawn-s2);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln2);
+  color: var(--dawn-dim);
+  flex-shrink: 0;
+  transition: transform 460ms var(--dawn-spring), color 220ms ease;
+}
+
+.dawn-showmore-box.is-open .dawn-showmore-circle {
+  transform: rotate(180deg);
+  color: var(--dawn-accent);
+}
+
+.dawn-showmore-body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 440ms var(--dawn-acc);
+}
+
+.dawn-showmore-box.is-open .dawn-showmore-body {
+  grid-template-rows: 1fr;
+}
+
+.dawn-showmore-inner {
+  overflow: hidden;
+}
+
+/* ======================== 17. QUIZ OPTION (RadioHop + FieldCheck + ChipSelect) ======================== */
+.dawn-qopt {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 15px;
+  border-radius: 14px;
+  border: 1.5px solid var(--dawn-ln2);
+  background: rgba(12, 18, 38, 0.62);
+  color: var(--dawn-tx);
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+  transition:
+    border-color 180ms ease,
+    background-color 180ms ease,
+    box-shadow 180ms ease,
+    opacity 180ms ease;
+}
+
+.dawn-qopt:hover:not(:disabled) {
+  border-color: var(--dawn-accent-border);
+  background: var(--dawn-accent-bg);
+}
+
+.dawn-qopt:active:not(:disabled) {
+  border-color: var(--dawn-accent);
+}
+
+.dawn-qopt:focus-visible {
+  outline: 2px solid var(--dawn-accent);
+  outline-offset: 2px;
+}
+
+.dawn-qopt-radio {
+  position: relative;
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 2px var(--dawn-ln3);
+  display: grid;
+  place-items: center;
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--dawn-dim);
+  transition: box-shadow 280ms var(--dawn-spring), background 240ms ease, color 240ms ease;
+}
+
+.dawn-qopt.is-picked-multi {
+  border-color: var(--dawn-accent);
+  background: var(--dawn-accent-bg);
+}
+
+.dawn-qopt.is-picked-multi .dawn-qopt-radio {
+  background: var(--dawn-accent);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+/* Correct state — locked green + FieldCheck stroke draw + bounce */
+.dawn-qopt.is-correct {
+  border-color: var(--dawn-ok-border) !important;
+  background: var(--dawn-ok-bg) !important;
+  color: var(--dawn-ok-text) !important;
+  box-shadow: var(--dawn-ok-glow) !important;
+  cursor: default;
+}
+
+.dawn-qopt.is-correct.is-bounce {
+  animation: dawnOkBounce 240ms var(--dawn-out) both;
+}
+
+.dawn-qopt.is-correct .dawn-qopt-radio {
+  background: var(--dawn-ok);
+  color: #052e16;
+  box-shadow: none;
+}
+
+/* Wrong state — locked red + gentle single micro-nudge */
+.dawn-qopt.is-wrong {
+  border-color: var(--dawn-err-border) !important;
+  background: var(--dawn-err-bg) !important;
+  color: var(--dawn-err-text) !important;
+  box-shadow: var(--dawn-err-glow) !important;
+  animation: dawnFieldShake 260ms ease-out both;
+  cursor: default;
+}
+
+.dawn-qopt.is-wrong .dawn-qopt-radio {
+  background: var(--dawn-err);
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.dawn-qopt.is-dim {
+  opacity: 0.48;
+  cursor: default;
+}
+
+.dawn-qopt-mark {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+}
+
+.dawn-qopt.is-correct .dawn-qopt-mark {
+  background: var(--dawn-ok);
+  color: #052e16;
+}
+
+.dawn-qopt.is-wrong .dawn-qopt-mark {
+  background: var(--dawn-err);
+  color: #ffffff;
+}
+
+.dawn-check-draw path {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: dawnStrokeDraw 350ms ease-out 60ms forwards;
+}
+
+/* ======================== 18. BOTTOM SHEET (Set 08 + 10: bottom-sheet) ======================== */
+.dawn-sheet-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 120;
+  background: rgba(2, 6, 20, 0.68);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 320ms ease;
+}
+
+.dawn-sheet-backdrop.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.dawn-sheet-panel {
+  position: fixed;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 125;
+  width: min(500px, 100vw);
+  display: flex;
+  flex-direction: column;
+  background: rgba(10, 15, 34, 0.96);
+  backdrop-filter: blur(26px);
+  -webkit-backdrop-filter: blur(26px);
+  box-shadow: inset 1px 0 0 var(--dawn-ln2), -24px 0 60px rgba(0, 0, 0, 0.65);
+  transform: translateX(104%);
+  transition: transform 480ms var(--dawn-sheet);
+}
+
+.dawn-sheet-panel.is-open {
+  transform: translateX(0);
+}
+
+.dawn-sheet-handle {
+  display: none;
+}
+
+.dawn-sheet-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 18px 22px;
+  border-bottom: 1px solid var(--dawn-ln);
+}
+
+.dawn-sheet-head h2 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--dawn-hi);
+  margin: 0;
+}
+
+.dawn-sheet-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px 22px 28px;
+}
+
+@media (max-width: 680px) {
+  .dawn-sheet-panel {
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    max-height: 86vh;
+    border-radius: 22px 22px 0 0;
+    box-shadow: inset 0 1px 0 var(--dawn-ln2), 0 -20px 50px rgba(0, 0, 0, 0.72);
+    transform: translateY(104%);
+  }
+
+  .dawn-sheet-panel.is-open {
+    transform: translateY(0);
+  }
+
+  .dawn-sheet-handle {
+    display: block;
+    width: 40px;
+    height: 4px;
+    border-radius: 2px;
+    background: rgba(255, 255, 255, 0.28);
+    margin: 10px auto 0;
+  }
+}
+
+/* ======================== 19. TOAST STACK (Set 05: toast-stack) ======================== */
+.dawn-toast-stack {
+  position: fixed;
+  top: 74px;
+  right: 18px;
+  z-index: 140;
+  width: min(320px, calc(100vw - 36px));
+  pointer-events: none;
+}
+
+.dawn-toast-item {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 14px;
+  border-radius: 13px;
+  background: rgba(15, 23, 48, 0.94);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln2), 0 12px 28px rgba(0, 0, 0, 0.56);
+  color: var(--dawn-hi);
+  font-size: 13px;
+  font-weight: 600;
+  transform-origin: 50% 0;
+  pointer-events: auto;
+  transition: transform 520ms var(--dawn-spring), opacity 360ms ease;
+}
+
+.dawn-toast-badge {
+  width: 24px;
+  height: 24px;
+  border-radius: 7px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  background: var(--dawn-accent-bg);
+  color: var(--dawn-accent);
+}
+
+.dawn-toast-item.is-ok .dawn-toast-badge {
+  background: var(--dawn-ok-bg);
+  color: var(--dawn-ok-text);
+}
+
+.dawn-toast-item.is-err .dawn-toast-badge {
+  background: var(--dawn-err-bg);
+  color: var(--dawn-err-text);
+}
+
+/* ======================== 20. BACK TO TOP (Set 08: back-to-top) ======================== */
+.dawn-btt {
+  position: fixed;
+  right: 20px;
+  bottom: 24px;
+  z-index: 75;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: none;
+  padding: 0;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  background: rgba(14, 21, 44, 0.92);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  color: var(--dawn-hi);
+  box-shadow: inset 0 0 0 1px var(--dawn-ln2), 0 10px 26px rgba(0, 0, 0, 0.52);
+  opacity: 0;
+  transform: translateY(14px) scale(0.85);
+  pointer-events: none;
+  transition: opacity 280ms ease, transform 400ms var(--dawn-spring);
+}
+
+.dawn-btt.is-visible {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.dawn-btt:hover {
+  box-shadow: inset 0 0 0 1px var(--dawn-accent), 0 12px 28px rgba(99, 102, 241, 0.34);
+}
+
+.dawn-btt-ring {
+  position: absolute;
+  inset: 0;
+  transform: rotate(-90deg);
+}
+
+.dawn-btt-ring circle {
+  fill: none;
+  stroke-width: 2.6;
+}
+
+.dawn-btt-ring .t {
+  stroke: rgba(255, 255, 255, 0.14);
+}
+
+.dawn-btt-ring .p {
+  stroke: var(--dawn-accent);
+  stroke-linecap: round;
+  transition: stroke-dashoffset 120ms linear;
+}
+
+.dawn-btt-arrow {
+  position: relative;
+  z-index: 2;
+  transition: transform 240ms var(--dawn-spring);
+}
+
+.dawn-btt.is-shooting .dawn-btt-arrow {
+  animation: dawnArrowShoot 720ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ======================== 21. ORBIT DOTS & SKELETON (Set 05: orbit-dots, skeleton-load) ======================== */
+.dawn-orbit .o {
+  fill: none;
+  stroke: rgba(255, 255, 255, 0.16);
+  stroke-width: 1.2;
+}
+
+.dawn-orbit .core {
+  fill: var(--dawn-accent);
+  transform-box: view-box;
+  transform-origin: 50px 50px;
+  animation: dawnOrbCore 1.4s ease-in-out infinite;
+}
+
+.dawn-orbit g {
+  transform-box: view-box;
+  transform-origin: 50px 50px;
+  animation: dawnSpin 2s linear infinite;
+}
+
+.dawn-skeleton {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px;
+  width: 100%;
+  border-radius: 14px;
+  background: rgba(10, 16, 36, 0.56);
+}
+
+.dawn-skel-bar {
+  height: 12px;
+  border-radius: 6px;
+  background: linear-gradient(90deg, rgba(255,255,255,0.06) 25%, rgba(255,255,255,0.16) 50%, rgba(255,255,255,0.06) 75%);
+  background-size: 220% 100%;
+  animation: dawnShimmer 1.6s ease-in-out infinite;
+}
+
+/* ======================== KEYFRAMES ======================== */
+@keyframes dawnSpin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes dawnOrbCore {
+  50% { transform: scale(1.32); }
+}
+
+@keyframes dawnShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes dawnDropIn {
+  from { opacity: 0; transform: translateY(-6px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes dawnRowFall {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes dawnSpPulse {
+  0% { transform: scale(0.84); opacity: 0.85; }
+  100% { transform: scale(1.42); opacity: 0; }
+}
+
+@keyframes dawnOkBounce {
+  0% { transform: scale(0.992); }
+  50% { transform: scale(1.008); }
+  100% { transform: scale(1); }
+}
+
+@keyframes dawnFieldShake {
+  25% { transform: translateX(-3px); }
+  55% { transform: translateX(2.5px); }
+  80% { transform: translateX(-1px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes dawnStrokeDraw {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes dawnArrowShoot {
+  0% { transform: translateY(0); opacity: 1; }
+  40% { transform: translateY(-20px); opacity: 0; }
+  41% { transform: translateY(14px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+
+/* ======================== REDUCED MOTION ======================== */
+@media (prefers-reduced-motion: reduce) {
+  .dawn-tilt-card,
+  .dawn-key,
+  .dawn-follow,
+  .dawn-follow path,
+  .dawn-dl-btn,
+  .dawn-dl-ok,
+  .dawn-chip,
+  .dawn-chip-chk,
+  .dawn-crumb-caret,
+  .dawn-crumb-menu,
+  .dawn-search-pill,
+  .dawn-search-drop,
+  .dawn-search-row,
+  .dawn-odo-strip,
+  .dawn-chapbar-seg,
+  .dawn-chapbar-fill,
+  .dawn-steps-line > b,
+  .dawn-acc-chev,
+  .dawn-acc-collapse,
+  .dawn-showmore-circle,
+  .dawn-showmore-body,
+  .dawn-qopt,
+  .dawn-sheet-backdrop,
+  .dawn-sheet-panel,
+  .dawn-toast-item,
+  .dawn-btt {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+
+  .dawn-orbit g,
+  .dawn-orbit .core,
+  .dawn-skel-bar,
+  .dawn-step-dot.is-cur::after {
+    animation: none !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .layered-topbar,
+  .layered-wj-topbar-inner {
+    flex-wrap: wrap !important;
+    gap: 8px 10px !important;
+    padding-top: 8px !important;
+    padding-bottom: 8px !important;
+  }
+  .nav-left-group {
+    flex: 1 1 100% !important;
+    overflow: visible !important;
+    min-width: 0;
+  }
+  .dawn-crumbs {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .dawn-crumbs::-webkit-scrollbar {
+    display: none;
+  }
+  .dawn-search-wrap {
+    flex: 1 1 auto !important;
+    justify-content: flex-start;
+  }
+  .dawn-search-pill {
+    width: 100% !important;
+    min-width: 0 !important;
+  }
+  .dawn-search-kbd {
+    display: none;
+  }
+  .layered-main {
+    padding-bottom: 78px !important;
+  }
+  .dawn-btt {
+    right: 14px;
+    bottom: 16px;
+    width: 42px;
+    height: 42px;
+  }
+}
+
+
+/* ========== Auto-Save Resume Last Study Banner ========== */
+.resume-study-card {
+  margin-top: 16px;
+  padding: 14px 18px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+  border: 1px solid var(--dawn-accent-border, rgba(129, 140, 248, 0.32));
+  background: linear-gradient(135deg, rgba(129, 140, 248, 0.12) 0%, rgba(15, 23, 42, 0.56) 100%);
+}
+[data-dawn-theme="teal"] .resume-study-card {
+  border-color: rgba(45, 212, 191, 0.32);
+  background: linear-gradient(135deg, rgba(45, 212, 191, 0.12) 0%, rgba(15, 23, 42, 0.56) 100%);
+}
+.resume-study-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+  flex: 1 1 220px;
+  text-align: left;
+}
+.resume-study-kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--dawn-accent, #a5b4fc);
+}
+.resume-study-meta strong {
+  font-size: 15px;
+  color: var(--ink-1);
+  line-height: 1.4;
+}
+.resume-study-meta small {
+  font-size: 12.5px;
+  color: var(--ink-2);
+  line-height: 1.45;
+}

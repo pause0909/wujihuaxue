@@ -1,4 +1,4 @@
-import { Check, X } from 'lucide-react';
+import { QuizOption } from './dawnui';
 import { ChemText } from '../utils/katex';
 
 export default function QuestionBlock({ question, selected, onAnswer }) {
@@ -16,49 +16,30 @@ export default function QuestionBlock({ question, selected, onAnswer }) {
       </p>
       <div className="option-grid">
         {question.options.map((option, index) => {
-          let stateCls = '';
-          let icon = null;
-
+          let optState = 'idle';
           if (answered) {
-            if (index === question.answer) {
-              stateCls = `quiz-opt-correct ${isRight ? 'is-animate-ok' : ''}`;
-              icon = (
-                <span className="quiz-opt-icon" aria-hidden="true">
-                  <Check size={14} strokeWidth={2.6} />
-                </span>
-              );
-            } else if (index === selected) {
-              stateCls = 'quiz-opt-wrong';
-              icon = (
-                <span className="quiz-opt-icon" aria-hidden="true">
-                  <X size={14} strokeWidth={2.6} />
-                </span>
-              );
-            } else {
-              stateCls = 'quiz-opt-locked-dim';
-            }
+            if (index === question.answer) optState = 'correct';
+            else if (index === selected) optState = 'wrong';
+            else optState = 'dim';
           }
 
           return (
-            <button
+            <QuizOption
               key={index}
-              type="button"
-              className={`option ${stateCls}`}
+              letter={String.fromCharCode(65 + index)}
+              state={optState}
+              animateBounce={optState === 'correct' && isRight}
               disabled={answered}
               onClick={() => onAnswer(index)}
             >
-              <span className="option-main">
-                <span className="option-letter">{String.fromCharCode(65 + index)}</span>
-                <ChemText text={option} />
-              </span>
-              {icon}
-            </button>
+              <ChemText text={option} />
+            </QuizOption>
           );
         })}
       </div>
 
       {answered && (
-        <div className={`feedback ${isRight ? '' : 'wrong'}`}>
+        <div className={`feedback quiz-explain-slide ${isRight ? '' : 'wrong'}`}>
           <strong>
             {isRight ? '答对了' : '答错了'} · 正确答案 {String.fromCharCode(65 + question.answer)}
           </strong>

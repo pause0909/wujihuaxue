@@ -1,11 +1,18 @@
-import { useEffect, useRef, useState } from 'react';
-import { Atom, ChevronDown, Pause, RotateCcw, RotateCw } from 'lucide-react';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { Atom, RotateCcw } from 'lucide-react';
 import { ATOM_RADII, CPK_COLORS, MOLECULES } from './molecules';
-import SpotlightCard from '../reactbits/SpotlightCard';
-import Magnet from '../reactbits/Magnet';
+import {
+  AccordionItem,
+  ElasticSwitch,
+  ElasticTabs,
+  KeyPressButton,
+  OrbitDots,
+  SkeletonLoad,
+  TiltCard,
+} from '../dawnui';
 import { ChemText } from '../../utils/katex';
 
-export default function Mol3DLab({ spotlightColor = 'rgba(129, 140, 248, 0.16)' }) {
+export default function Mol3DLab({ glareColor = 'rgba(129, 140, 248, 0.16)' }) {
   const [activeId, setActiveId] = useState(MOLECULES[0].id);
   const [isOpen, setIsOpen] = useState(true);
   const [autoRotate, setAutoRotate] = useState(() => {
@@ -26,7 +33,17 @@ export default function Mol3DLab({ spotlightColor = 'rgba(129, 140, 248, 0.16)' 
   isOpenRef.current = isOpen;
   autoRotateRef.current = autoRotate;
 
+  const molTabs = useMemo(
+    () =>
+      MOLECULES.map((m) => ({
+        id: m.id,
+        label: <ChemText text={m.btn} />,
+      })),
+    []
+  );
+
   useEffect(() => {
+    if (!isOpen) return;
     let cancelled = false;
     let cleanup = null;
 
@@ -80,7 +97,6 @@ export default function Mol3DLab({ spotlightColor = 'rgba(129, 140, 248, 0.16)' 
       controls.autoRotate = autoRotateRef.current;
       controls.autoRotateSpeed = 1.45;
 
-      // Studio lighting calibrated for dark glass stage
       scene.add(new THREE.HemisphereLight(0xf1f5ff, 0x1e2942, 1.15));
       const keyLight = new THREE.DirectionalLight(0xffffff, 1.55);
       keyLight.position.set(4.5, 6.5, 5.5);
@@ -260,7 +276,7 @@ export default function Mol3DLab({ spotlightColor = 'rgba(129, 140, 248, 0.16)' 
       cancelled = true;
       if (cleanup) cleanup();
     };
-  }, []);
+  }, [isOpen]);
 
   useEffect(() => {
     if (engineRef.current) engineRef.current.buildMolecule(activeMol);
@@ -270,50 +286,35 @@ export default function Mol3DLab({ spotlightColor = 'rgba(129, 140, 248, 0.16)' 
     if (engineRef.current) engineRef.current.setAutoRotate(autoRotate);
   }, [autoRotate]);
 
-  useEffect(() => {
-    if (engineRef.current) engineRef.current.updateLoop();
-  }, [isOpen]);
-
   return (
     <section id="mol3d-lab" className="mol3d-wrap" aria-label="3D 分子实验室">
-      <details
+      <AccordionItem
         id="mol3d-details"
-        className="mol3d-details glass-card"
-        open={isOpen}
-        onToggle={(e) => setIsOpen(e.currentTarget.open)}
-      >
-        <summary className="mol3d-summary">
+        isOpen={isOpen}
+        onToggle={() => setIsOpen((v) => !v)}
+        headerLeft={
           <div className="mol3d-summary-left">
             <span className="mol3d-icon-badge" aria-hidden="true">
               <Atom size={18} strokeWidth={1.9} />
             </span>
             <div>
               <span className="mol3d-title">3D 分子实验室（VSEPR 空间构型）</span>
-              <span className="mol3d-sub">拖动旋转，滚轮或双指缩放，点击标题可收起</span>
+              <span className="mol3d-sub">拖动旋转，滚轮或双指缩放，点击标题可折叠</span>
             </div>
           </div>
-          <span className="mol3d-chevron">
-            <span>{isOpen ? '收起' : '展开'}</span>
-            <ChevronDown size={16} strokeWidth={2} />
-          </span>
-        </summary>
-
+        }
+        headerRight={
+          <span className="acc-badge">{isOpen ? '实验中' : '已收起'}</span>
+        }
+      >
         <div className="mol3d-body">
-          <div id="mol3d-btns" className="mol3d-btns" role="group" aria-label="切换典型分子">
-            {MOLECULES.map((m) => {
-              const on = m.id === activeMol.id;
-              return (
-                <button
-                  key={m.id}
-                  type="button"
-                  className={`mol3d-mol-btn ${on ? 'is-active' : ''}`}
-                  aria-pressed={on}
-                  onClick={() => setActiveId(m.id)}
-                >
-                  <ChemText text={m.btn} />
-                </button>
-              );
-            })}
+          <div id="mol3d-btns" style={{ marginBottom: 14 }}>
+            <ElasticTabs
+              tabs={molTabs}
+              activeId={activeMol.id}
+              onChange={setActiveId}
+              ariaLabel="切换 7 种 VSEPR 典型分子"
+            />
           </div>
 
           <div className="mol3d-grid">
@@ -324,15 +325,20 @@ export default function Mol3DLab({ spotlightColor = 'rgba(129, 140, 248, 0.16)' 
               data-ready={status === 'ready' ? '1' : ''}
             >
               {status !== 'ready' && (
-                <div id="mol3d-fallback" className="mol3d-fallback">
-                  {status === 'error'
-                    ? errorMsg
-                    : '正在加载 Three.js 3D 分子模型，请稍候。右侧结构信息卡已可直接切换复习。'}
+                <div id="mol3d-fallback" className="mol3d-fallback" style={{ gap: 16 }}>
+                  {status === 'error' ? (
+                    <span>{errorMsg}</span>
+                  ) : (
+                    <>
+                      <OrbitDots size={64} label="正在初始化 Three.js 3D 分子模型…" />
+                      <SkeletonLoad lines={2} />
+                    </>
+                  )}
                 </div>
               )}
             </div>
 
-            <SpotlightCard className="mol3d-info-card" spotlightColor={spotlightColor}>
+            <TiltCard className="mol3d-info-card" tiltStrength={4} glareColor={glareColor}>
               <div>
                 <div className="mol3d-name-row">
                   <div id="mol3d-name" className="mol3d-name">
@@ -374,36 +380,32 @@ export default function Mol3DLab({ spotlightColor = 'rgba(129, 140, 248, 0.16)' 
               </div>
 
               <div>
-                <div className="mol3d-actions">
-                  <Magnet strength={0.16}>
-                    <button
-                      type="button"
-                      id="mol3d-spin"
-                      className={`mol3d-ctrl-btn ${autoRotate ? 'is-primary' : ''}`}
-                      onClick={() => setAutoRotate((v) => !v)}
-                    >
-                      {autoRotate ? <Pause size={14} strokeWidth={2} /> : <RotateCw size={14} strokeWidth={2} />}
-                      <span>{autoRotate ? '暂停自动旋转' : '开启自动旋转'}</span>
-                    </button>
-                  </Magnet>
-                  <button
-                    type="button"
+                <div className="mol3d-actions" style={{ alignItems: 'center', justifyContent: 'space-between' }}>
+                  <ElasticSwitch
+                    checked={autoRotate}
+                    onChange={setAutoRotate}
+                    label="自动旋转"
+                  />
+                  <KeyPressButton
+                    variant="secondary"
+                    weight="light"
+                    size="sm"
                     id="mol3d-reset"
-                    className="mol3d-ctrl-btn"
+                    style={{ marginBottom: 0 }}
                     onClick={() => engineRef.current?.resetView()}
                   >
                     <RotateCcw size={14} strokeWidth={2} />
                     <span>重置视角</span>
-                  </button>
+                  </KeyPressButton>
                 </div>
                 <p className="mol3d-legend">
                   球棍模型采用 CPK 元素配色（H 白、C 深灰、O 红、N 蓝、B 粉、F 浅绿、Cl 绿、P 橙、S 黄）；键长为示意比例，重点观察空间构型与键角关系。
                 </p>
               </div>
-            </SpotlightCard>
+            </TiltCard>
           </div>
         </div>
-      </details>
+      </AccordionItem>
     </section>
   );
 }
