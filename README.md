@@ -18,7 +18,7 @@
 | 入口 | 链接 | 说明 |
 | --- | --- | --- |
 | 🌐 在线体验（主站） | <https://pause0909.github.io/wujihuaxue/> | GitHub Pages 部署，推送 `main` 后自动更新 |
-| ☁️ 腾讯云备用 | <https://starlit-noel-d5gio0km718f7d-1497923111.tcloudbaseapp.com/wuji-huaxue/> | 微信内可直接点开 |
+| ☁️ 腾讯云备用 | <https://starlit-noel-d5gio0km718f7d5ed-1497923111.tcloudbaseapp.com/wuji-huaxue/> | 微信内可直接点开 |
 | 🐙 源码仓库 | <https://github.com/pause0909/wujihuaxue> | 本仓库 |
 | 📝 报告勘误 | [新建 Issue（勘误模板）](../../issues/new?template=errata.md) | 题目、解析或数据有误时请走这里 |
 
